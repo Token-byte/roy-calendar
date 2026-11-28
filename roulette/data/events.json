@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-28T14:36:20.204054+02:00",
+  "updatedAt": "2026-11-28T23:32:06.949859+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 39,
+      "count": 40,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 3,
+      "count": 1,
       "error": null
     },
     {
@@ -39,105 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "הרקדה שבועית בחוף גורדון",
-      "start": "2026-11-28T17:00:00Z",
-      "venue": "טיילת שלמה להט, חוף גורדון יהודה ליב, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8174f428994d3e242b08f8ee3168b02bba73035daa237aeeec3261623a4c7f70",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "עמרי סמדר X להקת מחול ליאור תבורי | DRIFT",
-      "start": "2026-11-28T18:00:00+02:00",
-      "venue": "בית תמי - מרכז קהילתי לב תל-אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/smadarxtavori",
-      "source": "tickchak",
-      "price": "130.00"
-    },
-    {
-      "title": "סבב ברים שמח בתל אביב!!!🍻",
-      "start": "2026-11-28T20:00:00Z",
-      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/bfe9f5e4b1a8ede5b8c8a16598f2f42579010479a281690485a9dd84a3c9a2a7",
-      "source": "makore",
-      "price": "80"
-    },
-    {
-      "title": "עמרי סמדר X להקת מחול ליאור תבורי | DRIFT",
-      "start": "2026-11-28T20:30:00+02:00",
-      "venue": "בית תמי - מרכז קהילתי לב תל-אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/smadarxtavori2030",
-      "source": "tickchak",
-      "price": "130.00"
-    },
-    {
-      "title": "BUBBLES x ASHER SWISSA x KINO TODO | FOREVER IN MOTION | 28.11 | 22:30",
-      "start": "2026-11-28T20:30:00Z",
-      "venue": "Shalvata TLV - שלוותה נמל תל אביב, התערוכה, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/7971206a2b857a58246d706cb5becb9b75258a0d7c05bb246d406c579be6bd44",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "SATURDAY GOAT //28.11",
-      "start": "2026-11-28T20:30:00Z",
-      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f575239a02f05f6311317d2110c2811f363102fdd6a1828d93e62ed3f1e5ce90",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "SATURDAY JIMMYwHO x MAINSTREAM ❤️",
-      "start": "2026-11-28T21:00:00Z",
-      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/33205b9f0bd25b5b06bcfd69c1c8eb1b2e56efe0c4ec75387b731759bdafe14b",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "RABBIT TEL AVIV | SATURDAY 28.11",
-      "start": "2026-11-28T21:00:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/6b81afe64511e28a23014b04f1b35d63097f06f2a329f3f011d2606a4bb7c560",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "BLACK SATURDAY | 28.11 | PANDA TLV",
-      "start": "2026-11-28T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/864f7268f0d02f7373601336557776f97b1dfdc081cd86d750b6d8a2076d86ea",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "BUBBLES x ASHER SWISSA x KINO TODO | FOREVER IN MOTION | 28.11 | 22:30",
       "start": "2026-11-28T22:30:00+02:00",
@@ -447,6 +348,61 @@
       "price": "80"
     },
     {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2026-12-04T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/c0ab96b4a427146a1344b900c2a7203b5bd70d90077b26a427485fdc8703244b",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "RISING DUST • TEL AVIV • 04.12",
+      "start": "2026-12-04T20:30:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/2f060f35bfd23dd3f5632207301b2e6adb017c293293473f26943e9736800246",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Sixx Paxx",
+      "start": "2026-12-05T19:00:00Z",
+      "venue": "רידינג 3, יוסף יקותיאלי 6",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4e6140814b2a848d951c09f1a27f9bf52d9aac474c6ef5443d147cca8d27a9e9",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-05T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/3c48aa1ebb125bddfc7a9f4018a771e738769a00c857992544f133ae119bb8d3",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "SATURDAY JIMMYwHO x HANUKKAH ❤️",
+      "start": "2026-12-05T21:00:00Z",
+      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/cd8359eee09402ac6f326d8f9cf5a577aea1247261e53416fb17ce16654a92e3",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "מצעד האורות",
       "start": "2026-12-06T14:45:00Z",
       "venue": "מתנס נווה עמל, פוסטר 2",
@@ -469,6 +425,17 @@
       "price": "10"
     },
     {
+      "title": "מסיבת אוזניות להורים וילדים",
+      "start": "2026-12-06T15:40:00Z",
+      "venue": "קאנטרי קהילתי ג'- רוזין, פיינשטיין מאיר 18, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/c38f3c21ee54b07509b0755c316d10e5d564aece9ff212f7549ecb4f853ed93c",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "אקסטטיק דאנס השרון",
       "start": "2026-12-06T22:00:00Z",
       "venue": "סילו תרבות, הוד השרון",
@@ -478,6 +445,17 @@
       "url": "https://www.makore.co.il/event/5beef6bcdf01e1cc59ecf62652bddde2f586f9261d03eeb8e9db4b22ea2da28e",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "מסיבת זוהרים לכל המשפחה",
+      "start": "2026-12-07T14:30:00Z",
+      "venue": "גינת הדסה, הדסה 7, תל אביב - יפו להצגת מיקום על גבי מפה >>",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/cb2a8f452488eca564f0e6920cd0e7c7cc61a526985f4367434056bcaecd99a5",
+      "source": "makore",
+      "price": "0"
     },
     {
       "title": "מסיבת אוזניות",
@@ -500,6 +478,17 @@
       "url": "https://www.makore.co.il/event/eaed986df88e5ee6244faeba75f461c00ebe41c43b78bf1750744e6456d32973",
       "source": "makore",
       "price": "55"
+    },
+    {
+      "title": "קרנבל האורות של ירוק בעיר- ברנר לחנוכה",
+      "start": "2026-12-08T15:00:00Z",
+      "venue": "גן בן שפר",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/57fe098187a1a57b90ca7d3ab3856860f7fc560e66fb3e074bdad94c8fb9b51e",
+      "source": "makore",
+      "price": null
     }
   ]
 }
