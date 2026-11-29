@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:32:06.949859+02:00",
+  "updatedAt": "2026-11-29T14:49:49.448161+02:00",
   "sources": [
     {
       "id": "makore",
@@ -10,7 +10,7 @@
     {
       "id": "tickchak",
       "ok": true,
-      "count": 1,
+      "count": 11,
       "error": null
     },
     {
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "BUBBLES x ASHER SWISSA x KINO TODO | FOREVER IN MOTION | 28.11 | 22:30",
-      "start": "2026-11-28T22:30:00+02:00",
-      "venue": "Shalvata TLV - שלוותה נמל תל אביב, התערוכה, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/events/nss4f",
-      "source": "tickchak",
-      "price": "80.00"
-    },
     {
       "title": "אירוע חנוכה - תהלוכה מסורתית ומסיבת אזניות בבית ספר המנחיל",
       "start": "2026-11-29T15:00:00Z",
@@ -82,6 +71,17 @@
       "url": "https://www.makore.co.il/event/8f25ce073114d30ce0015081b9fb40cf3c5891453e0f0db3d90fc898a6c3ee17",
       "source": "makore",
       "price": "20"
+    },
+    {
+      "title": "🐌ShabluliM NEW YEAR Celebration🎅",
+      "start": "2026-12-01T08:14:00+02:00",
+      "venue": "Israel",
+      "city": "גוש דן",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.go-out.co/event/1765311515429",
+      "source": "tickchak",
+      "price": null
     },
     {
       "title": "שלישי זהב בלובי העירייה",
@@ -117,6 +117,17 @@
       "price": "0"
     },
     {
+      "title": "מדיטציית סאונד בהשתתפות אסטרל פרוג'קשן (Astral Projection) - סבב מוקדם | CLOUD",
+      "start": "2026-12-01T18:30:00+02:00",
+      "venue": "שוקן 27, תל אביב-יפו, ישראל",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/0vs4f",
+      "source": "tickchak",
+      "price": "135.00"
+    },
+    {
       "title": "רוחמה קוץ – ערב בינגו מוסיקלי",
       "start": "2026-12-01T19:30:00Z",
       "venue": "הבאBE בר, הנגר 8, הוד השרון",
@@ -126,6 +137,17 @@
       "url": "https://www.makore.co.il/event/e11c4cb9e3f239b09925129f0ab600f036043cf45c2edca271ef764784bf1af3",
       "source": "makore",
       "price": "50.00"
+    },
+    {
+      "title": "מדיטציית סאונד בהשתתפות אסטרל פרוג'קשן (Astral Projection) | CLOUD",
+      "start": "2026-12-01T20:30:00+02:00",
+      "venue": "שוקן 27, תל אביב-יפו, ישראל",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/dhm4f",
+      "source": "tickchak",
+      "price": "135.00"
     },
     {
       "title": "אירוע חנוכה - תהלוכה מסורתית ומסיבת אזניות בבית ספר המנחיל",
@@ -271,6 +293,17 @@
       "price": null
     },
     {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-03T21:00:00+02:00",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://makefet.smarticket.co.il/%D7%A8%D7%95%D7%A7%D7%93%D7%99%D7%9D_%D7%9C%D7%A0%D7%A6%D7%97_%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%A8%D7%99%D7%A7%D7%95%D7%93%D7%99%D7%9D_%D7%A2%D7%9D_%D7%99%D7%A8%D7%95%D7%9F_%D7%9E%D7%99%D7%93%D7%9F_%D7%91%D7%94%D7%93%D7%A8_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%95%D7%AA/?id=6113",
+      "source": "tickchak",
+      "price": "35.00"
+    },
+    {
       "title": "דרוויש במון צ'יילד · מסיבת טראנס",
       "start": "2026-12-03T21:00:00Z",
       "venue": "📍 מון צ'יילד נמל תל אביב · תל אביב",
@@ -302,6 +335,61 @@
       "url": "https://www.makore.co.il/event/a99df9986ae848ad454fa158bd0397f19604b1ded059a9e464010f7a0f20bc13",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "DARWISH | TEL AVIV | 03.12",
+      "start": "2026-12-03T22:00:06+02:00",
+      "venue": "נמל תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://zygo.co.il/event/781173039690215720/ZF10m94c4",
+      "source": "tickchak",
+      "price": "0.00"
+    },
+    {
+      "title": "מסיבת פסטיגלים ולהיטי פופ",
+      "start": "2026-12-03T23:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/800/",
+      "source": "tickchak",
+      "price": "89.00"
+    },
+    {
+      "title": "KPOP 2ND GEN RAVE",
+      "start": "2026-12-03T23:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/945/",
+      "source": "tickchak",
+      "price": "79.00"
+    },
+    {
+      "title": "EUROVISION PARTY",
+      "start": "2026-12-03T23:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/1152/",
+      "source": "tickchak",
+      "price": "79.00"
+    },
+    {
+      "title": "DARWISH | TEL AVIV | 03.12",
+      "start": "2026-12-04T06:30:34+02:00",
+      "venue": "נמל תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://zygo.co.il/event/391193035107095240/ZF10m94c4",
+      "source": "tickchak",
+      "price": "100.00"
     },
     {
       "title": "Darwish",
@@ -368,6 +456,28 @@
       "url": "https://www.makore.co.il/event/2f060f35bfd23dd3f5632207301b2e6adb017c293293473f26943e9736800246",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "מסיבת עשורים",
+      "start": "2026-12-04T22:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/1039/",
+      "source": "tickchak",
+      "price": "79.00"
+    },
+    {
+      "title": "FRIDAY GOAT // 04.12",
+      "start": "2026-12-04T22:30:00+02:00",
+      "venue": "שדרות רוטשילד - תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.go-out.co/event/1794317206630",
+      "source": "tickchak",
+      "price": "60.00"
     },
     {
       "title": "Sixx Paxx",
