@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T14:49:49.448161+02:00",
+  "updatedAt": "2026-11-29T23:34:05.437342+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 40,
+      "count": 39,
       "error": null
     },
     {
@@ -39,28 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "אירוע חנוכה - תהלוכה מסורתית ומסיבת אזניות בבית ספר המנחיל",
-      "start": "2026-11-29T15:00:00Z",
-      "venue": "ביה\"ס המנחיל",
-      "city": "רמת גן",
-      "lat": 32.0684,
-      "lon": 34.8248,
-      "url": "https://www.makore.co.il/event/723efbce136f5d7d20206de0fec82f39e756723de5fd17567d84f12f630266ff",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "בירה ונשירה",
-      "start": "2026-11-29T19:30:00Z",
-      "venue": "אוזן בר תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/01d3f7f9ca2b7d005eb5d63ba595e50515ebf1cf5a921a9232f077133a387559",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "חנוכה בום 💥 מסיבה חנוכה מטורפת לכולנו 🌈",
       "start": "2026-11-30T09:15:00Z",
@@ -566,6 +544,17 @@
       "url": "https://www.makore.co.il/event/cb2a8f452488eca564f0e6920cd0e7c7cc61a526985f4367434056bcaecd99a5",
       "source": "makore",
       "price": "0"
+    },
+    {
+      "title": "מסיבת חנוכה בצהלה | בסגנון 'פול מון'",
+      "start": "2026-12-07T15:00:00Z",
+      "venue": "צה\"ל 71 - המרכז המסחרי, צה\"ל 71, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9412eb7bd2a669a8151f22fb753b5bf9e3f5723fbd39ab1a1b14c7a440c10dc0",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "מסיבת אוזניות",
