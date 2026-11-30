@@ -6,31 +6,44 @@
   else root.WrapExtra = api;
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
   const STOP = new Set(['בערב', 'הערב', 'מחר', 'היום', 'בבוקר', 'בצהריים', 'בלילה', 'שם', 'זה', 'זאת', 'על', 'את', 'שלי', 'שלו', 'שלה', 'tomorrow', 'today', 'tonight', 'the', 'a', 'an', 'at', 'for', 'on', 'in', 'to', 'and', 'my']);
+  const GLUE = new Set(['וגם', 'גם', 'ואז', 'אז', 'או', 'אבל', 'ו', 'and', 'עם', 'ואחר', 'אחר', 'אחכ']);
+  const NOT_NAME = new Set(['בבית', 'הבית', 'בחוץ', 'בעבודה', 'בגינה', 'בחופשה', 'בטיול', 'בקפה', 'במסעדה', 'בבר', 'בים', 'בבריכה', 'במכון', 'בחדר', 'בפגישה', 'בייעוץ', 'ביעוץ', 'חדר', 'כושר', 'אימון', 'ריצה', 'טיפוס', 'בולדרינג', 'שחייה', 'יוגה', 'עבודה', 'פגישה', 'ראיון', 'ייעוץ', 'יעוץ', 'ספורט', 'שיחה', 'interview', 'gym']);
+  const GYM_RE = /חדר[\s-]*כושר|כושר|(?:^|[^\u0590-\u05FF])[בהל]?מכון(?:[\s-]*כושר)?(?:$|[^\u0590-\u05FF])|don\s*gym|\bgym\b/i;
   const WORKOUTS = [
     ['בולדרינג', /בולדרינג|boulder/i],
     ['טיפוס', /טיפוס|climb/i],
     ['ריצה', /ריצ|\brun\b|\brunning\b/i],
     ['שחייה', /שחי|swim/i],
-    ['חדר כושר', /חדר כושר|\bgym\b/i],
+    ['חדר כושר', GYM_RE],
     ['אימון', /אימון|workout|training/i]
   ];
 
   function cleanName(s){
     return String(s || '').replace(/[״׳"'`]/g, '').replace(/\s+/g, ' ').trim();
   }
+  function isNameWord(raw){
+    const w = String(raw || '').replace(/^[("'`„]+|[)"'`.!?:;,]+$/g, '').replace(/^[.,!?:;]+/g, '');
+    if (!w) return false;
+    if (/[\d()[\]{}<>]/.test(w)) return false;
+    const key = w.toLowerCase();
+    if (STOP.has(w) || STOP.has(key) || GLUE.has(w) || GLUE.has(key) || NOT_NAME.has(w) || NOT_NAME.has(key)) return false;
+    if (/^(ביום|בשעה|ב-|ל-)/.test(w)) return false;
+    if (/^[\u0590-\u05FF]{2,12}$/.test(w)) return true;
+    if (/^[A-Za-z][A-Za-z'.-]{1,24}$/.test(w)) return true;
+    return false;
+  }
   function takeName(rest){
     const parts = String(rest || '').trim().split(/\s+/);
     const out = [];
     for (const raw of parts){
-      const w = raw.replace(/[.,!?:;]+$/g, '').replace(/^[.,!?:;]+/g, '');
+      const w = raw.replace(/^[("'`„]+|[)"'`.!?:;,]+$/g, '').replace(/^[.,!?:;]+/g, '');
       if (!w) continue;
-      if (STOP.has(w) || STOP.has(w.toLowerCase())) break;
-      if (/^(ביום|בשעה|ב-|ל-)/.test(w)) break;
+      if (!isNameWord(w)) break;
       out.push(w);
       if (out.length === 2) break;
     }
     const name = cleanName(out.join(' '));
-    if (name.length < 2) return '';
+    if (name.length < 2 || /וגם|[()[\]{}]|\d/.test(name)) return '';
     return name;
   }
   function peopleInTitle(title){
@@ -110,6 +123,66 @@
     for (const [name, c] of counts) if (c > n){ best = name; n = c; }
     return best ? { name: best, n: n } : null;
   }
+  function durationHours(ev){
+    if (!ev || ev.allDay) return null;
+    const a = Date.parse(ev.start);
+    const b = Date.parse(ev.end);
+    if (!Number.isFinite(a) || !Number.isFinite(b)) return null;
+    const h = (b - a) / 3600000;
+    if (!(h > 0) || h > 12) return null;
+    return h;
+  }
+  function activityStats(events){
+    const list = (events || []).filter(ev => ev && workoutType(ev.title || ''));
+    const gym = list.filter(ev => workoutType(ev.title || '') === 'חדר כושר');
+    const chosen = gym.length ? gym : list;
+    if (!chosen.length) return null;
+    const parts = chosen.map(durationHours);
+    let hours = null;
+    if (parts.every(h => h != null)){
+      const rounded = Math.round(parts.reduce((sum, h) => sum + h, 0));
+      hours = rounded > 0 ? rounded : null;
+    }
+    const top = topWorkout(chosen.map(ev => ev.title || ''));
+    return {
+      kind: gym.length ? 'gym' : 'sport',
+      sessions: chosen.length,
+      hours: hours,
+      name: gym.length ? 'חדר כושר' : (top ? top.name : 'אימון')
+    };
+  }
+  function shareFacts(src){
+    src = src || {};
+    const y = src.yearbook || {};
+    const events = Array.isArray(src.events) ? src.events : [];
+    const where = src.where || { countries: [], cities: [], far: null };
+    const people = topPeople(
+      events.filter(ev => ev && !isInterview(ev.title)).map(ev => ev.title || ''),
+      y.hiddenNames || []
+    );
+    const books = (Array.isArray(y.books) ? y.books : []).filter(b => b && b.title);
+    const fav = books.find(b => b.favorite);
+    const top = src.top && src.top.name ? { id: src.top.id || '', name: String(src.top.name), pct: Number(src.topPct) || 0 } : null;
+    const person = people[0] && people[0].name && !/וגם|[()[\]{}]|\d/.test(people[0].name)
+      ? { name: people[0].name, n: people[0].n }
+      : null;
+    return {
+      eye: src.eye || '',
+      countries: where.countries || [],
+      cityCount: (where.cities || []).length,
+      cityNames: (where.cities || []).map(c => c && (c.city || c.name) || '').filter(Boolean),
+      far: where.far || null,
+      activity: activityStats(events),
+      books: books.length ? { n: books.length, title: fav && fav.title ? String(fav.title) : '' } : null,
+      person: person,
+      category: top,
+      notes: Number(src.total) || 0,
+      workHours: Number(src.workHours) || 0,
+      streak: Number(src.streak) || 0,
+      word: String(y.word || '').trim(),
+      goal: String(y.goal || '').trim()
+    };
+  }
   function monthStats(eventKeys, months){
     const counts = new Map(months.map(m => [m, 0]));
     for (const k of eventKeys){
@@ -128,5 +201,8 @@
       quiet: { key: quiet[0], n: quiet[1] }
     };
   }
-  return { peopleInTitle, topPeople, isInterview, workoutType, weekStart, weekStreak, topWorkout, monthStats, cleanName };
+  return {
+    peopleInTitle, topPeople, isInterview, workoutType, weekStart, weekStreak, topWorkout, monthStats, cleanName,
+    durationHours, activityStats, shareFacts, isNameWord
+  };
 });
