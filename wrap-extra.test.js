@@ -29,7 +29,8 @@ const junk = topPeople([
   'עם לונה בבית',
   'עם פולי'
 ], ['פולי']);
-assert.deepStrictEqual(junk.map(p => p.name).sort(), ['ליאם', 'לונה', 'מיכל'].sort());
+assert.deepStrictEqual(junk.map(p => p.name).sort(), ['ליאם', 'מיכל'].sort());
+assert.deepStrictEqual(topPeople(['עם לונה בבית', 'עם AI', 'עם פולי']).map(p => p.name), ['פולי']);
 assert.ok(junk.every(p => !p.name.includes('וגם') && !p.name.includes('(') && !p.name.includes('בבית')));
 
 assert.strictEqual(workoutType('חדר כושר'), 'חדר כושר');
@@ -37,6 +38,7 @@ assert.strictEqual(workoutType('מכון כושר'), 'חדר כושר');
 assert.strictEqual(workoutType('אימון כושר'), 'חדר כושר');
 assert.strictEqual(workoutType('מכונית למוסך'), '');
 assert.strictEqual(workoutType('אימון בוקר'), 'אימון');
+assert.strictEqual(workoutType('איגרוף קלאסי, DON GYM'), 'איגרוף');
 
 const timed = activityStats([
   { title: 'חדר כושר', allDay: false, start: '2026-05-01T08:00:00+03:00', end: '2026-05-01T09:30:00+03:00' },

@@ -271,67 +271,128 @@ function shareWrap(s){
   if (wrapSpan === 'year' && (!y.word || !y.goal)){ openWordSheet(true); storyModel = s; return; }
   showStory(s);
 }
-let storyCanvas = null;
-function posterFromWrap(s){
+let storyCanvases = [];
+let storyPage = 0;
+let storyPointer = null;
+function storyFacts(s){
   const y = s.yearbook || readYearbook();
-  return StoryCard.buildPoster(WrapExtra.shareFacts({
+  const events = s.events || [];
+  const dayKeys = events.map(evStartKey).filter(Boolean);
+  return WrapExtra.shareFacts({
     eye: s.range && s.range.eye,
+    label: s.range && s.range.label,
     where: s.where,
-    events: s.events || [],
+    events: events,
     yearbook: y,
     top: s.top,
     topPct: s.topPct,
     total: s.total,
     workHours: s.workHours,
-    streak: s.streak
-  }));
+    streak: s.streak,
+    sport: s.sport,
+    climb: s.climb,
+    run: s.run,
+    sportWeeks: s.sportWeeks,
+    busiest: s.busiest,
+    busiestN: s.busiestN,
+    busyMonth: s.months && s.months.busy ? { name: monthName(s.months.busy.key), n: s.months.busy.n } : null,
+    peak: WrapExtra.peakDay(events, evStartKey, hoursOf),
+    days: new Set(dayKeys).size,
+    avg: s.avg
+  });
 }
 async function showStory(s){
   storyModel = s;
+  storyPage = 0;
   $('storyBack').classList.remove('hidden');
-  try { await renderStoryCanvas(s); }
+  try { await renderStoryCanvases(s); }
   catch (e) { toast('לא הצלחתי לצייר את הכרטיס'); }
 }
 function closeStory(){ $('storyBack').classList.add('hidden'); }
 async function ensureStoryFonts(){
   if (!(document.fonts && document.fonts.load)) return;
   const loads = (typeof StoryCard !== 'undefined' ? StoryCard.requiredFontLoads() : [
-    '400 42px "Anton"', '400 268px "Anton"', '400 72px "Varela Round"'
+    '400 40px "Anton"', '400 128px "Anton"', '400 76px "Varela Round"', '700 96px Rubik'
   ]).map(spec => document.fonts.load(spec).catch(() => []));
   await Promise.all(loads);
   await document.fonts.ready;
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
 }
-async function renderStoryCanvas(s){
-  await ensureStoryFonts();
-  const poster = posterFromWrap(s);
-  if (!storyCanvas) storyCanvas = document.createElement('canvas');
-  storyCanvas.width = StoryCard.WIDTH;
-  storyCanvas.height = StoryCard.HEIGHT;
-  storyCanvas.setAttribute('role', 'img');
-  storyCanvas.setAttribute('aria-label', StoryCard.caption(poster));
-  const ctx = storyCanvas.getContext('2d');
-  StoryCard.paint(ctx, poster);
+function showStoryPage(index){
+  if (!storyCanvases.length) return;
+  storyPage = Math.max(0, Math.min(storyCanvases.length - 1, index));
   const card = $('storyCard');
-  if (storyCanvas.parentNode !== card){
+  const canvas = storyCanvases[storyPage];
+  if (canvas.parentNode !== card){
     card.innerHTML = '';
-    card.appendChild(storyCanvas);
+    card.appendChild(canvas);
   }
-  return storyCanvas;
+  const hint = $('storyHint');
+  if (hint) hint.textContent = storyPage === 0 ? 'החליקו לעמוד הבא' : 'החליקו לעמוד הקודם';
+}
+async function renderStoryCanvases(s){
+  await ensureStoryFonts();
+  const story = StoryCard.buildStory(storyFacts(s));
+  storyCanvases = story.pages.map((page, i) => {
+    const canvas = document.createElement('canvas');
+    canvas.width = StoryCard.WIDTH;
+    canvas.height = StoryCard.HEIGHT;
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', StoryCard.caption({ pages: [page] }));
+    StoryCard.paint(canvas.getContext('2d'), page);
+    canvas.dataset.page = String(i + 1);
+    return canvas;
+  });
+  showStoryPage(storyPage);
+  return storyCanvases;
+}
+function downloadStoryBlob(blob, name){
+  const a = document.createElement('a');
+  const url = URL.createObjectURL(blob);
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
 }
 async function shareStoryImage(){
   const y = readYearbook();
   const s = storyModel || collectWrap('year');
   const text = (y.word ? y.word + '. ' : '') + (y.goal || s.range.label);
   try {
-    const canvas = await renderStoryCanvas(s);
-    const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
-    if (!blob){ toast('הכרטיס מוכן לצילום מסך'); return; }
-    const file = new File([blob], 'wrapped.png', { type: 'image/png' });
-    if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file], title: 'הסיכום', text });
-    else if (navigator.share) await navigator.share({ title: 'הסיכום', text });
-    else toast('הכרטיס מוכן לצילום מסך');
+    const canvases = await renderStoryCanvases(s);
+    const blobs = [];
+    for (const canvas of canvases){
+      const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
+      if (blob) blobs.push(blob);
+    }
+    if (blobs.length < 2){ toast('הכרטיס מוכן לצילום מסך'); return; }
+    const files = blobs.map((blob, i) => new File([blob], 'wrapped-' + (i + 1) + '.png', { type: 'image/png' }));
+    if (navigator.canShare && navigator.canShare({ files: files })) await navigator.share({ files: files, title: 'הסיכום', text: text });
+    else {
+      files.forEach((file, i) => downloadStoryBlob(blobs[i], file.name));
+      toast('שתי התמונות ירדו למכשיר');
+    }
   } catch(e){ if (e && e.name !== 'AbortError') toast('הכרטיס מוכן לצילום מסך'); }
+}
+function stepStory(delta){
+  showStoryPage(storyPage + delta);
+}
+function onStoryPointerDown(e){
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  storyPointer = { x: e.clientX, y: e.clientY, id: e.pointerId };
+}
+function onStoryPointerUp(e){
+  if (!storyPointer || (e.pointerId != null && e.pointerId !== storyPointer.id)) return;
+  const dx = e.clientX - storyPointer.x;
+  const dy = e.clientY - storyPointer.y;
+  storyPointer = null;
+  if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) stepStory(dx < 0 ? 1 : -1);
+  else if (Math.abs(dx) < 14 && Math.abs(dy) < 14){
+    const rect = $('storyCard').getBoundingClientRect();
+    stepStory(e.clientX > rect.left + rect.width / 2 ? 1 : -1);
+  }
 }
 function geoCache(){ return LS.get('geoCache', {}); }
 async function maybeGeocode(events){
@@ -467,4 +528,10 @@ function initWrap(){
   if ($('storyClose')) $('storyClose').onclick = closeStory;
   if ($('storyShare')) $('storyShare').onclick = shareStoryImage;
   if ($('storyBack')) $('storyBack').addEventListener('click', e => { if (e.target.id === 'storyBack') closeStory(); });
+  const card = $('storyCard');
+  if (card){
+    card.addEventListener('pointerdown', onStoryPointerDown);
+    card.addEventListener('pointerup', onStoryPointerUp);
+    card.addEventListener('pointercancel', () => { storyPointer = null; });
+  }
 }

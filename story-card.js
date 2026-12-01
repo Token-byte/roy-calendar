@@ -1,5 +1,5 @@
 'use strict';
-/* One 9:16 Wrapped poster. The preview and the PNG are this same canvas. */
+/* Two 9:16 Wrapped story pages. The preview canvases are the exported PNGs. */
 (function (root, factory) {
   const api = factory();
   if (typeof module === 'object' && module.exports) module.exports = api;
@@ -8,303 +8,178 @@
   const FONT_FILES = [
     'fonts/anton-400.woff2',
     'fonts/varela-round-hebrew-400.woff2',
-    'fonts/varela-round-latin-400.woff2'
+    'fonts/varela-round-latin-400.woff2',
+    'fonts/rubik-400.woff2',
+    'fonts/rubik-500.woff2',
+    'fonts/rubik-700.woff2'
   ];
   const WIDTH = 1080;
   const HEIGHT = 1920;
   const INK = '#14234F';
+  const BG = '#1F3FA8';
   const ANTON = 'Anton, Impact, sans-serif';
-  const VARELA = '"Varela Round", "Arial Hebrew", Arial, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+  const VARELA = '"Varela Round", "Arial Hebrew", Arial, sans-serif';
+  const RUBIK = 'Rubik, "Varela Round", "Arial Hebrew", Arial, sans-serif';
   const EMOJI = '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+  const PAGE2 = { M: 72, NW: 444, NH: 300, top: 365, gap: 52, pad: 36 };
+  const PAGE2_ANGLES = [-2.0, 2.2, 1.6, -2.4, -1.8, 2.0, 2.0, -1.6];
 
   function requiredFontLoads(){
     return [
-      '400 42px "Anton"',
-      '400 268px "Anton"',
-      '400 160px "Anton"',
-      '400 32px "Varela Round"',
-      '400 40px "Varela Round"',
-      '400 72px "Varela Round"'
+      '400 40px "Anton"',
+      '400 128px "Anton"',
+      '400 210px "Anton"',
+      '400 34px "Varela Round"',
+      '400 76px "Varela Round"',
+      '400 28px Rubik',
+      '500 34px Rubik',
+      '700 96px Rubik'
     ];
   }
-
   function formatKm(n){
     return Math.round(Number(n) || 0).toLocaleString('en-US');
   }
-  function placesOf(far, cityNames){
-    if (far && far.place && Number(far.km) > 0){
-      return { flag: far.flag || '', place: String(far.place), km: formatKm(far.km) };
-    }
-    const names = (cityNames || []).filter(Boolean).slice(0, 4);
-    if (!names.length) return null;
-    return { cities: names.join(' · ') };
+  function notesPhrase(n){
+    return Number(n) === 1 ? 'פתק אחד' : (Number(n) || 0) + ' פתקים';
   }
-  function flagMetrics(n){
-    if (!n) return { rows: 0, per: 0, size: 0, blockH: 0 };
-    const rows = n > 18 ? 4 : n > 12 ? 3 : n > 6 ? 2 : 1;
-    const per = Math.ceil(n / rows);
-    const size = per >= 7 ? 70 : per >= 6 ? 92 : 108;
-    return { rows: rows, per: per, size: size, blockH: rows * (size + 16) };
+  function page2DetailGym(gym){
+    if (!gym || !gym.sessions || !gym.type) return '';
+    const n = gym.sessions;
+    const type = gym.type;
+    if (n === 1) return gym.oneHour ? 'אימון ' + type + ' אחד של שעה' : 'אימון ' + type + ' אחד';
+    return gym.oneHour ? n + ' אימוני ' + type + ' של שעה' : n + ' אימוני ' + type;
   }
-  function sessionPhrase(n){
-    if (n === 1) return 'אימון אחד';
-    return n + ' אימונים';
+  function page2Notes(input){
+    const person = input.person;
+    const gym = input.gym || { sessions: 0, hours: null, type: '', oneHour: false };
+    const gymValue = gym.hours != null ? String(gym.hours) : '0';
+    const colors = ['#F8F8F8', '#F88880', '#F8E878', '#A8C0F8', '#CEBEF6', '#ACE2C6', '#FCC89C', '#F8BED6'];
+    const rows = [
+      {
+        value: person ? person.name : 'X',
+        kind: person ? 'he' : 'num',
+        label: 'עם מי הייתי הכי הרבה',
+        detail: person ? (person.n === 1 ? 'פעם אחת ביומן' : person.n + ' פעמים ביומן') : ''
+      },
+      {
+        value: gymValue,
+        kind: 'num',
+        label: 'שעות במכון',
+        detail: page2DetailGym(gym)
+      },
+      {
+        value: String(Number(input.sportWeeks) || 0),
+        kind: 'num',
+        label: 'שבועות ברצף עם אימון',
+        detail: ''
+      },
+      {
+        value: input.busyMonth && input.busyMonth.name ? input.busyMonth.name : 'X',
+        kind: input.busyMonth && input.busyMonth.name ? 'he' : 'num',
+        label: 'החודש הכי עמוס',
+        detail: input.busyMonth && input.busyMonth.name ? notesPhrase(input.busyMonth.n) : ''
+      },
+      {
+        value: input.category && input.category.name ? input.category.name : 'X',
+        kind: input.category && input.category.name ? 'he' : 'num',
+        label: 'הקטגוריה המובילה',
+        detail: input.category && input.category.name && input.category.pct ? input.category.pct + '% מהפתקים' : ''
+      },
+      {
+        value: String(Number(input.days) || 0),
+        kind: 'num',
+        label: 'ימים עם פתק',
+        detail: Number(input.avg) === 1 ? 'פתק אחד ביום בממוצע' : (Number(input.avg) || 0) + ' פתקים ביום בממוצע'
+      },
+      {
+        value: input.books && input.books.n > 0 ? String(input.books.n) : 'X',
+        kind: 'num',
+        label: 'ספרים שקראתי',
+        detail: ''
+      },
+      {
+        value: input.peak && input.peak.label ? input.peak.label : 'X',
+        kind: 'num',
+        label: 'השיא של השנה',
+        detail: input.peak && input.peak.label ? notesPhrase(input.peak.n) : ''
+      }
+    ];
+    return rows.map((row, i) => ({
+      value: row.value,
+      kind: row.kind,
+      label: row.label,
+      detail: row.detail || '',
+      bg: colors[i],
+      angle: PAGE2_ANGLES[i]
+    }));
   }
-  function hourWord(n){
-    return n === 1 ? 'שעה' : 'שעות';
+  function sportSub(input){
+    const bits = [];
+    if (input.climb) bits.push(input.climb + ' טיפוס');
+    if (input.run) bits.push(input.run + ' ריצה');
+    return bits.join(' · ') || 'ספורט';
   }
-
-  function activityTile(act){
-    const gym = act.kind === 'gym';
-    const hours = act.hours;
-    return {
-      kind: gym ? 'gym' : 'sport',
-      kicker: gym ? 'חדר כושר' : (act.name || 'ספורט'),
-      value: hours ? String(hours) : String(act.sessions),
-      valueFont: 'anton',
-      sub: hours ? hourWord(hours) + ' · ' + sessionPhrase(act.sessions) : (act.sessions === 1 ? 'אימון' : 'אימונים')
-    };
-  }
-  function tileList(input, heroKind){
-    const out = [];
-    const act = input.activity;
-    if (act && act.sessions > 0 && heroKind !== 'activity') out.push(activityTile(act));
-    if (input.category && input.category.name && heroKind !== 'category'){
-      out.push({
-        kind: 'category',
-        catId: input.category.id || '',
-        kicker: 'מה עשיתי',
-        value: String(input.category.name),
-        valueFont: 'varela',
-        sub: input.category.pct ? input.category.pct + '%' : ''
-      });
-    }
-    if (input.person && input.person.name){
-      const n = Number(input.person.n) || 0;
-      out.push({
-        kind: 'person',
-        kicker: 'הכי הרבה זמן עם',
-        value: String(input.person.name),
-        valueFont: 'varela',
-        sub: n === 1 ? 'פעם אחת' : (n ? n + ' פעמים' : '')
-      });
-    }
-    if (input.books && input.books.n > 0){
-      out.push({
-        kind: 'books',
-        kicker: 'ספרים',
-        value: String(input.books.n),
-        valueFont: 'anton',
-        sub: input.books.title || (input.books.n === 1 ? 'ספר' : 'ספרים')
-      });
-    }
-    if (Number(input.workHours) >= 1 && heroKind !== 'work'){
-      const h = Math.round(Number(input.workHours));
-      out.push({
-        kind: 'work',
-        kicker: 'עבודה',
-        value: String(h),
-        valueFont: 'anton',
-        sub: hourWord(h)
-      });
-    }
-    if (Number(input.streak) >= 3){
-      out.push({
-        kind: 'streak',
-        kicker: 'רצף',
-        value: String(input.streak),
-        valueFont: 'anton',
-        sub: 'ימים עם פתק'
-      });
-    }
-    if (Number(input.notes) > 0 && heroKind !== 'notes'){
-      out.push({
-        kind: 'notes',
-        kicker: 'על הלוח',
-        value: String(input.notes),
-        valueFont: 'anton',
-        sub: 'פתקים'
-      });
-    }
-    if (input.word){
-      out.push({
-        kind: 'word',
-        kicker: 'המילה של השנה',
-        value: String(input.word),
-        valueFont: 'varela',
-        sub: input.goal || ''
-      });
-    } else if (input.goal){
-      out.push({
-        kind: 'word',
-        kicker: 'יעד',
-        value: String(input.goal),
-        valueFont: 'varela',
-        sub: ''
-      });
-    }
-    return out.slice(0, 4);
-  }
-  function paintColor(tile, used){
-    const catColors = {
-      travel: '#7EE0E8', family: '#7DDBA3', work: '#A9C7FF', study: '#C9B0FF',
-      culture: '#FFB4E0', admin: '#F0B45A', sport: '#FF8B84', other: '#FFE978'
-    };
-    const map = {
-      gym: '#FF8B84', sport: '#FF8B84', person: '#FFE978', books: '#C9B0FF',
-      work: '#A9C7FF', streak: '#FFFFFF', notes: '#E7EEFF', word: '#FFF4CC'
-    };
-    let color = tile.kind === 'category' ? (catColors[tile.catId] || '#7EE0E8') : (map[tile.kind] || '#FFFFFF');
-    const alts = ['#FFFFFF', '#FFE978', '#7EE0E8', '#C9B0FF', '#A9C7FF', '#FFB4E0', '#7DDBA3', '#F0B45A', '#FF8B84'];
-    if (used.has(color)) color = alts.find(c => !used.has(c)) || color;
-    used.add(color);
-    return color;
-  }
-  function countryHero(input){
-    const n = input.countries.length;
-    const flags = input.countries.map(c => c && c.flag).filter(Boolean);
-    const cities = Number(input.cityCount) || 0;
-    let sub = '';
-    if (cities === 1) sub = 'עיר אחת';
-    else if (cities > 1) sub = cities + ' ערים';
-    return {
-      kind: 'countries',
-      eye: input.eye || 'WRAPPED',
-      num: n,
-      label: n === 1 ? 'מדינה' : 'מדינות',
-      sub: sub,
-      flags: flags,
-      places: placesOf(input.far, input.cityNames)
-    };
-  }
-  function activityHero(input){
-    const act = input.activity;
-    const hours = act.hours;
-    return {
-      kind: 'activity',
-      eye: input.eye || 'WRAPPED',
-      num: hours || act.sessions,
-      label: hours ? hourWord(hours) : (act.kind === 'gym' ? 'אימונים בחדר כושר' : 'אימונים'),
-      sub: hours ? (act.kind === 'gym' ? 'חדר כושר · ' + sessionPhrase(act.sessions) : (act.name || '')) : '',
-      flags: [],
-      places: null
-    };
-  }
-  function notesHero(input){
-    return {
-      kind: 'notes',
-      eye: input.eye || 'WRAPPED',
-      num: Number(input.notes) || 0,
-      label: 'פתקים',
-      sub: '',
-      flags: [],
-      places: null
-    };
-  }
-  function buildPoster(input){
-    input = input || {};
-    input.countries = input.countries || [];
-    const hero = input.countries.length ? countryHero(input)
-      : (input.activity && input.activity.sessions) ? activityHero(input)
-      : notesHero(input);
-    let tiles = tileList(input, hero.kind);
-    if (!tiles.length){
-      tiles.push({
-        kind: 'word',
-        kicker: hero.eye || 'WRAPPED',
-        value: hero.places && hero.places.place ? hero.places.place : hero.label,
-        valueFont: 'varela',
-        sub: hero.sub || (hero.places && hero.places.km ? hero.places.km + ' ק״מ' : '')
-      });
-    }
-    const used = new Set();
-    tiles = tiles.map(tile => {
-      const bg = paintColor(tile, used);
-      return {
-        kind: tile.kind,
-        catId: tile.catId || '',
-        kicker: tile.kicker || '',
-        value: tile.value || '',
-        valueFont: tile.valueFont || 'varela',
-        sub: tile.sub || '',
-        bg: bg,
-        ink: INK
-      };
-    });
-    return { eye: hero.eye, hero: hero, tiles: tiles };
-  }
-  function caption(poster){
-    const h = poster.hero;
-    const bits = [String(h.num) + ' ' + h.label];
-    if (h.sub) bits.push(h.sub);
-    if (h.places && h.places.place) bits.push(h.places.place + ' ' + h.places.km + ' ק״מ');
-    else if (h.places && h.places.cities) bits.push(h.places.cities);
-    poster.tiles.forEach(t => bits.push([t.kicker, t.value, t.sub].filter(Boolean).join(' ')));
-    return bits.join(' · ');
-  }
-
-  function tileFrames(n, x, y, w, h, gap){
-    if (n <= 0 || h <= 8) return [];
-    if (n === 1) return [{ x: x, y: y, w: w, h: h }];
-    if (n === 2){
-      const hh = (h - gap) / 2;
-      return [
-        { x: x, y: y, w: w, h: hh },
-        { x: x, y: y + hh + gap, w: w, h: hh }
-      ];
-    }
-    if (n === 3){
-      const topH = Math.round((h - gap) * 0.5);
-      const botH = h - gap - topH;
-      const ww = (w - gap) / 2;
-      return [
-        { x: x, y: y, w: w, h: topH },
-        { x: x + ww + gap, y: y + topH + gap, w: ww, h: botH },
-        { x: x, y: y + topH + gap, w: ww, h: botH }
-      ];
-    }
-    const hh = (h - gap) / 2;
-    const ww = (w - gap) / 2;
-    const row2 = y + hh + gap;
+  function page1Notes(input){
     return [
-      { x: x + ww + gap, y: y, w: ww, h: hh },
-      { x: x, y: y, w: ww, h: hh },
-      { x: x + ww + gap, y: row2, w: ww, h: hh },
-      { x: x, y: row2, w: ww, h: hh }
+      { kind: 'work', value: String(Math.round(Number(input.workHours) || 0)), valueKind: 'num', label: 'שעות של עבודה ופגישות', detail: '', bg: '#A9C7FF', angle: -2 },
+      { kind: 'sport', value: String(Number(input.sport) || 0), valueKind: 'num', label: 'אימונים', detail: sportSub(input), bg: '#FF8B84', angle: 2.2 },
+      { kind: 'streak', value: String(Number(input.streak) || 0), valueKind: 'num', label: 'ימים ברצף עם פתק', detail: 'הרצף הכי ארוך', bg: '#FFE978', angle: 1.6 },
+      { kind: 'busiest', value: input.busiest || 'X', valueKind: input.busiest ? 'he' : 'num', label: 'היום הכי עמוס', detail: input.busiest ? notesPhrase(input.busiestN) : '', bg: '#FFFFFF', angle: -2.4 }
     ];
   }
-  function layout(poster, W, H){
-    W = W || WIDTH;
-    H = H || HEIGHT;
-    const hero = poster.hero;
-    const fm = flagMetrics((hero.flags || []).length);
-    const eyeY = 148;
-    const numBaseline = 456;
-    const labelY = 568;
-    let y = labelY;
-    const subY = hero.sub ? 646 : 0;
-    if (hero.sub) y = subY;
-    let flagsTop = 0;
-    if (fm.rows){
-      flagsTop = y + 44;
-      y = flagsTop + fm.blockH;
+  function placesOf(input){
+    const countries = input.countries || [];
+    const names = (input.cityNames || []).filter(Boolean).slice(0, 8);
+    const far = input.far;
+    if (!countries.length && !names.length && !(far && far.place)) return null;
+    let farLine = '';
+    if (far && far.place && Number(far.km) > 0){
+      farLine = 'הכי רחוק מהוד השרון: ' + (far.flag ? far.flag + ' ' : '') + far.place + ' · ' + formatKm(far.km) + ' ק״מ';
     }
-    let pillY = 0;
-    const pillH = hero.places ? 76 : 0;
-    if (hero.places){
-      pillY = y + 26;
-      y = pillY + pillH;
-    }
-    const tilesTop = y + 34;
-    const gap = 14;
-    const frames = tileFrames((poster.tiles || []).length, 0, tilesTop, W, H - tilesTop, gap);
-    const contentBottom = frames.length ? frames[frames.length - 1].y + frames[frames.length - 1].h : tilesTop;
+    const n = countries.length;
+    const c = Number(input.cityCount) || names.length;
+    const head = (n === 1 ? 'מדינה אחת' : n + ' מדינות') + ' · ' + (c === 1 ? 'עיר אחת' : c + ' ערים');
     return {
-      W: W, H: H, eyeY: eyeY, numBaseline: numBaseline, labelY: labelY, subY: subY,
-      flagsTop: flagsTop, flag: fm, pillY: pillY, pillH: pillH, tilesTop: tilesTop,
-      tiles: frames.map((frame, i) => Object.assign({ tile: poster.tiles[i] }, frame)),
-      contentBottom: contentBottom
+      head: head,
+      flags: countries.map(item => item && item.flag).filter(Boolean),
+      cities: names.join(' · '),
+      farLine: farLine
     };
+  }
+  function buildStory(input){
+    input = input || {};
+    const eye = input.eye || 'WRAPPED';
+    return {
+      pages: [
+        {
+          id: 'dash',
+          eye: eye,
+          title: input.label || 'השנה שלך על הלוח',
+          total: Number(input.notes) || 0,
+          heroLabel: 'פתקים הודבקו על הלוח',
+          notes: page1Notes(input),
+          places: placesOf(input),
+          dot: 0
+        },
+        {
+          id: 'more',
+          eye: eye,
+          title: 'עוד מהשנה שלך',
+          subtitle: 'מה עוד היה ביומן השנה',
+          notes: page2Notes(input),
+          dot: 1
+        }
+      ]
+    };
+  }
+  function caption(story){
+    const pages = story && story.pages ? story.pages : [];
+    return pages.map(page => {
+      const bits = [page.eye, page.title];
+      (page.notes || []).forEach(note => bits.push([note.value, note.label, note.detail].filter(Boolean).join(' ')));
+      if (page.places) bits.push(page.places.head, page.places.cities, page.places.farLine);
+      return bits.filter(Boolean).join(' · ');
+    }).join(' | ');
   }
 
   function roundRect(ctx, x, y, w, h, r){
@@ -317,196 +192,277 @@
     ctx.arcTo(x, y, x + w, y, rr);
     ctx.closePath();
   }
-  function fitSize(ctx, text, maxWidth, family, maxSize, minSize){
-    let size = Math.floor(maxSize);
-    const min = Math.floor(minSize);
-    while (size > min){
-      ctx.font = '400 ' + size + 'px ' + family;
-      if (ctx.measureText(text).width <= maxWidth) return size;
-      size -= 2;
+  function drawDots(ctx, active){
+    const y = 1840;
+    [WIDTH / 2 - 16, WIDTH / 2 + 16].forEach((x, j) => {
+      const on = j === active;
+      ctx.beginPath();
+      ctx.fillStyle = on ? 'rgba(255,255,255,1)' : 'rgba(255,255,255,0.35)';
+      ctx.arc(x, y, on ? 9 : 6, 0, Math.PI * 2);
+      ctx.fill();
+    });
+  }
+  function drawTracked(ctx, text, right, y, size, color, spacing){
+    ctx.font = '400 ' + size + 'px ' + ANTON;
+    ctx.fillStyle = color;
+    ctx.textBaseline = 'top';
+    ctx.textAlign = 'left';
+    ctx.direction = 'ltr';
+    const widths = [...text].map(ch => ctx.measureText(ch).width);
+    const total = widths.reduce((sum, w) => sum + w, 0) + spacing * Math.max(0, text.length - 1);
+    let x = right - total;
+    [...text].forEach((ch, i) => {
+      ctx.fillText(ch, x, y);
+      x += widths[i] + spacing;
+    });
+  }
+  function wrapLines(ctx, text, maxWidth){
+    const words = String(text || '').split(' ').filter(Boolean);
+    const lines = [];
+    let cur = '';
+    words.forEach(word => {
+      const next = cur ? cur + ' ' + word : word;
+      if (ctx.measureText(next).width <= maxWidth) cur = next;
+      else {
+        if (cur) lines.push(cur);
+        cur = word;
+      }
+    });
+    if (cur) lines.push(cur);
+    return lines;
+  }
+  function drawTape(ctx, w){
+    ctx.save();
+    ctx.rotate(-3 * Math.PI / 180);
+    ctx.fillStyle = 'rgba(255,255,255,0.55)';
+    const tw = Math.max(72, Math.round(w * 0.22));
+    const th = Math.max(16, Math.round(w * 0.045));
+    ctx.fillRect(-tw / 2, -th / 2, tw, th);
+    ctx.restore();
+  }
+  function drawPage1Note(ctx, note, cx, cy, w, h){
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(note.angle * Math.PI / 180);
+    ctx.save();
+    ctx.shadowColor = 'rgba(8,16,60,0.28)';
+    ctx.shadowBlur = 16;
+    ctx.shadowOffsetY = 12;
+    roundRect(ctx, -w / 2, -h / 2, w, h, 8);
+    ctx.fillStyle = note.bg;
+    ctx.fill();
+    ctx.restore();
+    ctx.save();
+    ctx.translate(0, -h / 2);
+    drawTape(ctx, w);
+    ctx.restore();
+    const right = w / 2 - 28;
+    let y = -h / 2 + 36;
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'top';
+    ctx.fillStyle = INK;
+    if (note.valueKind === 'num'){
+      ctx.direction = 'ltr';
+      ctx.font = '400 92px ' + ANTON;
+    } else {
+      ctx.direction = 'rtl';
+      ctx.font = '400 54px ' + VARELA;
     }
-    return min;
+    ctx.fillText(note.value, right, y);
+    y += note.valueKind === 'num' ? 100 : 68;
+    ctx.direction = 'rtl';
+    ctx.font = '400 28px ' + VARELA;
+    ctx.fillStyle = INK;
+    wrapLines(ctx, note.label, w - 56).forEach(line => {
+      ctx.fillText(line, right, y);
+      y += 34;
+    });
+    if (note.detail){
+      ctx.font = '400 22px ' + VARELA;
+      ctx.fillStyle = 'rgba(0,0,0,0.55)';
+      ctx.fillText(note.detail, right, y + 6);
+    }
+    ctx.restore();
   }
-  function ellipsize(ctx, text, maxWidth, family, size){
-    ctx.font = '400 ' + size + 'px ' + family;
-    if (ctx.measureText(text).width <= maxWidth) return text;
-    let s = String(text);
-    while (s.length > 1 && ctx.measureText(s + '…').width > maxWidth) s = s.slice(0, -1);
-    return s + '…';
-  }
-  function paintBackground(ctx, W, H){
-    const g = ctx.createLinearGradient(0, 0, 0, H);
-    g.addColorStop(0, '#2A56DC');
-    g.addColorStop(0.38, '#1C41B4');
-    g.addColorStop(1, '#101A48');
-    ctx.fillStyle = g;
-    ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = 'rgba(255,255,255,0.055)';
-    ctx.beginPath();
-    ctx.arc(180, 390, 300, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = 'rgba(126,224,232,0.16)';
-    ctx.beginPath();
-    ctx.arc(W - 40, 150, 180, 0, Math.PI * 2);
-    ctx.fill();
-  }
-  function drawFlags(ctx, flags, box, fm){
-    if (!flags.length) return;
-    const per = fm.per;
-    const rows = fm.rows;
-    const gapX = 16;
-    let size = fm.size;
+  function drawFlags(ctx, flags, right, y, maxWidth, size){
+    if (!flags.length) return y;
     ctx.font = size + 'px ' + EMOJI;
-    let fw = Math.max(ctx.measureText(flags[0]).width || 0, size * 1.05);
-    while (size > 44 && per * fw + (per - 1) * gapX > box.w){
-      size -= 4;
-      ctx.font = size + 'px ' + EMOJI;
-      fw = Math.max(ctx.measureText(flags[0]).width || 0, size * 1.05);
-    }
-    const rowH = size + 8;
-    const gridH = rows * rowH + (rows - 1) * 8;
-    let y = box.y + Math.max(0, (box.h - gridH) / 2);
-    ctx.textAlign = 'center';
+    ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     ctx.direction = 'ltr';
-    ctx.font = size + 'px ' + EMOJI;
-    for (let r = 0; r < rows; r++){
-      const slice = flags.slice(r * per, r * per + per);
-      const rowW = slice.length * fw + (slice.length - 1) * gapX;
-      let x = box.x + (box.w + rowW) / 2 - fw / 2;
-      const cy = y + rowH / 2;
-      for (let i = 0; i < slice.length; i++){
-        ctx.fillText(slice[i], x, cy);
-        x -= fw + gapX;
-      }
-      y += rowH + 8;
-    }
-  }
-  function drawPlaces(ctx, places, cx, y, maxW){
-    if (!places) return;
-    const size = 34;
-    const h = 76;
-    ctx.textBaseline = 'middle';
-    ctx.fillStyle = 'rgba(255,255,255,0.16)';
-    if (places.cities){
-      ctx.font = '400 ' + size + 'px ' + VARELA;
-      const shown = ellipsize(ctx, places.cities, maxW - 64, VARELA, size);
-      const tw = ctx.measureText(shown).width;
-      const w = Math.min(maxW, tw + 56);
-      roundRect(ctx, cx - w / 2, y, w, h, h / 2);
-      ctx.fill();
-      ctx.fillStyle = '#FFFFFF';
-      ctx.textAlign = 'center';
-      ctx.direction = 'rtl';
-      ctx.font = '400 ' + size + 'px ' + VARELA;
-      ctx.fillText(shown, cx, y + h / 2 + 1);
-      return;
-    }
-    const parts = [];
-    if (places.flag) parts.push({ text: places.flag, font: EMOJI });
-    parts.push({ text: places.place, font: VARELA });
-    parts.push({ text: '·', font: VARELA });
-    parts.push({ text: places.km, font: VARELA });
-    parts.push({ text: 'ק״מ', font: VARELA });
-    const gap = 12;
-    const widths = parts.map(p => {
-      ctx.font = '400 ' + size + 'px ' + p.font;
-      return ctx.measureText(p.text).width;
+    const gap = 10;
+    const sample = ctx.measureText(flags[0]).width || size;
+    const fw = Math.max(sample, size * 0.9);
+    let per = Math.max(1, Math.floor((maxWidth + gap) / (fw + gap)));
+    per = Math.min(per, 10, flags.length);
+    let row = 0;
+    flags.forEach((flag, i) => {
+      const col = i % per;
+      if (col === 0 && i) row += 1;
+      const x = right - col * (fw + gap);
+      ctx.fillText(flag, x, y + row * (size + 12) + size / 2);
     });
-    const total = widths.reduce((a, b) => a + b, 0) + gap * (parts.length - 1);
-    const w = Math.min(maxW, total + 56);
-    roundRect(ctx, cx - w / 2, y, w, h, h / 2);
-    ctx.fill();
+    return y + (row + 1) * (size + 12);
+  }
+  function paintPage1(ctx, page){
+    ctx.fillStyle = BG;
+    ctx.fillRect(0, 0, WIDTH, HEIGHT);
+    const right = WIDTH - 56;
+    drawTracked(ctx, page.eye || 'WRAPPED', right, 88, 36, '#D5E4FF', 4);
+    ctx.font = '400 48px ' + VARELA;
     ctx.fillStyle = '#FFFFFF';
     ctx.textAlign = 'right';
+    ctx.textBaseline = 'top';
+    ctx.direction = 'rtl';
+    ctx.fillText(page.title || '', right, 150);
+    ctx.font = '400 200px ' + ANTON;
     ctx.direction = 'ltr';
-    let cursor = cx + Math.min(total, maxW - 56) / 2;
-    parts.forEach((p, i) => {
-      ctx.font = '400 ' + size + 'px ' + p.font;
-      ctx.fillText(p.text, cursor, y + h / 2 + 1);
-      cursor -= widths[i] + gap;
-    });
-  }
-  function drawHero(ctx, hero, L){
-    const cx = L.W / 2;
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'alphabetic';
-    ctx.direction = 'ltr';
-    ctx.fillStyle = '#D6E4FF';
-    ctx.font = '400 42px ' + ANTON;
-    if ('letterSpacing' in ctx) ctx.letterSpacing = '8px';
-    ctx.fillText(hero.eye || 'WRAPPED', cx, L.eyeY);
-    if ('letterSpacing' in ctx) ctx.letterSpacing = '0px';
-    ctx.fillStyle = '#7EE0E8';
-    roundRect(ctx, cx - 42, L.eyeY + 22, 84, 8, 4);
-    ctx.fill();
-
     ctx.fillStyle = '#FFFFFF';
-    ctx.font = '400 268px ' + ANTON;
-    ctx.direction = 'ltr';
-    ctx.textAlign = 'center';
-    ctx.fillText(String(hero.num), cx, L.numBaseline);
-
-    ctx.font = '400 72px ' + VARELA;
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillText(String(page.total), right, 430);
+    ctx.font = '400 28px ' + VARELA;
+    ctx.fillStyle = '#E7ECFF';
+    ctx.direction = 'rtl';
+    ctx.textBaseline = 'top';
+    ctx.fillText(page.heroLabel || '', right, 456);
+    const nw = 456;
+    const nh = 270;
+    const gapX = 40;
+    const gapY = 36;
+    const top = 530;
+    const leftX = 48 + nw / 2;
+    const rightX = WIDTH - 48 - nw / 2;
+    const coords = [
+      [rightX, top + nh / 2],
+      [leftX, top + nh / 2],
+      [rightX, top + nh + gapY + nh / 2],
+      [leftX, top + nh + gapY + nh / 2]
+    ];
+    page.notes.forEach((note, i) => drawPage1Note(ctx, note, coords[i][0], coords[i][1], nw, nh));
+    if (page.places){
+      const x = 48;
+      const y = 1188;
+      const w = WIDTH - 96;
+      const innerRight = x + w - 28;
+      ctx.font = '400 32px ' + VARELA;
+      const headH = 40;
+      ctx.font = '52px ' + EMOJI;
+      const flagRows = Math.max(1, Math.ceil(page.places.flags.length / 10));
+      const flagsH = flagRows * 64;
+      ctx.font = '400 30px ' + VARELA + ', ' + EMOJI;
+      const cityLines = wrapLines(ctx, page.places.cities, w - 56);
+      const farLines = page.places.farLine ? wrapLines(ctx, page.places.farLine, w - 56) : [];
+      const h = 36 + headH + 16 + flagsH + 12 + cityLines.length * 42 + (farLines.length ? 16 + farLines.length * 42 : 0) + 28;
+      ctx.fillStyle = 'rgba(255,255,255,0.08)';
+      roundRect(ctx, x, y, w, h, 18);
+      ctx.fill();
+      let ty = y + 28;
+      ctx.font = '400 32px ' + VARELA;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'top';
+      ctx.direction = 'rtl';
+      ctx.fillText(page.places.head, innerRight, ty);
+      ty = drawFlags(ctx, page.places.flags, innerRight, ty + 48, w - 56, 54);
+      ctx.font = '400 30px ' + VARELA + ', ' + EMOJI;
+      ctx.fillStyle = '#FFFFFF';
+      ctx.direction = 'rtl';
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'top';
+      cityLines.forEach(line => {
+        ctx.fillText(line, innerRight, ty + 10);
+        ty += 42;
+      });
+      farLines.forEach((line, i) => {
+        ctx.fillText(line, innerRight, ty + (i === 0 ? 18 : 42));
+        ty += i === 0 ? 18 : 42;
+      });
+    }
+    drawDots(ctx, page.dot);
+  }
+  function rubikSize(ctx, maxWidth){
+    let size = 96;
+    while (size > 48){
+      ctx.font = '700 ' + size + 'px ' + RUBIK;
+      if (ctx.measureText('אוקטובר').width <= maxWidth) return size;
+      size -= 2;
+    }
+    return size;
+  }
+  function paintPage2(ctx, page){
+    ctx.fillStyle = BG;
+    ctx.fillRect(0, 0, WIDTH, HEIGHT);
+    const right = WIDTH - PAGE2.M;
+    drawTracked(ctx, page.eye || 'WRAPPED', right, 110, 40, '#D5E4FF', 7);
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'top';
     ctx.direction = 'rtl';
     ctx.fillStyle = '#FFFFFF';
-    ctx.fillText(hero.label || '', cx, L.labelY);
-    if (hero.sub && L.subY){
-      ctx.font = '400 40px ' + VARELA;
-      ctx.fillStyle = '#D6E4FF';
-      ctx.fillText(hero.sub, cx, L.subY);
-    }
-    if (hero.flags && hero.flags.length && L.flagsTop){
-      drawFlags(ctx, hero.flags, {
-        x: 48, y: L.flagsTop, w: L.W - 96, h: L.flag.blockH
-      }, L.flag);
-    }
-    if (hero.places && L.pillY) drawPlaces(ctx, hero.places, cx, L.pillY, L.W - 80);
-  }
-  function drawTile(ctx, frame){
-    const t = frame.tile;
-    if (!t) return;
-    ctx.fillStyle = t.bg;
-    roundRect(ctx, frame.x, frame.y, frame.w, frame.h, frame.w > 700 ? 0 : 0);
-    ctx.fill();
-    const pad = 48;
-    const inner = Math.max(40, frame.w - pad * 2);
-    const family = t.valueFont === 'anton' ? ANTON : VARELA;
-    const maxValue = t.valueFont === 'anton'
-      ? Math.min(frame.w > 700 ? 200 : 156, frame.h * 0.4)
-      : Math.min(frame.w > 700 ? 112 : 84, frame.h * 0.28);
-    const valueSize = fitSize(ctx, t.value, inner, family, maxValue, 36);
-    const kickerSize = 32;
-    const subSize = 34;
-    const lines = [{ text: t.kicker, size: kickerSize, font: VARELA, color: 'rgba(20,35,79,0.62)', dir: 'rtl' }];
-    lines.push({ text: t.value, size: valueSize, font: family, color: t.ink || INK, dir: t.valueFont === 'anton' ? 'ltr' : 'rtl' });
-    if (t.sub){
-      const sub = ellipsize(ctx, t.sub, inner, VARELA, subSize);
-      lines.push({ text: sub, size: subSize, font: VARELA, color: 'rgba(20,35,79,0.78)', dir: 'rtl' });
-    }
-    const gap = 18;
-    const block = lines.reduce((sum, ln) => sum + ln.size, 0) + gap * (lines.length - 1);
-    let cy = frame.y + (frame.h - block) / 2;
-    const cx = frame.x + frame.w / 2;
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    lines.forEach(ln => {
-      cy += ln.size / 2;
-      ctx.font = '400 ' + ln.size + 'px ' + ln.font;
-      ctx.fillStyle = ln.color;
-      ctx.direction = ln.dir;
-      ctx.fillText(ln.text, cx, cy);
-      cy += ln.size / 2 + gap;
+    ctx.font = '400 76px ' + VARELA;
+    ctx.fillText(page.title, right, 170);
+    ctx.fillStyle = '#D5E4FF';
+    ctx.font = '400 34px ' + VARELA;
+    ctx.fillText(page.subtitle, right, 272);
+    const maxText = PAGE2.NW - PAGE2.pad * 2;
+    const heSize = rubikSize(ctx, maxText);
+    // Anton 128 getbbox("8")[3] from the approved generator. Labels share that offset.
+    const numBox = 152;
+    page.notes.forEach((note, i) => {
+      const row = Math.floor(i / 2);
+      const col = i % 2;
+      const cx = col === 0 ? WIDTH - PAGE2.M - PAGE2.NW / 2 : PAGE2.M + PAGE2.NW / 2;
+      const cy = PAGE2.top + PAGE2.NH / 2 + row * (PAGE2.NH + PAGE2.gap);
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(note.angle * Math.PI / 180);
+      ctx.save();
+      ctx.shadowColor = 'rgba(8,16,60,0.31)';
+      ctx.shadowBlur = 16;
+      ctx.shadowOffsetX = 2;
+      ctx.shadowOffsetY = 12;
+      roundRect(ctx, -PAGE2.NW / 2, -PAGE2.NH / 2, PAGE2.NW, PAGE2.NH, 10);
+      ctx.fillStyle = note.bg;
+      ctx.fill();
+      ctx.restore();
+      const ox = -PAGE2.NW / 2;
+      const oy = -PAGE2.NH / 2;
+      ctx.save();
+      ctx.translate(ox + PAGE2.NW / 2, oy - 18 + 18);
+      ctx.rotate(-3 * Math.PI / 180);
+      ctx.fillStyle = 'rgba(255,255,255,0.549)';
+      ctx.fillRect(-65, -18, 130, 36);
+      ctx.restore();
+      const R = ox + PAGE2.NW - PAGE2.pad;
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'top';
+      ctx.fillStyle = INK;
+      if (note.kind === 'num'){
+        ctx.direction = 'ltr';
+        ctx.font = '400 128px ' + ANTON;
+        ctx.fillText(note.value, R, oy + 36);
+      } else {
+        ctx.direction = 'rtl';
+        ctx.font = '700 ' + heSize + 'px ' + RUBIK;
+        ctx.fillText(note.value, R, oy + 50);
+      }
+      const labelY = oy + 36 + numBox + 16;
+      ctx.direction = 'rtl';
+      ctx.font = '500 34px ' + RUBIK;
+      ctx.fillStyle = INK;
+      ctx.fillText(note.label, R, labelY);
+      if (note.detail){
+        ctx.font = '400 28px ' + RUBIK;
+        ctx.fillStyle = 'rgba(0,0,0,0.549)';
+        ctx.fillText(note.detail, R, labelY + 48);
+      }
+      ctx.restore();
     });
+    drawDots(ctx, page.dot);
   }
-  function paint(ctx, poster, W, H){
-    W = W || WIDTH;
-    H = H || HEIGHT;
-    const L = layout(poster, W, H);
-    paintBackground(ctx, W, H);
-    drawHero(ctx, poster.hero, L);
-    L.tiles.forEach(frame => drawTile(ctx, frame));
-    return L;
+  function paint(ctx, page){
+    if (!page) return;
+    if (page.id === 'more') paintPage2(ctx, page);
+    else paintPage1(ctx, page);
   }
 
   return {
@@ -514,8 +470,8 @@
     requiredFontLoads: requiredFontLoads,
     WIDTH: WIDTH,
     HEIGHT: HEIGHT,
-    buildPoster: buildPoster,
-    layout: layout,
+    PAGE2: PAGE2,
+    buildStory: buildStory,
     paint: paint,
     caption: caption
   };
