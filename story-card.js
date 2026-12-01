@@ -134,12 +134,14 @@
     if (!countries.length && !names.length && !(far && far.place)) return null;
     let farLine = '';
     if (far && far.place && Number(far.km) > 0){
-      farLine = 'הכי רחוק מהוד השרון: ' + (far.flag ? far.flag + ' ' : '') + far.place + ' · ' + formatKm(far.km) + ' ק״מ';
+      const flag = far.flag ? '\u2066' + far.flag + '\u2069 ' : '';
+      farLine = 'הכי רחוק מהוד השרון: ' + flag + far.place + ' · ' + formatKm(far.km) + ' ק״מ';
     }
     const n = countries.length;
     const c = Number(input.cityCount) || names.length;
     const head = (n === 1 ? 'מדינה אחת' : n + ' מדינות') + ' · ' + (c === 1 ? 'עיר אחת' : c + ' ערים');
     return {
+      title: 'איפה היית',
       head: head,
       flags: countries.map(item => item && item.flag).filter(Boolean),
       cities: names.join(' · '),
@@ -177,7 +179,7 @@
     return pages.map(page => {
       const bits = [page.eye, page.title];
       (page.notes || []).forEach(note => bits.push([note.value, note.label, note.detail].filter(Boolean).join(' ')));
-      if (page.places) bits.push(page.places.head, page.places.cities, page.places.farLine);
+      if (page.places) bits.push(page.places.title, page.places.head, page.places.cities, page.places.farLine);
       return bits.filter(Boolean).join(' · ');
     }).join(' | ');
   }
@@ -284,25 +286,52 @@
     }
     ctx.restore();
   }
-  function drawFlags(ctx, flags, right, y, maxWidth, size){
-    if (!flags.length) return y;
+  function layoutFlags(ctx, flags, maxWidth, size){
+    const list = (flags || []).filter(Boolean);
+    ctx.save();
     ctx.font = size + 'px ' + EMOJI;
+    const gap = 14;
+    const bearing = Math.ceil(size * 0.2);
+    const slots = list.map(flag => {
+      const measured = ctx.measureText(flag).width || 0;
+      const glyph = Math.max(measured, size);
+      return { flag: flag, slot: glyph + bearing * 2 };
+    });
+    ctx.restore();
+    const rows = [];
+    let row = [];
+    let used = 0;
+    slots.forEach(item => {
+      const add = row.length ? gap + item.slot : item.slot;
+      if (row.length && used + add > maxWidth){
+        rows.push(row);
+        row = [item];
+        used = item.slot;
+      } else {
+        row.push(item);
+        used += add;
+      }
+    });
+    if (row.length) rows.push(row);
+    return { rows: rows, rowH: size + bearing + 8, gap: gap, bearing: bearing, size: size };
+  }
+  function drawFlagRows(ctx, layout, right, y){
+    if (!layout.rows.length) return y;
+    ctx.save();
+    ctx.font = layout.size + 'px ' + EMOJI;
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     ctx.direction = 'ltr';
-    const gap = 10;
-    const sample = ctx.measureText(flags[0]).width || size;
-    const fw = Math.max(sample, size * 0.9);
-    let per = Math.max(1, Math.floor((maxWidth + gap) / (fw + gap)));
-    per = Math.min(per, 10, flags.length);
-    let row = 0;
-    flags.forEach((flag, i) => {
-      const col = i % per;
-      if (col === 0 && i) row += 1;
-      const x = right - col * (fw + gap);
-      ctx.fillText(flag, x, y + row * (size + 12) + size / 2);
+    layout.rows.forEach((row, r) => {
+      let x = right;
+      const cy = y + r * layout.rowH + layout.rowH / 2;
+      row.forEach(item => {
+        ctx.fillText(item.flag, x - layout.bearing, cy);
+        x -= item.slot + layout.gap;
+      });
     });
-    return y + (row + 1) * (size + 12);
+    ctx.restore();
+    return y + layout.rows.length * layout.rowH;
   }
   function paintPage1(ctx, page){
     ctx.fillStyle = BG;
@@ -339,46 +368,75 @@
       [leftX, top + nh + gapY + nh / 2]
     ];
     page.notes.forEach((note, i) => drawPage1Note(ctx, note, coords[i][0], coords[i][1], nw, nh));
-    if (page.places){
-      const x = 48;
-      const y = 1188;
-      const w = WIDTH - 96;
-      const innerRight = x + w - 28;
-      ctx.font = '400 32px ' + VARELA;
-      const headH = 40;
-      ctx.font = '52px ' + EMOJI;
-      const flagRows = Math.max(1, Math.ceil(page.places.flags.length / 10));
-      const flagsH = flagRows * 64;
-      ctx.font = '400 30px ' + VARELA + ', ' + EMOJI;
-      const cityLines = wrapLines(ctx, page.places.cities, w - 56);
-      const farLines = page.places.farLine ? wrapLines(ctx, page.places.farLine, w - 56) : [];
-      const h = 36 + headH + 16 + flagsH + 12 + cityLines.length * 42 + (farLines.length ? 16 + farLines.length * 42 : 0) + 28;
-      ctx.fillStyle = 'rgba(255,255,255,0.08)';
-      roundRect(ctx, x, y, w, h, 18);
-      ctx.fill();
-      let ty = y + 28;
-      ctx.font = '400 32px ' + VARELA;
-      ctx.fillStyle = '#FFFFFF';
-      ctx.textAlign = 'right';
-      ctx.textBaseline = 'top';
-      ctx.direction = 'rtl';
-      ctx.fillText(page.places.head, innerRight, ty);
-      ty = drawFlags(ctx, page.places.flags, innerRight, ty + 48, w - 56, 54);
-      ctx.font = '400 30px ' + VARELA + ', ' + EMOJI;
-      ctx.fillStyle = '#FFFFFF';
-      ctx.direction = 'rtl';
-      ctx.textAlign = 'right';
-      ctx.textBaseline = 'top';
-      cityLines.forEach(line => {
-        ctx.fillText(line, innerRight, ty + 10);
-        ty += 42;
-      });
-      farLines.forEach((line, i) => {
-        ctx.fillText(line, innerRight, ty + (i === 0 ? 18 : 42));
-        ty += i === 0 ? 18 : 42;
-      });
-    }
+    if (page.places) paintPlaces(ctx, page.places);
     drawDots(ctx, page.dot);
+  }
+  function paintPlaces(ctx, places){
+    const x = 48;
+    const y = 1188;
+    const w = WIDTH - 96;
+    const padX = 44;
+    const innerRight = x + w - padX;
+    const innerW = w - padX * 2;
+    const flagSize = 50;
+    ctx.font = '400 30px ' + VARELA + ', ' + EMOJI;
+    const cityLines = wrapLines(ctx, places.cities, innerW);
+    const farLines = places.farLine ? wrapLines(ctx, places.farLine, innerW) : [];
+    const flags = layoutFlags(ctx, places.flags, innerW, flagSize);
+    const titleH = 36;
+    const headH = 46;
+    const lineH = 42;
+    const flagsH = flags.rows.length ? flags.rows.length * flags.rowH + 8 : 0;
+    const farH = farLines.length ? 10 + farLines.length * lineH : 0;
+    let h = 28 + titleH + headH + flagsH + cityLines.length * lineH + farH + 28;
+    const maxBottom = 1788;
+    if (y + h > maxBottom) h = maxBottom - y;
+    ctx.save();
+    roundRect(ctx, x, y, w, h, 18);
+    ctx.fillStyle = 'rgba(255,255,255,0.08)';
+    ctx.fill();
+    ctx.clip();
+    let ty = y + 26;
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'top';
+    ctx.direction = 'rtl';
+    ctx.font = '400 26px ' + VARELA;
+    ctx.fillStyle = '#D5E4FF';
+    ctx.fillText(places.title || 'איפה היית', innerRight, ty);
+    ty += titleH;
+    ctx.font = '400 32px ' + VARELA;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillText(places.head || '', innerRight, ty);
+    ty += headH;
+    if (flags.rows.length){
+      ty = drawFlagRows(ctx, flags, innerRight, ty);
+      ty += 8;
+    }
+    ctx.font = '400 30px ' + VARELA + ', ' + EMOJI;
+    ctx.fillStyle = '#FFFFFF';
+    ctx.direction = 'rtl';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'top';
+    cityLines.forEach(line => {
+      ctx.fillText(line, innerRight, ty);
+      ty += lineH;
+    });
+    if (farLines.length) ty += 10;
+    farLines.forEach(line => {
+      ctx.fillText(line, innerRight, ty);
+      ty += lineH;
+    });
+    ctx.restore();
+  }
+  function inkOffset(metrics, fallback){
+    if (metrics && typeof metrics.actualBoundingBoxDescent === 'number' &&
+        (metrics.actualBoundingBoxDescent || metrics.actualBoundingBoxAscent)){
+      return {
+        ascent: metrics.actualBoundingBoxAscent || 0,
+        descent: metrics.actualBoundingBoxDescent
+      };
+    }
+    return { ascent: 0, descent: fallback };
   }
   function rubikSize(ctx, maxWidth){
     let size = 96;
@@ -405,8 +463,7 @@
     ctx.fillText(page.subtitle, right, 272);
     const maxText = PAGE2.NW - PAGE2.pad * 2;
     const heSize = rubikSize(ctx, maxText);
-    // Anton 128 getbbox("8")[3] from the approved generator. Labels share that offset.
-    const numBox = 152;
+    const subGap = 12;
     page.notes.forEach((note, i) => {
       const row = Math.floor(i / 2);
       const col = i % 2;
@@ -436,19 +493,21 @@
       ctx.textAlign = 'right';
       ctx.textBaseline = 'top';
       ctx.fillStyle = INK;
+      const valueY = note.kind === 'num' ? oy + 36 : oy + 50;
       if (note.kind === 'num'){
         ctx.direction = 'ltr';
         ctx.font = '400 128px ' + ANTON;
-        ctx.fillText(note.value, R, oy + 36);
       } else {
         ctx.direction = 'rtl';
         ctx.font = '700 ' + heSize + 'px ' + RUBIK;
-        ctx.fillText(note.value, R, oy + 50);
       }
-      const labelY = oy + 36 + numBox + 16;
+      const valueBox = inkOffset(ctx.measureText(note.value), note.kind === 'num' ? 110 : Math.round(heSize * 0.82));
+      ctx.fillText(note.value, R, valueY);
       ctx.direction = 'rtl';
       ctx.font = '500 34px ' + RUBIK;
       ctx.fillStyle = INK;
+      const labelBox = inkOffset(ctx.measureText(note.label), 28);
+      const labelY = valueY + valueBox.descent + subGap + labelBox.ascent;
       ctx.fillText(note.label, R, labelY);
       if (note.detail){
         ctx.font = '400 28px ' + RUBIK;

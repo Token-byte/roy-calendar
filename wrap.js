@@ -193,13 +193,17 @@ function renderWrap(){
     syncYearbook().then(() => { if (S.view === 'wrap') renderWrap(); });
   }
 }
+function flagSpan(flag){
+  return flag ? `<span class="w-flag">${flag}</span>` : '';
+}
 function placesBlock(s){
   const w = s.where;
-  const flags = w.countries.map(c => c.flag).join(' ');
+  const flags = w.countries.map(c => flagSpan(c.flag)).join('');
   const cities = w.cities.slice(0, 8).map(c => esc(c.city)).join(' · ');
-  const far = w.far ? `${w.far.flag} ${esc(w.far.place)} · ${w.far.km.toLocaleString('he')} ק״מ` : 'עוד אין נקודה רחוקה';
-  return `<div class="w-block">
-    <div class="w-k">${hebCount(w.countries.length, 'מדינה אחת', 'מדינות')} · ${hebCount(w.cities.length, 'עיר אחת', 'ערים')}</div>
+  const far = w.far ? `${flagSpan(w.far.flag)} ${esc(w.far.place)} · ${w.far.km.toLocaleString('he')} ק״מ` : 'עוד אין נקודה רחוקה';
+  return `<div class="w-block w-where">
+    <div class="w-k">איפה היית</div>
+    <div class="w-sub">${hebCount(w.countries.length, 'מדינה אחת', 'מדינות')} · ${hebCount(w.cities.length, 'עיר אחת', 'ערים')}</div>
     <div class="w-flags">${flags || 'אפשר להוסיף מקום ידנית'}</div>
     <div class="w-sub">${cities}</div>
     <div class="w-sub">הכי רחוק מהוד השרון: ${far}</div>
