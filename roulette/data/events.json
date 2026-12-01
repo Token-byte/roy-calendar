@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-30T16:45:51.840641+02:00",
+  "updatedAt": "2026-12-01T06:26:36.103564+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 41,
+      "count": 49,
       "error": null
     },
     {
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "MONDAY GOAT \\\\ 30.11",
-      "start": "2026-11-30T21:00:00Z",
-      "venue": "שדרות רוטשילד 24, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/aa086bf76dd5aef7425135301e35f3b555281e3626604d147113c95c91e0598d",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "🐌ShabluliM NEW YEAR Celebration🎅",
       "start": "2026-12-01T08:14:00+02:00",
@@ -130,7 +119,7 @@
     {
       "title": "PANDA LEHITIM | TUESDAY 01.12 | PANDA TLV",
       "start": "2026-12-01T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
+      "venue": "PANDA TLV, נחלת בנימין 52, תל אביב-יפו",
       "city": "תל אביב-יפו",
       "lat": 32.0853,
       "lon": 34.7818,
@@ -491,6 +480,17 @@
       "price": null
     },
     {
+      "title": "Mackor x Fellas Together",
+      "start": "2026-12-04T20:00:00Z",
+      "venue": "Rothschild Boulevard 6, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4c1357de0a5fa48917c48ddabb2e7bc767a5d10d778cbb35ca47e04dd689af4b",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "שישי חופשי | בר פתוח ❤️",
       "start": "2026-12-04T21:00:00Z",
       "venue": "ברקת 9, פתח תקווה, ישראל",
@@ -521,7 +521,7 @@
       "lon": 34.7818,
       "url": "https://www.go-out.co/event/1794317206630",
       "source": "tickchak",
-      "price": "60.00"
+      "price": "49.00"
     },
     {
       "title": "מצעד האורות",
@@ -597,6 +597,94 @@
       "lat": 32.1624,
       "lon": 34.8443,
       "url": "https://www.makore.co.il/event/960b35ff03f32f7d0f5dfa367787d2a4522778f0d5a461addb2156d885e2373c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מסיבת חנוכה לנשות כפר אברהם הדר גנים והסביבה מרכז קהילתי ניגונים",
+      "start": "2026-12-10T18:00:00Z",
+      "venue": "ניגונים",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/9ebef23f008b3b9635f2bd7514f1a072aec9e0e3696079ca6a51555314118311",
+      "source": "makore",
+      "price": "45"
+    },
+    {
+      "title": "Below Zero Above Expectations - מסיבת חנוכה חורפית לצעירים",
+      "start": "2026-12-10T18:00:00Z",
+      "venue": "קרמיט בר",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/aa592eb2571498584037531c655a0148982aff295a7ff90cdef329b4f36b9f83",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Silo dance celebration - EDANZA & DJ DEKEL TERRY",
+      "start": "2026-12-10T19:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/1f7e6fcc5e789c78f7c0335737cad4777b4b9d809a5af09e76734e1a13746ac2",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Eitan Reiter (OUT OF ORBIT)",
+      "start": "2026-12-10T19:00:00Z",
+      "venue": "הדוב הירוק, הוד השרון - הפארק האקולוגי",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/605c3aabd8ad056f0f127d2112c521bf7589a142e91bd912e4517060bec4302f",
+      "source": "makore",
+      "price": "139.00"
+    },
+    {
+      "title": "צלצולי פעמונים - המסיבה במועדון הגולה!",
+      "start": "2026-12-10T19:00:00Z",
+      "venue": "גולה",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/8456c9ac4c3a7f75b0093d6d7537d750b184bff034055a5aa841b137de763f37",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-10T19:00:00Z",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/ff03902127077591016c0c6e7809293fa8f0759a71e7365811c021478be0c17a",
+      "source": "makore",
+      "price": "35"
+    },
+    {
+      "title": "חמישי חופשי חנוכה | בר פתוח ❤️",
+      "start": "2026-12-10T21:00:00Z",
+      "venue": "ברקת 9, פתח תקווה, ישראל",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/488ed64bbe8778268e395643df7581b418d6150216002b5a49987936e4779b5f",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "HANUKKAH FESTIVAL • THURSDAY NIGHT • 10.12",
+      "start": "2026-12-10T21:30:00Z",
+      "venue": "הרובע, משה בקר, ראשון לציון, ישראל",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/53ec55fcb0b06d9a87416e8b42dd01d0a2b82609b974c28d48b3342a13d8f7ba",
       "source": "makore",
       "price": null
     }
