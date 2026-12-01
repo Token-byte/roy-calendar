@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-01T06:26:36.103564+02:00",
+  "updatedAt": "2026-12-02T00:06:04.340380+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 49,
+      "count": 51,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 10,
+      "count": 7,
       "error": null
     },
     {
@@ -40,94 +40,6 @@
   ],
   "events": [
     {
-      "title": "🐌ShabluliM NEW YEAR Celebration🎅",
-      "start": "2026-12-01T08:14:00+02:00",
-      "venue": "Israel",
-      "city": "גוש דן",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.go-out.co/event/1765311515429",
-      "source": "tickchak",
-      "price": null
-    },
-    {
-      "title": "שלישי זהב בלובי העירייה",
-      "start": "2026-12-01T14:00:00Z",
-      "venue": "בניין העירייה, אבן גבירול 69, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/5a3426f9263026845a52f1f7e06395920f12c63aca035223f0df5e1f4091354c",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "האור של כולנו – חגיגה קהילתית בחרוזים",
-      "start": "2026-12-01T15:00:00Z",
-      "venue": "מרכז קהילתי אור - רחבת הכניסה",
-      "city": "רמת גן",
-      "lat": 32.0684,
-      "lon": 34.8248,
-      "url": "https://www.makore.co.il/event/e4d5cad0fcdafa67c04253a78000eaab24e868349a29471cc2199b3812656ae0",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "ערב ריקודים לטיניים וריקודי שורות ברחבת יד לבנים",
-      "start": "2026-12-01T17:00:00Z",
-      "venue": "רחבת בית יד לבנים",
-      "city": "רעננה",
-      "lat": 32.1847,
-      "lon": 34.8706,
-      "url": "https://www.makore.co.il/event/28edbe5867042a8433b2aa63eb0ee065b64856306ef21ce7fadb4113374053da",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "מדיטציית סאונד בהשתתפות אסטרל פרוג'קשן (Astral Projection) - סבב מוקדם | CLOUD",
-      "start": "2026-12-01T18:30:00+02:00",
-      "venue": "שוקן 27, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/0vs4f",
-      "source": "tickchak",
-      "price": "135.00"
-    },
-    {
-      "title": "רוחמה קוץ – ערב בינגו מוסיקלי",
-      "start": "2026-12-01T19:30:00Z",
-      "venue": "הבאBE בר, הנגר 8, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/e11c4cb9e3f239b09925129f0ab600f036043cf45c2edca271ef764784bf1af3",
-      "source": "makore",
-      "price": "50.00"
-    },
-    {
-      "title": "מדיטציית סאונד בהשתתפות אסטרל פרוג'קשן (Astral Projection) | CLOUD",
-      "start": "2026-12-01T20:30:00+02:00",
-      "venue": "שוקן 27, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/dhm4f",
-      "source": "tickchak",
-      "price": "135.00"
-    },
-    {
-      "title": "PANDA LEHITIM | TUESDAY 01.12 | PANDA TLV",
-      "start": "2026-12-01T21:00:00Z",
-      "venue": "PANDA TLV, נחלת בנימין 52, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/5be078704535f30fe3553452584e7b0cbb1172d5a1623ca55fab8ebe46b90d93",
-      "source": "makore",
-      "price": null
-    },
-    {
       "title": "אירוע חנוכה - תהלוכה מסורתית ומסיבת אזניות בבית ספר המנחיל",
       "start": "2026-12-02T14:30:00Z",
       "venue": "ביה\"ס המנחיל",
@@ -141,7 +53,7 @@
     {
       "title": "באנו חושך לגרש, דרינק ביד יש - סיור ברים לחנוכה",
       "start": "2026-12-02T17:45:00Z",
-      "venue": "בר יין ופסטה",
+      "venue": "נקודת מפגש – פסטה ויין, ארלוזורוב 34, רמת גן",
       "city": "רמת גן",
       "lat": 32.0684,
       "lon": 34.8248,
@@ -249,13 +161,13 @@
       "price": null
     },
     {
-      "title": "Silo dance celebration - DJ UBK & DJ CARMELLY",
+      "title": "Silo dance celebration -DJ Carmelly & UBK",
       "start": "2026-12-03T19:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
+      "venue": "סילו תרבות הוד השרון",
       "city": "הוד השרון",
       "lat": 32.15,
       "lon": 34.89,
-      "url": "https://www.makore.co.il/event/e7a57d6b4716381d6a8e6232f3851316dc2e0077b581783d09c6baa89d6940b0",
+      "url": "https://www.makore.co.il/event/2a6dca51babce9cf7b98ca1af83f7cf20aefd7b502018813e282eaeacdc88914",
       "source": "makore",
       "price": null
     },
@@ -273,7 +185,7 @@
     {
       "title": "ZUZU",
       "start": "2026-12-03T20:00:00Z",
-      "venue": "טברסקי 14, תל אביב-יפו, ישראל",
+      "venue": "ZUZU, טברסקי 14, תל אביב-יפו",
       "city": "תל אביב-יפו",
       "lat": 32.0853,
       "lon": 34.7818,
@@ -302,6 +214,17 @@
       "url": "https://www.makore.co.il/event/e7b5eb9b082917b437c09efccfc4b2079fcdeecc8dbd4d8e5c94878a12e21f27",
       "source": "makore",
       "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "Village חמישי שמח",
+      "start": "2026-12-03T20:00:00Z",
+      "venue": "Village חולון, המשביר 30, חולון",
+      "city": "חולון",
+      "lat": 32.0158,
+      "lon": 34.7874,
+      "url": "https://www.makore.co.il/event/204d9504002230efdd3e7eb3a6bfb83e48e8676fb4de5eb7a59cc5e9a6f4f2d2",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "THURSDAY 03.12 | Oz Harosh · Laurita · Ayache · OSADON | PANDA TLV",
@@ -404,7 +327,7 @@
     },
     {
       "title": "DARWISH | TEL AVIV | 03.12",
-      "start": "2026-12-03T22:00:06+02:00",
+      "start": "2026-12-03T22:00:12+02:00",
       "venue": "נמל תל אביב",
       "city": "תל אביב",
       "lat": 32.0853,
@@ -491,6 +414,28 @@
       "price": null
     },
     {
+      "title": "HIVE ROTCHILD",
+      "start": "2026-12-04T20:00:00Z",
+      "venue": "שדרות רוטשילד 33, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/625b4c1a35bcf280de4492dd28bf72e4ebc00cefcfcc956651cc6e6993ff5182",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-04T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9431fa8bc862657866168164848a488e14cb6eabf716664c244ab8464caa48d0",
+      "source": "makore",
+      "price": "80"
+    },
+    {
       "title": "שישי חופשי | בר פתוח ❤️",
       "start": "2026-12-04T21:00:00Z",
       "venue": "ברקת 9, פתח תקווה, ישראל",
@@ -500,6 +445,17 @@
       "url": "https://www.makore.co.il/event/595ea1b4a1c440848ed42c06846723f976e4d5b00ddbe383034aa128abc4ce72",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "FRIDAY GOAT // 04.12",
+      "start": "2026-12-04T22:00:00+02:00",
+      "venue": "שדרות רוטשילד - תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.go-out.co/event/1794317206630",
+      "source": "tickchak",
+      "price": "49.00"
     },
     {
       "title": "מסיבת עשורים",
@@ -513,15 +469,26 @@
       "price": "79.00"
     },
     {
-      "title": "FRIDAY GOAT // 04.12",
-      "start": "2026-12-04T22:30:00+02:00",
-      "venue": "שדרות רוטשילד - תל אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.go-out.co/event/1794317206630",
-      "source": "tickchak",
-      "price": "49.00"
+      "title": "מסיבת חנוכה - אלכוהול חופשי",
+      "start": "2026-12-05T17:00:00Z",
+      "venue": "Champions Bar, משה דיין 16, פתח תקווה",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/8362ee9d418dedd8b5a32a6a2af8b257ff61949ce76d12690634feb6a71a4b63",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
+      "start": "2026-12-05T22:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/ac97ec4b40f9a818814fee7246f069291d52837c26f8dcc8d0039539217e29df",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "מצעד האורות",
@@ -623,13 +590,13 @@
       "price": null
     },
     {
-      "title": "Silo dance celebration - EDANZA & DJ DEKEL TERRY",
+      "title": "Silo dance celebration - DJ Dekel Terry & Yaniv Edanza",
       "start": "2026-12-10T19:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
+      "venue": "סילו תרבות הוד השרון",
       "city": "הוד השרון",
       "lat": 32.15,
       "lon": 34.89,
-      "url": "https://www.makore.co.il/event/1f7e6fcc5e789c78f7c0335737cad4777b4b9d809a5af09e76734e1a13746ac2",
+      "url": "https://www.makore.co.il/event/251ef64f541166a0326290746ea8c5cbccc63278d30712c344500d57dd56b59a",
       "source": "makore",
       "price": null
     },
@@ -685,6 +652,28 @@
       "lat": 31.973,
       "lon": 34.7925,
       "url": "https://www.makore.co.il/event/53ec55fcb0b06d9a87416e8b42dd01d0a2b82609b974c28d48b3342a13d8f7ba",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "COSMIC - X-NOISE & DJ NADI",
+      "start": "2026-12-11T19:00:00Z",
+      "venue": "סילו תרבות",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/4bd8a1a028e2f2e71be34a2fb9dcf8f5605a0c53001b74df7d8fd60c246d086f",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מסיבת ״מנהרת הזמן״ עם ירון אשבל",
+      "start": "2026-12-11T19:00:00Z",
+      "venue": "הדוב הירוק, הוד השרון - הפארק האקולוגי",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/77987b178a344bd53e0104dfb0ea1f0c98e1e77ba1bdf10809364eef07899ed0",
       "source": "makore",
       "price": null
     }
