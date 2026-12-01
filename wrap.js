@@ -67,7 +67,7 @@ function collectWrap(span){
   const days = new Set();
   const weekday = [0,0,0,0,0,0,0];
   let sport = 0, climb = 0, run = 0, workHours = 0;
-  const sportDates = [], sportTitles = [], titles = [], interviews = [];
+  const sportDates = [], sportTitles = [], interviews = [];
   for (const ev of events){
     const cat = catOfEvent(ev);
     const id = cat ? cat.id : 'other';
@@ -79,7 +79,6 @@ function collectWrap(span){
     const k = evStartKey(ev);
     days.add(k);
     weekday[parseKey(k).getDay()]++;
-    titles.push(ev.title || '');
     if (id === 'sport'){
       sport++;
       sportDates.push(k);
@@ -119,7 +118,10 @@ function collectWrap(span){
     });
   }
   const where = Places.summarize(Places.dedupePlaces(found));
-  const people = WrapExtra.topPeople(titles, yb.hiddenNames);
+  const people = WrapExtra.topPeople(
+    events.filter(ev => !WrapExtra.isInterview(ev.title)).map(ev => ev.title || ''),
+    yb.hiddenNames
+  );
   const months = WrapExtra.monthStats(events.map(evStartKey), monthsFor(range));
   return {
     range, total, sport, climb, run, workHours: Math.round(workHours),
@@ -269,92 +271,128 @@ function shareWrap(s){
   if (wrapSpan === 'year' && (!y.word || !y.goal)){ openWordSheet(true); storyModel = s; return; }
   showStory(s);
 }
-function showStory(s){
+let storyCanvases = [];
+let storyPage = 0;
+let storyPointer = null;
+function storyFacts(s){
+  const y = s.yearbook || readYearbook();
+  const events = s.events || [];
+  const dayKeys = events.map(evStartKey).filter(Boolean);
+  return WrapExtra.shareFacts({
+    eye: s.range && s.range.eye,
+    label: s.range && s.range.label,
+    where: s.where,
+    events: events,
+    yearbook: y,
+    top: s.top,
+    topPct: s.topPct,
+    total: s.total,
+    workHours: s.workHours,
+    streak: s.streak,
+    sport: s.sport,
+    climb: s.climb,
+    run: s.run,
+    sportWeeks: s.sportWeeks,
+    busiest: s.busiest,
+    busiestN: s.busiestN,
+    busyMonth: s.months && s.months.busy ? { name: monthName(s.months.busy.key), n: s.months.busy.n } : null,
+    peak: WrapExtra.peakDay(events, evStartKey, hoursOf),
+    days: new Set(dayKeys).size,
+    avg: s.avg
+  });
+}
+async function showStory(s){
   storyModel = s;
-  const y = readYearbook();
-  const flags = s.where.countries.map(c => c.flag).join(' ');
-  const far = s.where.far ? `${s.where.far.flag} ${esc(s.where.far.place)}<br>${s.where.far.km.toLocaleString('he')} ק״מ מהבית` : '';
-  $('storyCard').innerHTML = `
-    <div class="st-eye">${esc(s.range.eye)}</div>
-    <div class="st-big">${s.total}</div>
-    <div class="st-lbl">פתקים על הלוח</div>
-    <div class="st-row">${hebCount(s.where.countries.length, 'מדינה אחת', 'מדינות')} · ${hebCount(s.where.cities.length, 'עיר אחת', 'ערים')}</div>
-    <div class="st-flags">${flags}</div>
-    <div class="st-far">${far}</div>
-    <div class="st-row">${hebCount(s.sport, 'אימון אחד', 'אימונים')} · ${hebCount(s.sportWeeks, 'שבוע אחד ברצף', 'שבועות ברצף')}</div>
-    <div class="st-row">${hebCount(s.interviews.length, 'ראיון אחד', 'ראיונות')} · ${s.workHours} שעות עבודה</div>
-    <div class="st-word">${y.word ? esc(y.word) : ''}</div>
-    <div class="st-goal">${y.goal ? esc(y.goal) : ''}</div>`;
+  storyPage = 0;
   $('storyBack').classList.remove('hidden');
+  try { await renderStoryCanvases(s); }
+  catch (e) { toast('לא הצלחתי לצייר את הכרטיס'); }
 }
 function closeStory(){ $('storyBack').classList.add('hidden'); }
 async function ensureStoryFonts(){
   if (!(document.fonts && document.fonts.load)) return;
   const loads = (typeof StoryCard !== 'undefined' ? StoryCard.requiredFontLoads() : [
-    '400 13px "Anton"', '400 92px "Anton"', '400 16px "Varela Round"', '700 34px "Varela Round"'
+    '400 40px "Anton"', '400 128px "Anton"', '400 76px "Varela Round"', '700 96px Rubik'
   ]).map(spec => document.fonts.load(spec).catch(() => []));
   await Promise.all(loads);
   await document.fonts.ready;
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
 }
-function storyFontFamily(node){
-  if (node.classList.contains('st-big') || node.classList.contains('st-eye')) return 'Anton, Impact, sans-serif';
-  return '"Varela Round", "Arial Hebrew", Arial, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif';
+function showStoryPage(index){
+  if (!storyCanvases.length) return;
+  storyPage = Math.max(0, Math.min(storyCanvases.length - 1, index));
+  const card = $('storyCard');
+  const canvas = storyCanvases[storyPage];
+  if (canvas.parentNode !== card){
+    card.innerHTML = '';
+    card.appendChild(canvas);
+  }
+  const hint = $('storyHint');
+  if (hint) hint.textContent = storyPage === 0 ? 'החליקו לעמוד הבא' : 'החליקו לעמוד הקודם';
 }
-async function canvasFromStoryCard(card){
+async function renderStoryCanvases(s){
   await ensureStoryFonts();
-  const rect = card.getBoundingClientRect();
-  const scale = rect.width ? 1080 / rect.width : 3;
-  const canvas = document.createElement('canvas');
-  canvas.width = 1080;
-  canvas.height = Math.max(1, Math.round((rect.height || rect.width * 16 / 9) * scale));
-  const ctx = canvas.getContext('2d');
-  const bg = getComputedStyle(card).backgroundColor || '#1F3FA8';
-  ctx.fillStyle = bg;
-  ctx.fillRect(0, 0, canvas.width, canvas.height);
-  const nodes = card.querySelectorAll('.st-eye, .st-big, .st-lbl, .st-row, .st-flags, .st-far, .st-word, .st-goal');
-  nodes.forEach(node => {
-    const lines = (node.innerText || '').split(/\n/).map(s => s.trim()).filter(Boolean);
-    if (!lines.length) return;
-    const r = node.getBoundingClientRect();
-    const cs = getComputedStyle(node);
-    const size = parseFloat(cs.fontSize) * scale;
-    const weight = cs.fontWeight || '400';
-    const ltr = node.classList.contains('st-big') || node.classList.contains('st-eye');
-    ctx.font = weight + ' ' + size + 'px ' + storyFontFamily(node);
-    ctx.fillStyle = cs.color || '#fff';
-    ctx.direction = ltr ? 'ltr' : 'rtl';
-    ctx.textAlign = 'right';
-    ctx.textBaseline = 'middle';
-    if ('letterSpacing' in ctx){
-      const spacing = parseFloat(cs.letterSpacing);
-      ctx.letterSpacing = node.classList.contains('st-eye') && isFinite(spacing) ? (spacing * scale) + 'px' : '0px';
-    }
-    const x = (r.right - rect.left) * scale;
-    const lhRaw = parseFloat(cs.lineHeight);
-    const lineHeight = (isFinite(lhRaw) ? lhRaw : parseFloat(cs.fontSize) * 1.35) * scale;
-    lines.forEach((line, i) => {
-      const y = lines.length === 1
-        ? ((r.top + r.bottom) / 2 - rect.top) * scale
-        : (r.top - rect.top) * scale + lineHeight * (i + 0.5);
-      ctx.fillText(line, x, y);
-    });
+  const story = StoryCard.buildStory(storyFacts(s));
+  storyCanvases = story.pages.map((page, i) => {
+    const canvas = document.createElement('canvas');
+    canvas.width = StoryCard.WIDTH;
+    canvas.height = StoryCard.HEIGHT;
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-label', StoryCard.caption({ pages: [page] }));
+    StoryCard.paint(canvas.getContext('2d'), page);
+    canvas.dataset.page = String(i + 1);
+    return canvas;
   });
-  return canvas;
+  showStoryPage(storyPage);
+  return storyCanvases;
+}
+function downloadStoryBlob(blob, name){
+  const a = document.createElement('a');
+  const url = URL.createObjectURL(blob);
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
 }
 async function shareStoryImage(){
   const y = readYearbook();
   const s = storyModel || collectWrap('year');
-  const card = $('storyCard');
-  const canvas = await canvasFromStoryCard(card);
-  const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
-  const file = new File([blob], 'wrapped.png', { type: 'image/png' });
   const text = (y.word ? y.word + '. ' : '') + (y.goal || s.range.label);
   try {
-    if (navigator.canShare && navigator.canShare({ files: [file] })) await navigator.share({ files: [file], title: 'הסיכום', text });
-    else if (navigator.share) await navigator.share({ title: 'הסיכום', text });
-    else toast('הכרטיס מוכן לצילום מסך');
+    const canvases = await renderStoryCanvases(s);
+    const blobs = [];
+    for (const canvas of canvases){
+      const blob = await new Promise(res => canvas.toBlob(res, 'image/png'));
+      if (blob) blobs.push(blob);
+    }
+    if (blobs.length < 2){ toast('הכרטיס מוכן לצילום מסך'); return; }
+    const files = blobs.map((blob, i) => new File([blob], 'wrapped-' + (i + 1) + '.png', { type: 'image/png' }));
+    if (navigator.canShare && navigator.canShare({ files: files })) await navigator.share({ files: files, title: 'הסיכום', text: text });
+    else {
+      files.forEach((file, i) => downloadStoryBlob(blobs[i], file.name));
+      toast('שתי התמונות ירדו למכשיר');
+    }
   } catch(e){ if (e && e.name !== 'AbortError') toast('הכרטיס מוכן לצילום מסך'); }
+}
+function stepStory(delta){
+  showStoryPage(storyPage + delta);
+}
+function onStoryPointerDown(e){
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  storyPointer = { x: e.clientX, y: e.clientY, id: e.pointerId };
+}
+function onStoryPointerUp(e){
+  if (!storyPointer || (e.pointerId != null && e.pointerId !== storyPointer.id)) return;
+  const dx = e.clientX - storyPointer.x;
+  const dy = e.clientY - storyPointer.y;
+  storyPointer = null;
+  if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy)) stepStory(dx < 0 ? 1 : -1);
+  else if (Math.abs(dx) < 14 && Math.abs(dy) < 14){
+    const rect = $('storyCard').getBoundingClientRect();
+    stepStory(e.clientX > rect.left + rect.width / 2 ? 1 : -1);
+  }
 }
 function geoCache(){ return LS.get('geoCache', {}); }
 async function maybeGeocode(events){
@@ -490,4 +528,10 @@ function initWrap(){
   if ($('storyClose')) $('storyClose').onclick = closeStory;
   if ($('storyShare')) $('storyShare').onclick = shareStoryImage;
   if ($('storyBack')) $('storyBack').addEventListener('click', e => { if (e.target.id === 'storyBack') closeStory(); });
+  const card = $('storyCard');
+  if (card){
+    card.addEventListener('pointerdown', onStoryPointerDown);
+    card.addEventListener('pointerup', onStoryPointerUp);
+    card.addEventListener('pointercancel', () => { storyPointer = null; });
+  }
 }
