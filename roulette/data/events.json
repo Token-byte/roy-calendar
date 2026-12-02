@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T00:06:04.340380+02:00",
+  "updatedAt": "2026-12-02T14:15:03.808578+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 51,
+      "count": 54,
       "error": null
     },
     {
@@ -557,6 +557,17 @@
       "price": null
     },
     {
+      "title": "מסיבת פול מון - קהילת אלון",
+      "start": "2026-12-08T15:00:00Z",
+      "venue": "גינת לאה גולדברג",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/cea402d8c27c2ee7165d1d20cb1be024384ca296c1dab542e2af84b5b44d7377",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "מסיבת חנוכה לותיקי יבור",
       "start": "2026-12-10T06:30:00Z",
       "venue": "מרכז קהילתי יבור, בן סרוק 12",
@@ -645,6 +656,17 @@
       "price": null
     },
     {
+      "title": "NEW BORN x RISING DUST | 10.12",
+      "start": "2026-12-10T21:00:00Z",
+      "venue": "הרובע, משה בקר, ראשון לציון, ישראל",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/bc30bfb4b9a24033cc57e873927131de594caca669c7766596414d59eae1ff4e",
+      "source": "makore",
+      "price": "₪137.96"
+    },
+    {
       "title": "HANUKKAH FESTIVAL • THURSDAY NIGHT • 10.12",
       "start": "2026-12-10T21:30:00Z",
       "venue": "הרובע, משה בקר, ראשון לציון, ישראל",
@@ -674,6 +696,17 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/77987b178a344bd53e0104dfb0ea1f0c98e1e77ba1bdf10809364eef07899ed0",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "🧞‍♀️ GENIE מגיעה לסילו!",
+      "start": "2026-12-12T12:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/5bfde1649382f4cc4e1be6783b471dac896903ed9eeb0b47210c2dd94d470615",
       "source": "makore",
       "price": null
     }
