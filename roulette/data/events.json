@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:49:16.068831+02:00",
+  "updatedAt": "2026-12-05T14:49:28.380874+02:00",
   "sources": [
     {
       "id": "makore",
@@ -10,7 +10,7 @@
     {
       "id": "tickchak",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
@@ -39,28 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת עשורים",
-      "start": "2026-12-04T22:00:00+02:00",
-      "venue": "מועדון הדופלקס",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://duplexclub.co.il/event/1039/",
-      "source": "tickchak",
-      "price": "79.00"
-    },
-    {
-      "title": "FRIDAY GOAT // 04.12",
-      "start": "2026-12-04T22:30:02+02:00",
-      "venue": "שדרות רוטשילד - תל אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.go-out.co/event/1794317206630",
-      "source": "tickchak",
-      "price": "49.00"
-    },
     {
       "title": "נוסטיגל חנוכה! | LAMDA - מסיבת שנות ה2000 בנמל",
       "start": "2026-12-05T15:00:00Z",
@@ -148,6 +126,17 @@
       "url": "https://www.makore.co.il/event/3c48aa1ebb125bddfc7a9f4018a771e738769a00c857992544f133ae119bb8d3",
       "source": "makore",
       "price": "80"
+    },
+    {
+      "title": "Saturday GOAT 05.12 // BACKSTAGE RECORDS",
+      "start": "2026-12-05T20:00:00Z",
+      "venue": "GOAT TLV, שדרות רוטשילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4320bcb1bc80492d015f3f3606d8bbfffa742fe9030e8259989801621b607f52",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "SATURDAY JIMMYwHO x HANUKKAH ❤️",
@@ -239,12 +228,12 @@
     },
     {
       "title": "מסיבת פול מון במרכז קהילתי שערים",
-      "start": "2026-12-06T15:00:00Z",
+      "start": "2026-12-06T15:30:00Z",
       "venue": "שערים",
       "city": "פתח תקווה",
       "lat": 32.084,
       "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/2a66a0d2497ca0a4e4ad8b5b3b630361dcbbb487aa14fb1cdbee29c874f6924e",
+      "url": "https://www.makore.co.il/event/380c9309ef72c27c3d56173be4ca72a2323b402f8201ca02ec3c4b4c3c8a1d8b",
       "source": "makore",
       "price": "10"
     },
@@ -412,17 +401,6 @@
       "url": "https://www.makore.co.il/event/cea402d8c27c2ee7165d1d20cb1be024384ca296c1dab542e2af84b5b44d7377",
       "source": "makore",
       "price": null
-    },
-    {
-      "title": "מסיבת אוזניות לכיתות ה'-ו'",
-      "start": "2026-12-08T17:30:00Z",
-      "venue": "מרכז קהילתי יוסי בנאי, דם המכבים 22, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/92ba010c91e17a5bcbb564dd62a543a8ee425ff530875a9b676a80fa1c28e60c",
-      "source": "makore",
-      "price": "50"
     },
     {
       "title": "מסיבת חנוכה לותיקי יבור",
