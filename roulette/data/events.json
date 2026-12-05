@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T14:49:28.380874+02:00",
+  "updatedAt": "2026-12-05T23:42:52.911006+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 49,
+      "count": 47,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -39,149 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "נוסטיגל חנוכה! | LAMDA - מסיבת שנות ה2000 בנמל",
-      "start": "2026-12-05T15:00:00Z",
-      "venue": "Hatarucha 3, Box 79, Tel Aviv-Jaffa, 6350903, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/bc7eda4256f1a2b189842f3e681608234546509afec34a6d44dd39c18698a463",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "נוסטיגל חנוכה",
-      "start": "2026-12-05T17:00:00Z",
-      "venue": "ספוט הוסטל, התערוכה 3 תל אביב, נמל תל אביב יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/701da9dd90bd227ae858880f3f92243b21327943da65947c3a5e2c366216188d",
-      "source": "makore",
-      "price": "₪79"
-    },
-    {
-      "title": "מסיבת חנוכה - אלכוהול חופשי",
-      "start": "2026-12-05T17:00:00Z",
-      "venue": "Champions Bar, משה דיין 16, פתח תקווה",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/8362ee9d418dedd8b5a32a6a2af8b257ff61949ce76d12690634feb6a71a4b63",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "אקסטטיק פשוט",
-      "start": "2026-12-05T17:30:00Z",
-      "venue": "שבט, פאול קור 16, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/252c983d9972eee5b57b5c3c1117fab6997306fec1ebb332cd5b4c46c94e2f07",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Saturday GOAT 05.12 // BACKSTAGE RECORDS",
-      "start": "2026-12-05T18:00:00Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/404261668610f5470d701714f9854c042a2447a5dc8fa3cf21da8c358b95a95f",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Sixx Paxx",
-      "start": "2026-12-05T19:00:00Z",
-      "venue": "רידינג 3, יוסף יקותיאלי 6",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4e6140814b2a848d951c09f1a27f9bf52d9aac474c6ef5443d147cca8d27a9e9",
-      "source": "makore",
-      "price": "290"
-    },
-    {
-      "title": "מסיבת חנוכה עם קהילת העולים jtlv אלנבי",
-      "start": "2026-12-05T19:00:00Z",
-      "venue": "אלנבי, אלנבי 22, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f10cc6ab5c7e59581d634f312bbffae447628ea030e40799f3196f5878086b38",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "סבב ברים שמח בתל אביב!!!🍻",
-      "start": "2026-12-05T20:00:00Z",
-      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3c48aa1ebb125bddfc7a9f4018a771e738769a00c857992544f133ae119bb8d3",
-      "source": "makore",
-      "price": "80"
-    },
-    {
-      "title": "Saturday GOAT 05.12 // BACKSTAGE RECORDS",
-      "start": "2026-12-05T20:00:00Z",
-      "venue": "GOAT TLV, שדרות רוטשילד, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4320bcb1bc80492d015f3f3606d8bbfffa742fe9030e8259989801621b607f52",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "SATURDAY JIMMYwHO x HANUKKAH ❤️",
-      "start": "2026-12-05T21:00:00Z",
-      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/cd8359eee09402ac6f326d8f9cf5a577aea1247261e53416fb17ce16654a92e3",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "MAOR BUZAGLO // 05.12 RABBIT SATURDAY",
-      "start": "2026-12-05T21:00:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e191a2539642a18c24cbff39d0206a9d0d9e721800ce5b6f019ddf888d67a059",
-      "source": "makore",
-      "price": "₪80"
-    },
-    {
-      "title": "HANUKKAH | SATURDAY 05.12 | PANDA TLV",
-      "start": "2026-12-05T21:00:00Z",
-      "venue": "PANDA TLV, נחלת בנימין 52, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f11b85d2507c1dea69ba82eb7690cced072b54e34ec7b36f3182d9ff4a89cb93",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
-      "start": "2026-12-05T22:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/ac97ec4b40f9a818814fee7246f069291d52837c26f8dcc8d0039539217e29df",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "מסיבת חנוכה בנווה גולן",
       "start": "2026-12-06T08:30:00Z",
@@ -401,6 +258,127 @@
       "url": "https://www.makore.co.il/event/cea402d8c27c2ee7165d1d20cb1be024384ca296c1dab542e2af84b5b44d7377",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "מסיבת אוזניות לכיתות ה'-ו'",
+      "start": "2026-12-08T17:30:00Z",
+      "venue": "מרכז קהילתי יוסי בנאי, דם המכבים 22, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/92ba010c91e17a5bcbb564dd62a543a8ee425ff530875a9b676a80fa1c28e60c",
+      "source": "makore",
+      "price": "50"
+    },
+    {
+      "title": "ויהי אור- חנוכה בקצב לטיני",
+      "start": "2026-12-08T17:30:00Z",
+      "venue": "מרכז קהילתי מונטי, בית שמאי 9, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/fa9253f46ea9a87d00c3d14f6c7666c20feafc32499d7d85aae29d21790d5fd8",
+      "source": "makore",
+      "price": "25"
+    },
+    {
+      "title": "הערב ה-5 , חנוכה לרווקים.ות",
+      "start": "2026-12-08T18:00:00Z",
+      "venue": "תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/cf84f54132912ee13e9986b18ced4a776b5a8c1e201f39b57ab30e8075210808",
+      "source": "makore",
+      "price": "145"
+    },
+    {
+      "title": "מסיבת זוהרים משפחתית",
+      "start": "2026-12-09T14:30:00Z",
+      "venue": "מרכז קהילתי דרהי, קלישר 5, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/314ca34ee3b2ad8eebe069b68c60d7e518fa76e729256ff83132fc7938942f81",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "אירוע חנוכה בשוק הסיטונאי",
+      "start": "2026-12-09T14:30:00Z",
+      "venue": "השוק הסיטונאי פארק גינדי, גרציאני יצחק (זיקו) 2, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9541bbcb1b4dc9235a733fc4e1d937972823a6a21af7bcabacfeaf954da59d22",
+      "source": "makore",
+      "price": "0"
+    },
+    {
+      "title": "*עידכון-מסיבת חנוכה בצהלה | 'פול מון'",
+      "start": "2026-12-09T15:00:00Z",
+      "venue": "המרכז המסחרי, צה\"ל 71, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/40968e3e09833fc2f38e0389061afb587d2166b4f98ed2e67de5f7387ff6c3b7",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "SPIRIT HANUKKAH // 09.12🕎",
+      "start": "2026-12-09T18:00:00Z",
+      "venue": "King George St 48, Tel Aviv-Yafo, 6433701, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/3c2cd372a2a638bfc8bfc772154892dc4efda1e13f62d854e7a53c2d9afc40b4",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "🕎 Exclusive Chanukah Singles Party 🕎🥳 מסיבת חנוכה סינגלס",
+      "start": "2026-12-09T18:30:00Z",
+      "venue": "Cappella קפלה, הארבעה, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f50fc8b069ea4972a8261eae47ad49d375c07f7e69f78ead966a045eab84ffe0",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "❤️ מסיבת הסינגלס הגדולה של חנוכה ❤️",
+      "start": "2026-12-09T19:00:00Z",
+      "venue": "SPOT TLV- התערוכה 3 נמל תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/2257e7d64d46a5aeaf0aadcd25969478ca300f3650139a5d41574d54f9dac097",
+      "source": "makore",
+      "price": "₪129"
+    },
+    {
+      "title": "HANUKKAH AT THE CAPPELLA - THE MAIN EVENT",
+      "start": "2026-12-09T19:00:00Z",
+      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9249245d78696a6b73ac6c4738edbf7043b2ec6ec88dda214b63c37af2f54c33",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "MEMORIES Hanukkah Festival",
+      "start": "2026-12-09T20:00:00Z",
+      "venue": "ROOM 48, המלך ג׳ורג׳ 48, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/83123cd8e8685466dd76fdbae9c7b96bd18aaf26841443e17c87c373b15b5bab",
+      "source": "makore",
+      "price": "120.10"
     },
     {
       "title": "מסיבת חנוכה לותיקי יבור",
