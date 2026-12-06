@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T14:47:20.949957+02:00",
+  "updatedAt": "2026-12-06T23:37:42.736935+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 47,
+      "count": 42,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -39,72 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מצעד האורות",
-      "start": "2026-12-06T14:45:00Z",
-      "venue": "מתנס נווה עמל, פוסטר 2",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/b70bc220d4bbfa4560130501865c85356c9c5cbd14be5bd03f166eecd78599af",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת פול מון חנוכה נוה עמל",
-      "start": "2026-12-06T15:00:00Z",
-      "venue": "מתנס נווה עמל, פוסטר 2",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/9f37733022b7f351b2238d9e4f8dcd381e6ee85b7b61c1e1ef30c9bc6d9e1cbe",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת פול מון במרכז קהילתי שערים",
-      "start": "2026-12-06T15:30:00Z",
-      "venue": "שערים",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/380c9309ef72c27c3d56173be4ca72a2323b402f8201ca02ec3c4b4c3c8a1d8b",
-      "source": "makore",
-      "price": "10"
-    },
-    {
-      "title": "מסיבת אוזניות להורים וילדים",
-      "start": "2026-12-06T15:40:00Z",
-      "venue": "קאנטרי קהילתי ג'- רוזין, פיינשטיין מאיר 18, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/c38f3c21ee54b07509b0755c316d10e5d564aece9ff212f7549ecb4f853ed93c",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת חנוכה",
-      "start": "2026-12-06T18:30:00Z",
-      "venue": "מתנס תקומה, רמת גולן 4 , פתח תקווה",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/9f20f12dec4b6fffc481c4a116e314af10f1d5a4377293f13916a5e92d64179f",
-      "source": "makore",
-      "price": "₪20"
-    },
-    {
-      "title": "אקסטטיק דאנס השרון",
-      "start": "2026-12-06T22:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/5beef6bcdf01e1cc59ecf62652bddde2f586f9261d03eeb8e9db4b22ea2da28e",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "רוקדים ונהנים במרכז גונדה",
       "start": "2026-12-07T10:00:00Z",
@@ -421,6 +355,17 @@
       "lat": 32.0853,
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/6decd9480af54c152c729c053ec609a79ecff5d021c51a5dcf65de4dd158cef0",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מסיבת חנוכה להורים בחופשת לידה",
+      "start": "2026-12-10T08:30:00Z",
+      "venue": "מרכז קהילתי יוסי בנאי, דם המכבים 22, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f32a342e1982b4fb3f4a672ea3b33d8454aa6e55a1ad6ae88f87526f86badc42",
       "source": "makore",
       "price": null
     },
