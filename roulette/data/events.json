@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:42:52.911006+02:00",
+  "updatedAt": "2026-12-06T14:47:20.949957+02:00",
   "sources": [
     {
       "id": "makore",
@@ -10,7 +10,7 @@
     {
       "id": "tickchak",
       "ok": true,
-      "count": 0,
+      "count": 11,
       "error": null
     },
     {
@@ -39,28 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת חנוכה בנווה גולן",
-      "start": "2026-12-06T08:30:00Z",
-      "venue": "מועדון לאזרחים ותיקים נווה גולן, שדרות הבעש\"ט 14, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/61ff92b92f42b95d80d50dd9b8692675849e602c479e74b6d5f02430defd7b7d",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "מסיבת חנוכה - ותיקי יבור",
-      "start": "2026-12-06T10:15:00Z",
-      "venue": "בן סרוק 12, מרכז קהילתי יבור",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/b66e01cd19e0ae1cb03930957e3af615b6e0077a5cb0bb16391be3af83f1e69c",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "מצעד האורות",
       "start": "2026-12-06T14:45:00Z",
@@ -152,7 +130,7 @@
     {
       "title": "מסיבת חנוכה בצהלה | בסגנון 'פול מון'",
       "start": "2026-12-07T15:00:00Z",
-      "venue": "צה\"ל 71 - המרכז המסחרי, צה\"ל 71, תל אביב - יפו",
+      "venue": "המרכז המסחרי, צה\"ל 71, תל אביב - יפו",
       "city": "תל אביב-יפו",
       "lat": 32.0853,
       "lon": 34.7818,
@@ -227,6 +205,28 @@
       "price": "55"
     },
     {
+      "title": "מסיבת חנוכה לגמלאים – מסביב לעולם עם חנה!",
+      "start": "2026-12-07T19:00:00+02:00",
+      "venue": "מתנ\"ס נאות גנים",
+      "city": "נתניה",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://matnasgan.smarticket.co.il/%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%97%D7%A0%D7%95%D7%9B%D7%94_%D7%9C%D7%92%D7%9E%D7%9C%D7%90%D7%99%D7%9D___%D7%9E%D7%A1%D7%91%D7%99%D7%91_%D7%9C%D7%A2%D7%95%D7%9C%D7%9D_%D7%A2%D7%9D_%D7%97%D7%A0%D7%94_/?id=4588",
+      "source": "tickchak",
+      "price": "20.00"
+    },
+    {
+      "title": "מסיבת חנוכה באווירה ים תיכונית במרכז קהילתי לזרוס",
+      "start": "2026-12-07T20:00:00+02:00",
+      "venue": "מרכז קהילתי לזרוס",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://makefet.smarticket.co.il/%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%97%D7%A0%D7%95%D7%9B%D7%94_%D7%91%D7%90%D7%95%D7%95%D7%99%D7%A8%D7%94_%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%AA_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99_%D7%9C%D7%96%D7%A8%D7%95%D7%A1_/?id=6170",
+      "source": "tickchak",
+      "price": "55.00"
+    },
+    {
       "title": "מסיבת FULLMOON בבת ציון",
       "start": "2026-12-08T14:45:00Z",
       "venue": "מרכז קהילתי בת ציון, בת ציון 10, תל אביב - יפו",
@@ -291,6 +291,17 @@
       "url": "https://www.makore.co.il/event/cf84f54132912ee13e9986b18ced4a776b5a8c1e201f39b57ab30e8075210808",
       "source": "makore",
       "price": "145"
+    },
+    {
+      "title": "Tuesday// Rabbit //08.12//",
+      "start": "2026-12-08T23:00:00+02:00",
+      "venue": "שדרות רוטשילד - תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/39s4f",
+      "source": "tickchak",
+      "price": "50.00"
     },
     {
       "title": "מסיבת זוהרים משפחתית",
@@ -370,6 +381,17 @@
       "price": null
     },
     {
+      "title": "מסיבת השקת אלבום חדש של קוי פיש ☆ 9.12.2026",
+      "start": "2026-12-09T20:00:00+02:00",
+      "venue": "המזקקה HaMazkeka, שושן, ירושלים, ישראל",
+      "city": "ירושלים",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/koifish_newalbumreleaseparty",
+      "source": "tickchak",
+      "price": "50.00"
+    },
+    {
       "title": "MEMORIES Hanukkah Festival",
       "start": "2026-12-09T20:00:00Z",
       "venue": "ROOM 48, המלך ג׳ורג׳ 48, תל אביב-יפו",
@@ -388,6 +410,17 @@
       "lat": 32.1624,
       "lon": 34.8443,
       "url": "https://www.makore.co.il/event/960b35ff03f32f7d0f5dfa367787d2a4522778f0d5a461addb2156d885e2373c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "אבא לא בבית חנוכה נלחמים ביוונים",
+      "start": "2026-12-10T07:00:00Z",
+      "venue": "Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/6decd9480af54c152c729c053ec609a79ecff5d021c51a5dcf65de4dd158cef0",
       "source": "makore",
       "price": null
     },
@@ -480,6 +513,28 @@
       "price": "₪160"
     },
     {
+      "title": "Village חמישי שמח()",
+      "start": "2026-12-10T20:00:00Z",
+      "venue": "המשביר 30 חולון",
+      "city": "חולון",
+      "lat": 32.0158,
+      "lon": 34.7874,
+      "url": "https://www.makore.co.il/event/1a9a6ba462cb70c94482573f81500f13ea9121d72f9f133aae708a371bf3c690",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-10T21:00:00+02:00",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://makefet.smarticket.co.il/%D7%A8%D7%95%D7%A7%D7%93%D7%99%D7%9D_%D7%9C%D7%A0%D7%A6%D7%97_%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%A8%D7%99%D7%A7%D7%95%D7%93%D7%99%D7%9D_%D7%A2%D7%9D_%D7%99%D7%A8%D7%95%D7%9F_%D7%9E%D7%99%D7%93%D7%9F_%D7%91%D7%94%D7%93%D7%A8_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%95%D7%AA/?id=6114",
+      "source": "tickchak",
+      "price": "35.00"
+    },
+    {
       "title": "חמישי חופשי חנוכה | בר פתוח ❤️",
       "start": "2026-12-10T21:00:00Z",
       "venue": "ברקת 9, פתח תקווה, ישראל",
@@ -513,6 +568,50 @@
       "price": null
     },
     {
+      "title": "NEW BORN x RISING DUST | 10.12",
+      "start": "2026-12-10T23:00:00+02:00",
+      "venue": "הרובע ראשון לציון",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.go-out.co/event/1794341280488",
+      "source": "tickchak",
+      "price": "149.00"
+    },
+    {
+      "title": "LINKIN PARK PARTY",
+      "start": "2026-12-10T23:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/898/",
+      "source": "tickchak",
+      "price": "79.00"
+    },
+    {
+      "title": "NU METAL PARTY",
+      "start": "2026-12-10T23:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/1894/",
+      "source": "tickchak",
+      "price": "79.00"
+    },
+    {
+      "title": "RAMMSTEIN PARTY",
+      "start": "2026-12-10T23:00:00+02:00",
+      "venue": "מועדון הדופלקס",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://duplexclub.co.il/event/2248/",
+      "source": "tickchak",
+      "price": "79.00"
+    },
+    {
       "title": "COSMIC - X-NOISE & DJ NADI",
       "start": "2026-12-11T19:00:00Z",
       "venue": "סילו תרבות",
@@ -535,6 +634,17 @@
       "price": null
     },
     {
+      "title": "FRIDAY GOAT // 11.12",
+      "start": "2026-12-11T22:30:41+02:00",
+      "venue": "שדרות רוטשילד - תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.go-out.co/event/1794320737318",
+      "source": "tickchak",
+      "price": "50.00"
+    },
+    {
       "title": "🧞‍♀️ GENIE מגיעה לסילו!",
       "start": "2026-12-12T12:00:00Z",
       "venue": "סילו תרבות, הוד השרון",
@@ -544,6 +654,17 @@
       "url": "https://www.makore.co.il/event/5bfde1649382f4cc4e1be6783b471dac896903ed9eeb0b47210c2dd94d470615",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "המסע הפנטסטי של סייד דרוויש",
+      "start": "2026-12-12T20:30:00+02:00",
+      "venue": "אודיטוריום כפר סבא",
+      "city": "כפר סבא",
+      "lat": 32.175,
+      "lon": 34.9069,
+      "url": "https://ksaba.smarticket.co.il/%D7%94%D7%9E%D7%A1%D7%A2_%D7%94%D7%A4%D7%A0%D7%98%D7%A1%D7%98%D7%99_%D7%A9%D7%9C_%D7%A1%D7%99%D7%99%D7%93_%D7%93%D7%A8%D7%95%D7%95%D7%99%D7%A9/?id=7938",
+      "source": "tickchak",
+      "price": "59.00"
     },
     {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
