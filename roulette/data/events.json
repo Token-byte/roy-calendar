@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:37:42.736935+02:00",
+  "updatedAt": "2026-12-07T16:29:49.939143+02:00",
   "sources": [
     {
       "id": "makore",
@@ -39,50 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "רוקדים ונהנים במרכז גונדה",
-      "start": "2026-12-07T10:00:00Z",
-      "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9d227dcef98874f0029dca8fed65a6d71d1b1ad332e6d62351453bb443a342fa",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת זוהרים לכל המשפחה",
-      "start": "2026-12-07T14:30:00Z",
-      "venue": "גינת הדסה, הדסה 7, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/cb2a8f452488eca564f0e6920cd0e7c7cc61a526985f4367434056bcaecd99a5",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "מסיבת חנוכה בצהלה | בסגנון 'פול מון'",
-      "start": "2026-12-07T15:00:00Z",
-      "venue": "המרכז המסחרי, צה\"ל 71, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9412eb7bd2a669a8151f22fb753b5bf9e3f5723fbd39ab1a1b14c7a440c10dc0",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת ריקודים -full moon לכל המשפחה",
-      "start": "2026-12-07T15:00:00Z",
-      "venue": "בית השחמט, טאגור רבינדרנת 26, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/aa473625908773993368b23e53afe531a234b1b65d912e34e13519922e51e6b1",
-      "source": "makore",
-      "price": "30"
-    },
     {
       "title": "Ханукальная неоновая вечеринка для детей",
       "start": "2026-12-07T16:00:00Z",
@@ -370,6 +326,28 @@
       "price": null
     },
     {
+      "title": "WTGL: OFF SCRIPT 10.12",
+      "start": "2026-12-10T18:00:00Z",
+      "venue": "Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/3d14b55d89e74c2d36e33f811c1259d723d9a3eefe28cf73a98ed0cef783c61a",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "WTGL PRESENTS: Off Script HANNUKAH",
+      "start": "2026-12-10T18:00:00Z",
+      "venue": "Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/6198c2ff770306d5f7f3f5dfd2fa3a3976d6a4fa65937a219aac2909471e2d73",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "מסיבת חנוכה לנשות כפר אברהם הדר גנים והסביבה מרכז קהילתי ניגונים",
       "start": "2026-12-10T18:00:00Z",
       "venue": "ניגונים",
@@ -388,6 +366,28 @@
       "lat": 32.0684,
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/aa592eb2571498584037531c655a0148982aff295a7ff90cdef329b4f36b9f83",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "OFF SCRIPT: HANNUKAH 10.12",
+      "start": "2026-12-10T18:30:00Z",
+      "venue": "Ha-Lokhamim St 2, Tel Aviv-Yafo, 6820184, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1e8e3d7b0639772914c6783850b3c52b0171f07625230691c550759d7553de75",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "HANUKKAH PORT| MAINSTREAM | 10.12",
+      "start": "2026-12-10T18:30:00Z",
+      "venue": "Nemal Tel Aviv St, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/df4af548a9ae29f84648cc7e3e27face331c37215e181c00433fba535ad2bf9e",
       "source": "makore",
       "price": null
     },
@@ -580,7 +580,7 @@
     },
     {
       "title": "FRIDAY GOAT // 11.12",
-      "start": "2026-12-11T22:30:41+02:00",
+      "start": "2026-12-11T22:30:12+02:00",
       "venue": "שדרות רוטשילד - תל אביב",
       "city": "תל אביב",
       "lat": 32.0853,
