@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-07T16:29:49.939143+02:00",
+  "updatedAt": "2026-12-08T05:20:56.904633+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 42,
+      "count": 43,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 11,
+      "count": 9,
       "error": null
     },
     {
@@ -39,83 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Ханукальная неоновая вечеринка для детей",
-      "start": "2026-12-07T16:00:00Z",
-      "venue": "",
-      "city": "בת ים",
-      "lat": 32.0132,
-      "lon": 34.748,
-      "url": "https://www.makore.co.il/event/6f723bd4a16c7aca7a15c4613e8206213340889dee257aef5913b9db944ce16a",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת אוזניות",
-      "start": "2026-12-07T17:00:00Z",
-      "venue": "מרכז קהילתי שדה בוקר, שדה בוקר 10",
-      "city": "גבעתיים",
-      "lat": 32.072,
-      "lon": 34.812,
-      "url": "https://www.makore.co.il/event/e16f4013e611f4e09375ee6256d233fc7c8e045146c71fdd95abfd7dc0d4853b",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת חנוכה ויריד לביבות סובב עולם Chanukah Garden Party & Festival Food Fair from Around the World",
-      "start": "2026-12-07T18:00:00Z",
-      "venue": "TAIS - Frishman 23",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/15630b5663a24a2821229c822872617f74b37e91403bfabfc76254ba10ff6540",
-      "source": "makore",
-      "price": "₪53"
-    },
-    {
-      "title": "Hanukkah & Haoman 17- One way Circus Editon 🎪",
-      "start": "2026-12-07T18:00:00Z",
-      "venue": "Abarbanel St 88, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/aaefbdd09c206bf9015f028acf32b8707870870253cb20fd1b960da209a5a9de",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת חנוכה באווירה ים תיכונית במרכז קהילתי לזרוס",
-      "start": "2026-12-07T18:00:00Z",
-      "venue": "לזרוס",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/eaed986df88e5ee6244faeba75f461c00ebe41c43b78bf1750744e6456d32973",
-      "source": "makore",
-      "price": "55"
-    },
-    {
-      "title": "מסיבת חנוכה לגמלאים – מסביב לעולם עם חנה!",
-      "start": "2026-12-07T19:00:00+02:00",
-      "venue": "מתנ\"ס נאות גנים",
-      "city": "נתניה",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://matnasgan.smarticket.co.il/%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%97%D7%A0%D7%95%D7%9B%D7%94_%D7%9C%D7%92%D7%9E%D7%9C%D7%90%D7%99%D7%9D___%D7%9E%D7%A1%D7%91%D7%99%D7%91_%D7%9C%D7%A2%D7%95%D7%9C%D7%9D_%D7%A2%D7%9D_%D7%97%D7%A0%D7%94_/?id=4588",
-      "source": "tickchak",
-      "price": "20.00"
-    },
-    {
-      "title": "מסיבת חנוכה באווירה ים תיכונית במרכז קהילתי לזרוס",
-      "start": "2026-12-07T20:00:00+02:00",
-      "venue": "מרכז קהילתי לזרוס",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://makefet.smarticket.co.il/%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%97%D7%A0%D7%95%D7%9B%D7%94_%D7%91%D7%90%D7%95%D7%95%D7%99%D7%A8%D7%94_%D7%99%D7%9D_%D7%AA%D7%99%D7%9B%D7%95%D7%A0%D7%99%D7%AA_%D7%91%D7%9E%D7%A8%D7%9B%D7%96_%D7%A7%D7%94%D7%99%D7%9C%D7%AA%D7%99_%D7%9C%D7%96%D7%A8%D7%95%D7%A1_/?id=6170",
-      "source": "tickchak",
-      "price": "55.00"
-    },
     {
       "title": "מסיבת FULLMOON בבת ציון",
       "start": "2026-12-08T14:45:00Z",
@@ -146,6 +69,17 @@
       "lat": 32.1624,
       "lon": 34.8443,
       "url": "https://www.makore.co.il/event/cea402d8c27c2ee7165d1d20cb1be024384ca296c1dab542e2af84b5b44d7377",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "הבאטלים חוזרים למרכז כלים! STREET CULTURE ISRAEL",
+      "start": "2026-12-08T16:00:00Z",
+      "venue": "",
+      "city": "בת ים",
+      "lat": 32.0132,
+      "lon": 34.748,
+      "url": "https://www.makore.co.il/event/9e266d09201c49c97cca48c112051f7e43fbe6eefc96872893274c63e9f276a6",
       "source": "makore",
       "price": null
     },
@@ -392,6 +326,28 @@
       "price": null
     },
     {
+      "title": "נשף חנוכה 2026 עם ירון אשבל ומנהרת הזמן 100FM",
+      "start": "2026-12-10T18:30:00Z",
+      "venue": "Rokach Blvd 73, Tel Aviv-Yafo, 6902052, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e5653f1ca35c227f1d007656e767a2794d3854503b11fc421ea9599c3c9ef05f",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "10/12 THURSDAY MOON | MAINSTREAM |",
+      "start": "2026-12-10T18:30:00Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/fc1c65f31540681b97d440ba9c26b13d67f3099bbb156f1f1cb0254538021cf9",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "Silo dance celebration - DJ Dekel Terry & Yaniv Edanza",
       "start": "2026-12-10T19:00:00Z",
       "venue": "סילו תרבות הוד השרון",
@@ -621,6 +577,39 @@
       "url": "https://www.makore.co.il/event/7f4b823484d5a3ea7adb0102f7c55d437a51e68a65f8923799184a376a6918de",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "Birthday party",
+      "start": "2026-12-17T15:00:00Z",
+      "venue": "Yits'har St 19, Ramat Hasharon, Israel",
+      "city": "רמת השרון",
+      "lat": 32.1461,
+      "lon": 34.8394,
+      "url": "https://www.makore.co.il/event/e8144c6df2e29b680209ddcb7102da82fa9e0f7a9ab1dc3603c865936610e7d1",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Silo dance celebration - DJ Magic vibes & Yaniv Tzadick",
+      "start": "2026-12-17T19:00:00Z",
+      "venue": "סילו תרבות הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/667fbadff89f22e06e894ca718d84d6c9ad053103b8a6afcd0dd3b692c8bec8e",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-17T19:00:00Z",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/6b6996ae710bf58371e91f7fc0b78c65259e38f19f8fd3553667be69bdefccb8",
+      "source": "makore",
+      "price": "35"
     }
   ]
 }
