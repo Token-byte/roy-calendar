@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-08T05:20:56.904633+02:00",
+  "updatedAt": "2026-12-08T17:02:34.941899+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 43,
+      "count": 42,
       "error": null
     },
     {
@@ -39,50 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת FULLMOON בבת ציון",
-      "start": "2026-12-08T14:45:00Z",
-      "venue": "מרכז קהילתי בת ציון, בת ציון 10, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e21f8fe95bf752e4988dd00fa7bf4cf8c206288ac384e02d6437afef26392b94",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "קרנבל האורות של ירוק בעיר- ברנר לחנוכה",
-      "start": "2026-12-08T15:00:00Z",
-      "venue": "גן בן שפר",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/57fe098187a1a57b90ca7d3ab3856860f7fc560e66fb3e074bdad94c8fb9b51e",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת פול מון - קהילת אלון",
-      "start": "2026-12-08T15:00:00Z",
-      "venue": "גינת לאה גולדברג",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/cea402d8c27c2ee7165d1d20cb1be024384ca296c1dab542e2af84b5b44d7377",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "הבאטלים חוזרים למרכז כלים! STREET CULTURE ISRAEL",
-      "start": "2026-12-08T16:00:00Z",
-      "venue": "",
-      "city": "בת ים",
-      "lat": 32.0132,
-      "lon": 34.748,
-      "url": "https://www.makore.co.il/event/9e266d09201c49c97cca48c112051f7e43fbe6eefc96872893274c63e9f276a6",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "מסיבת אוזניות לכיתות ה'-ו'",
       "start": "2026-12-08T17:30:00Z",
@@ -381,6 +337,17 @@
       "price": null
     },
     {
+      "title": "חמישי חופשי // 10.12🍺",
+      "start": "2026-12-10T19:00:00Z",
+      "venue": "Bareket St 9, Petah Tikva, Israel",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/f7eaa146cfcde4f3e45736578fa27310b1a729666e3e1be8f966fa1c17ac56b0",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
       "start": "2026-12-10T19:00:00Z",
       "venue": "הדר המושבות",
@@ -412,6 +379,17 @@
       "url": "https://www.makore.co.il/event/1b2f750e554ccc2a2886686de2ba0777076f73fcd7e0721cb93ad4ed0b89166f",
       "source": "makore",
       "price": "₪160"
+    },
+    {
+      "title": "WTGL: OFF SCRIPT 10.12",
+      "start": "2026-12-10T20:00:00Z",
+      "venue": "Tel Aviv, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4fc70873737dee180cf92e0a0db0119104750efbab59ed7f692a1425d37d70b6",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "Village חמישי שמח()",
@@ -531,6 +509,17 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/77987b178a344bd53e0104dfb0ea1f0c98e1e77ba1bdf10809364eef07899ed0",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מיינסטרים בקבוע • בר חופשי // 11.12🕯️🍺",
+      "start": "2026-12-11T19:50:00Z",
+      "venue": "Bareket St 9, Petah Tikva, Israel",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/71fb2146e22646ec4623a68fc04d4b597677a515515eb75f88685e1f15503e67",
       "source": "makore",
       "price": null
     },
