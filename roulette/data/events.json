@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T17:02:34.941899+02:00",
+  "updatedAt": "2026-12-09T02:32:43.210930+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 42,
+      "count": 43,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "error": null
     },
     {
@@ -39,50 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת אוזניות לכיתות ה'-ו'",
-      "start": "2026-12-08T17:30:00Z",
-      "venue": "מרכז קהילתי יוסי בנאי, דם המכבים 22, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/92ba010c91e17a5bcbb564dd62a543a8ee425ff530875a9b676a80fa1c28e60c",
-      "source": "makore",
-      "price": "50"
-    },
-    {
-      "title": "ויהי אור- חנוכה בקצב לטיני",
-      "start": "2026-12-08T17:30:00Z",
-      "venue": "מרכז קהילתי מונטי, בית שמאי 9, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/fa9253f46ea9a87d00c3d14f6c7666c20feafc32499d7d85aae29d21790d5fd8",
-      "source": "makore",
-      "price": "25"
-    },
-    {
-      "title": "הערב ה-5 , חנוכה לרווקים.ות",
-      "start": "2026-12-08T18:00:00Z",
-      "venue": "תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/cf84f54132912ee13e9986b18ced4a776b5a8c1e201f39b57ab30e8075210808",
-      "source": "makore",
-      "price": "145"
-    },
-    {
-      "title": "Tuesday// Rabbit //08.12//",
-      "start": "2026-12-08T23:00:00+02:00",
-      "venue": "שדרות רוטשילד - תל אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/39s4f",
-      "source": "tickchak",
-      "price": "50.00"
-    },
     {
       "title": "מסיבת זוהרים משפחתית",
       "start": "2026-12-09T14:30:00Z",
@@ -392,6 +348,39 @@
       "price": null
     },
     {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-10T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/5398fa3a07e02841001ac943046cdad36628d5d1408f855178213300f764dc01",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2026-12-10T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e3f244bc88924105d3ba2f54d79e50fca9e4bb91ab9e7dfdedc8c52b3da109da",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "HANUKKAH PORT| MAINSTREAM | 10.12",
+      "start": "2026-12-10T20:00:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f2ab3fd814ea9e4dbbd4cdaf8c0887422b062ef65e523158f2cc4a3db6e4c25e",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "Village חמישי שמח()",
       "start": "2026-12-10T20:00:00Z",
       "venue": "המשביר 30 חולון",
@@ -599,6 +588,17 @@
       "url": "https://www.makore.co.il/event/6b6996ae710bf58371e91f7fc0b78c65259e38f19f8fd3553667be69bdefccb8",
       "source": "makore",
       "price": "35"
+    },
+    {
+      "title": "DJ Itay Galo | איתי גלו",
+      "start": "2026-12-18T19:00:00Z",
+      "venue": "הדוב הירוק – הפארק האקולוגי, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
+      "source": "makore",
+      "price": "110.00"
     }
   ]
 }
