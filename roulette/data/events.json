@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:32:43.210930+02:00",
+  "updatedAt": "2026-12-09T19:32:29.387905+02:00",
   "sources": [
     {
       "id": "makore",
@@ -39,61 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת זוהרים משפחתית",
-      "start": "2026-12-09T14:30:00Z",
-      "venue": "מרכז קהילתי דרהי, קלישר 5, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/314ca34ee3b2ad8eebe069b68c60d7e518fa76e729256ff83132fc7938942f81",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "אירוע חנוכה בשוק הסיטונאי",
-      "start": "2026-12-09T14:30:00Z",
-      "venue": "השוק הסיטונאי פארק גינדי, גרציאני יצחק (זיקו) 2, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9541bbcb1b4dc9235a733fc4e1d937972823a6a21af7bcabacfeaf954da59d22",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "*עידכון-מסיבת חנוכה בצהלה | 'פול מון'",
-      "start": "2026-12-09T15:00:00Z",
-      "venue": "המרכז המסחרי, צה\"ל 71, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/40968e3e09833fc2f38e0389061afb587d2166b4f98ed2e67de5f7387ff6c3b7",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "SPIRIT HANUKKAH // 09.12🕎",
-      "start": "2026-12-09T18:00:00Z",
-      "venue": "King George St 48, Tel Aviv-Yafo, 6433701, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3c2cd372a2a638bfc8bfc772154892dc4efda1e13f62d854e7a53c2d9afc40b4",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "🕎 Exclusive Chanukah Singles Party 🕎🥳 מסיבת חנוכה סינגלס",
-      "start": "2026-12-09T18:30:00Z",
-      "venue": "Cappella קפלה, הארבעה, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f50fc8b069ea4972a8261eae47ad49d375c07f7e69f78ead966a045eab84ffe0",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "❤️ מסיבת הסינגלס הגדולה של חנוכה ❤️",
       "start": "2026-12-09T19:00:00Z",
@@ -137,6 +82,28 @@
       "url": "https://www.makore.co.il/event/83123cd8e8685466dd76fdbae9c7b96bd18aaf26841443e17c87c373b15b5bab",
       "source": "makore",
       "price": "120.10"
+    },
+    {
+      "title": "PEOPLE OF WEDNESDAY | 09.12 RABBIT",
+      "start": "2026-12-09T20:30:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e2b37143fbd3afd3fb9de6d80d0982f1e902dcc5ed63d2da9794971103464545",
+      "source": "makore",
+      "price": "₪50"
+    },
+    {
+      "title": "PANDA CLUB | WEDNESDAY 09.12 | PANDA TLV",
+      "start": "2026-12-09T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9097d60610b61484f32b412d55b9f2fb06cb055b2aec674573d3ce99b38b0260",
+      "source": "makore",
+      "price": "₪60"
     },
     {
       "title": "מסיבת חנוכה לותיקי יבור",
@@ -227,6 +194,17 @@
       "price": null
     },
     {
+      "title": "Thursday TEMPLE | CAPPELLA 10.12",
+      "start": "2026-12-10T18:30:00Z",
+      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/47ad5213c82a1c68744b2f7c2624d3e558d2b76ab3480c66c450d82a1a1738bb",
+      "source": "makore",
+      "price": "₪95"
+    },
+    {
       "title": "HANUKKAH PORT| MAINSTREAM | 10.12",
       "start": "2026-12-10T18:30:00Z",
       "venue": "Nemal Tel Aviv St, Tel Aviv-Yafo, Israel",
@@ -258,6 +236,17 @@
       "url": "https://www.makore.co.il/event/fc1c65f31540681b97d440ba9c26b13d67f3099bbb156f1f1cb0254538021cf9",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "פסק זמן 📀 פסטיבל חנוכה!| TIME MACHINE",
+      "start": "2026-12-10T19:00:00Z",
+      "venue": "רדינג3, צפון הנמל, התערוכה, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/07194d9f2e4b11d8f963e9435fb1162d8af196566caecff681c42fa1aaf5a8b8",
+      "source": "makore",
+      "price": "₪199"
     },
     {
       "title": "Silo dance celebration - DJ Dekel Terry & Yaniv Edanza",
@@ -390,6 +379,17 @@
       "url": "https://www.makore.co.il/event/1a9a6ba462cb70c94482573f81500f13ea9121d72f9f133aae708a371bf3c690",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "TIMELESS – HANUKKAH EXPERIENCE",
+      "start": "2026-12-10T20:30:00Z",
+      "venue": "Quest, Shalma Road, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/aa91dcd7789edd8bc695dee6bafd5e3c7789912317621c6a261e470cc988a767",
+      "source": "makore",
+      "price": "₪149"
     },
     {
       "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
