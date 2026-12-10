@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-09T19:32:29.387905+02:00",
+  "updatedAt": "2026-12-10T06:54:02.904653+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 43,
+      "count": 46,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "error": null
     },
     {
@@ -39,72 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "❤️ מסיבת הסינגלס הגדולה של חנוכה ❤️",
-      "start": "2026-12-09T19:00:00Z",
-      "venue": "SPOT TLV- התערוכה 3 נמל תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/2257e7d64d46a5aeaf0aadcd25969478ca300f3650139a5d41574d54f9dac097",
-      "source": "makore",
-      "price": "₪129"
-    },
-    {
-      "title": "HANUKKAH AT THE CAPPELLA - THE MAIN EVENT",
-      "start": "2026-12-09T19:00:00Z",
-      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9249245d78696a6b73ac6c4738edbf7043b2ec6ec88dda214b63c37af2f54c33",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת השקת אלבום חדש של קוי פיש ☆ 9.12.2026",
-      "start": "2026-12-09T20:00:00+02:00",
-      "venue": "המזקקה HaMazkeka, שושן, ירושלים, ישראל",
-      "city": "ירושלים",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/koifish_newalbumreleaseparty",
-      "source": "tickchak",
-      "price": "50.00"
-    },
-    {
-      "title": "MEMORIES Hanukkah Festival",
-      "start": "2026-12-09T20:00:00Z",
-      "venue": "ROOM 48, המלך ג׳ורג׳ 48, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/83123cd8e8685466dd76fdbae9c7b96bd18aaf26841443e17c87c373b15b5bab",
-      "source": "makore",
-      "price": "120.10"
-    },
-    {
-      "title": "PEOPLE OF WEDNESDAY | 09.12 RABBIT",
-      "start": "2026-12-09T20:30:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e2b37143fbd3afd3fb9de6d80d0982f1e902dcc5ed63d2da9794971103464545",
-      "source": "makore",
-      "price": "₪50"
-    },
-    {
-      "title": "PANDA CLUB | WEDNESDAY 09.12 | PANDA TLV",
-      "start": "2026-12-09T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9097d60610b61484f32b412d55b9f2fb06cb055b2aec674573d3ce99b38b0260",
-      "source": "makore",
-      "price": "₪60"
-    },
     {
       "title": "מסיבת חנוכה לותיקי יבור",
       "start": "2026-12-10T06:30:00Z",
@@ -277,7 +211,7 @@
       "city": "פתח תקווה",
       "lat": 32.084,
       "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/8456c9ac4c3a7f75b0093d6d7537d750b184bff034055a5aa841b137de763f37",
+      "url": "https://www.makore.co.il/event/2ec689432ae91c998790e9e8111fcfce9213a64a95f2bfa5ec810bf1e3784939",
       "source": "makore",
       "price": null
     },
@@ -403,6 +337,39 @@
       "price": "35.00"
     },
     {
+      "title": "THURSDAY JIMMYwHO X HANUKKAH ❤️",
+      "start": "2026-12-10T21:00:00Z",
+      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/08376cdf1b011c52da6452ab0a604ce66c5d46ecc30bf7583133965e8e4475ac",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "PANDA THURSDAY | HANUKKAH EDITION | 10.12 🕎🔥",
+      "start": "2026-12-10T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/29365af4601f5a67f67f809313e66b9ffa6edca9c29e99bf36578ade7ec88c70",
+      "source": "makore",
+      "price": "₪70"
+    },
+    {
+      "title": "OUT OF MIND : HANUKKAH 🕎 THURSDAY 10/12",
+      "start": "2026-12-10T21:00:00Z",
+      "venue": "תל אביב, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/5c04deda6e10c4b0e6da6c49ed8e536d61219302f54b38d58d321d689d6a66d6",
+      "source": "makore",
+      "price": "החל מ־₪70"
+    },
+    {
       "title": "חמישי חופשי חנוכה | בר פתוח ❤️",
       "start": "2026-12-10T21:00:00Z",
       "venue": "ברקת 9, פתח תקווה, ישראל",
@@ -423,6 +390,17 @@
       "url": "https://www.makore.co.il/event/bc30bfb4b9a24033cc57e873927131de594caca669c7766596414d59eae1ff4e",
       "source": "makore",
       "price": "₪137.96"
+    },
+    {
+      "title": "STICKY NIGHT 🪩💙 | המרץ2 | 10.12",
+      "start": "2026-12-10T21:30:00Z",
+      "venue": "המרץ 2, שביל המרץ, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/c2b9ca144dacbf3e72a08e07584deb1c83caef9c22432fec919435135b66cd1c",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "HANUKKAH FESTIVAL • THURSDAY NIGHT • 10.12",
@@ -480,6 +458,17 @@
       "price": "79.00"
     },
     {
+      "title": "HAMIGRASH 🤝 SWELLCLUB HANUKKAH DAY PARTY 🕎🥳",
+      "start": "2026-12-11T07:00:00Z",
+      "venue": "Ha-Manor St 17, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/de23ee360377417eabf6a28675679c80d21a40865797eeed9845315c538e8674",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "COSMIC - X-NOISE & DJ NADI",
       "start": "2026-12-11T19:00:00Z",
       "venue": "סילו תרבות",
@@ -511,6 +500,17 @@
       "url": "https://www.makore.co.il/event/71fb2146e22646ec4623a68fc04d4b597677a515515eb75f88685e1f15503e67",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "שישי חופשי חנוכה | בר פתוח ❤️",
+      "start": "2026-12-11T21:00:00Z",
+      "venue": "ברקת 9, פתח תקווה, ישראל",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/a2d99c347b70aede1ce2e7a9f282cac0a96c666a4a1a17f1752659f150e5af26",
+      "source": "makore",
+      "price": "החל מ־₪110"
     },
     {
       "title": "FRIDAY GOAT // 11.12",
@@ -557,6 +557,17 @@
       "price": null
     },
     {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-16T19:30:00Z",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/b74d3949a6b7eb8e60b651d7ec25a5b12fe4cc101cb640ea82fda45e91aa38e9",
+      "source": "makore",
+      "price": "35"
+    },
+    {
       "title": "Birthday party",
       "start": "2026-12-17T15:00:00Z",
       "venue": "Yits'har St 19, Ramat Hasharon, Israel",
@@ -599,6 +610,17 @@
       "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
       "source": "makore",
       "price": "110.00"
+    },
+    {
+      "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
+      "start": "2026-12-19T22:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/42e677721d4075ce6da71abe5d6f0d819853eb10797ef475cc4f5d7fde99c207",
+      "source": "makore",
+      "price": null
     }
   ]
 }
