@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T08:56:06.640135+02:00",
+  "updatedAt": "2026-12-12T21:08:55.181357+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 29,
+      "count": 28,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -40,83 +40,6 @@
   ],
   "events": [
     {
-      "title": "מסיבת ניינטיז להורים וילדים | חנוכה באוזן",
-      "start": "2026-12-12T09:00:00Z",
-      "venue": "אוזן בר תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3f41419a42a5a2f9c20eca8932ff9d4473d10f2bc69a2345095df56c563fbc0a",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מדליקים את הנמל: מסיבת חנוכה בנמל יפו",
-      "start": "2026-12-12T09:00:00Z",
-      "venue": "בית המכולות, נמל יפו, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e3a1114c126bd3197a14dc4ab1c667efb2934bbd7723b1f9a55917c364aa159b",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "🧞‍♀️ GENIE מגיעה לסילו!",
-      "start": "2026-12-12T12:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/5bfde1649382f4cc4e1be6783b471dac896903ed9eeb0b47210c2dd94d470615",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "פוראבר חנוכה באומן - Forever HANUKKAH Haoman",
-      "start": "2026-12-12T14:00:00Z",
-      "venue": "הגן האורבני של תל אביב, דרך שלמה 38, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/76110e16db368f7bf6f77b42aab0645f428b07688e18117be5c407689359b465",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "SATURDAY GOAT 12.12 // BACKSTAGE RECORDS",
-      "start": "2026-12-12T18:00:00Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d31d89ea3cbd4a690d27cf4630e1a071921f405d69c4e707aba0755bef2eaf5e",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Ellen's Angels (copy)",
-      "start": "2026-12-12T18:01:00Z",
-      "venue": "B-Side,Hahashmonaim st.90 -Tel Aviv",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/7251e6a0c6978b34a275042f0b80b765115b34e6cb74ac17ef1737cc0b9991de",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "סבב ברים שמח בתל אביב!!!🍻",
-      "start": "2026-12-12T20:00:00Z",
-      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/299ff45cbfc85cd10e0cec29c6096ec73776be29950da748f47ac4850b942f8e",
-      "source": "makore",
-      "price": "80"
-    },
-    {
       "title": "המסע הפנטסטי של סייד דרוויש",
       "start": "2026-12-12T20:30:00+02:00",
       "venue": "אודיטוריום כפר סבא",
@@ -126,17 +49,6 @@
       "url": "https://ksaba.smarticket.co.il/%D7%94%D7%9E%D7%A1%D7%A2_%D7%94%D7%A4%D7%A0%D7%98%D7%A1%D7%98%D7%99_%D7%A9%D7%9C_%D7%A1%D7%99%D7%99%D7%93_%D7%93%D7%A8%D7%95%D7%95%D7%99%D7%A9/?id=7938",
       "source": "tickchak",
       "price": "59.00"
-    },
-    {
-      "title": "SATURDAY GOAT //12.12",
-      "start": "2026-12-12T20:30:00Z",
-      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/2fece0f9c47e1f9da4cc45a3f631843a65105a17322800b5d4ad24335216805f",
-      "source": "makore",
-      "price": "₪80"
     },
     {
       "title": "SATURDAY HIPHOP | SATURDAY 12.12 | PANDA TLV",
@@ -315,6 +227,17 @@
       "price": null
     },
     {
+      "title": "PARTY MAMA מסיבת אמהות",
+      "start": "2026-12-17T19:00:00Z",
+      "venue": "החממה- המרכז לגיל הרך, נווה שרת, קהילת קליבלנד 15, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/b53cdec8dc63e18cb5612df5e29bf45636311db77dff4bcc1557fc03b2651d62",
+      "source": "makore",
+      "price": "50"
+    },
+    {
       "title": "Silo dance celebration - DJ Magic vibes & Yaniv Tzadick",
       "start": "2026-12-17T19:00:00Z",
       "venue": "סילו תרבות הוד השרון",
@@ -335,6 +258,72 @@
       "url": "https://www.makore.co.il/event/6b6996ae710bf58371e91f7fc0b78c65259e38f19f8fd3553667be69bdefccb8",
       "source": "makore",
       "price": "35"
+    },
+    {
+      "title": "DECISION FESTIVAL • GAGARIN TLV • 17.12",
+      "start": "2026-12-17T19:30:00Z",
+      "venue": "Kibbutz Galuyot Rd 13, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a51a94791b337ec1e5781097db54df05938a3f8cdfca305411aa18f22a48caf3",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2026-12-17T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1edccb351834787f2e04e5156009dd89a70ec97d4b7b01b5d19ed9378ab72166",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-17T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/d9fc42ec83df310248bdf2f44cd36cda69a68b01bc6eea8cbc54b1cfc589b659",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "VINI VICI | TEL AVIV | 17.12",
+      "start": "2026-12-17T20:30:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1169774a95a71c5830e54ed8e1616ab1f9bd83e082bf6c077e62e59b7dc5967b",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Vini Vici במון צ'יילד · ליל חמישי",
+      "start": "2026-12-17T21:00:00Z",
+      "venue": "📍 מון צ'יילד נמל תל אביב · תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/61a2debb3806419ea8aea9a1525f8b3c638a5ba801baf94aa46ab9b4a9b9cad4",
+      "source": "makore",
+      "price": "87.40"
+    },
+    {
+      "title": "6+1=12 BY OUT OF MIND | 17.12.2026",
+      "start": "2026-12-17T21:00:00Z",
+      "venue": "תל אביב, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/8fc1c2203b3e66dd3b82abc7752fcdad24ceea006fd8656e875aa742e927f0b2",
+      "source": "makore",
+      "price": "החל מ־₪70"
     },
     {
       "title": "DJ Itay Galo | איתי גלו",
