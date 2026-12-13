@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-12T21:08:55.181357+02:00",
+  "updatedAt": "2026-12-13T07:30:14.132833+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 28,
+      "count": 29,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 1,
+      "count": 5,
       "error": null
     },
     {
@@ -39,61 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "המסע הפנטסטי של סייד דרוויש",
-      "start": "2026-12-12T20:30:00+02:00",
-      "venue": "אודיטוריום כפר סבא",
-      "city": "כפר סבא",
-      "lat": 32.175,
-      "lon": 34.9069,
-      "url": "https://ksaba.smarticket.co.il/%D7%94%D7%9E%D7%A1%D7%A2_%D7%94%D7%A4%D7%A0%D7%98%D7%A1%D7%98%D7%99_%D7%A9%D7%9C_%D7%A1%D7%99%D7%99%D7%93_%D7%93%D7%A8%D7%95%D7%95%D7%99%D7%A9/?id=7938",
-      "source": "tickchak",
-      "price": "59.00"
-    },
-    {
-      "title": "SATURDAY HIPHOP | SATURDAY 12.12 | PANDA TLV",
-      "start": "2026-12-12T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/14c593344d085b74d0cccea5dd7abf48748f2fe51691f2987befdd8c69285e75",
-      "source": "makore",
-      "price": "₪70"
-    },
-    {
-      "title": "SATURDAY JIMMYwHO x HANUKKAH ❤️",
-      "start": "2026-12-12T21:00:00Z",
-      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/5aa6a1af186cb570f8887eedc62218bf2e601049ca2c502a27e182076b4df1ec",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "MILLERO (MACCABI HOUSE) // 12.12 RABBIT SATURDAY",
-      "start": "2026-12-12T21:00:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/b4cc4937d93d5a5e7313370ae818ebad22bb3a796d3a70a6c866abb0301d981c",
-      "source": "makore",
-      "price": "₪80"
-    },
-    {
-      "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
-      "start": "2026-12-12T22:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/7f4b823484d5a3ea7adb0102f7c55d437a51e68a65f8923799184a376a6918de",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "מסיבת חורף בולנברג 32",
       "start": "2026-12-13T17:00:00Z",
@@ -139,6 +84,17 @@
       "price": null
     },
     {
+      "title": "שלישי חופשי לגיל השלישי - מועדון ריקודים",
+      "start": "2026-12-15T16:00:00Z",
+      "venue": "בית העם",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/808027487912c62dd4a71b3b4bff30bf3ff7303807aa51b1935edc070bcb0e99",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "רוקדים ונהנים במרכז גונדה",
       "start": "2026-12-16T10:00:00Z",
       "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
@@ -150,6 +106,17 @@
       "price": null
     },
     {
+      "title": "מדיטציית סאונד בהשתתפות פרידום פייטרס (Freedom Fighters) - סבב מוקדם | CLOUD",
+      "start": "2026-12-16T18:30:00+02:00",
+      "venue": "שוקן 27, תל אביב-יפו, ישראל",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/pvs4f",
+      "source": "tickchak",
+      "price": "135.00"
+    },
+    {
       "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
       "start": "2026-12-16T19:30:00Z",
       "venue": "הדר המושבות",
@@ -159,6 +126,17 @@
       "url": "https://www.makore.co.il/event/b74d3949a6b7eb8e60b651d7ec25a5b12fe4cc101cb640ea82fda45e91aa38e9",
       "source": "makore",
       "price": "35"
+    },
+    {
+      "title": "מדיטציית סאונד בהשתתפות פרידום פייטרס (Freedom Fighters) | CLOUD",
+      "start": "2026-12-16T20:30:00+02:00",
+      "venue": "שוקן 27, תל אביב-יפו, ישראל",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/69p4f",
+      "source": "tickchak",
+      "price": "135.00"
     },
     {
       "title": "רוקדים ונהנים במרכז גונדה",
@@ -201,6 +179,17 @@
       "lat": 32.0853,
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/3ee1423025f11a3f42755e0e8cf51c2c325220afc3802d897b8c4cc2814e8d5f",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "לרקוד ולחזור במנהרת הזמן עם ירון אשבל רדיוס 100FM",
+      "start": "2026-12-17T18:30:00Z",
+      "venue": "Rokach Blvd 73, Tel Aviv-Yafo, 6902052, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/94259c955f841b3ded96b164fc76c673b8c37aa4b4906bf1f2ff62b79c8b3c83",
       "source": "makore",
       "price": null
     },
@@ -326,6 +315,61 @@
       "price": "החל מ־₪70"
     },
     {
+      "title": "DECISION FESTIVAL • GAGARIN TLV • 17.12",
+      "start": "2026-12-17T21:30:00Z",
+      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4d4d4539ac3457918a7c43e920e5edceb470f8a2654db6f51a1e0d0e7e65993a",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "plazita",
+      "start": "2026-12-17T21:30:00Z",
+      "venue": "המרץ 2, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e8eea2a9d9c22d20fe7b42e2467a53cd002dce24dd65811f459e910b145e66d9",
+      "source": "makore",
+      "price": "31"
+    },
+    {
+      "title": "Thursday TEMPLE | CAPPELLA 17.12",
+      "start": "2026-12-17T22:00:00+02:00",
+      "venue": "Cappella  תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.go-out.co/event/1792404710522",
+      "source": "tickchak",
+      "price": "0.00"
+    },
+    {
+      "title": "VINI VICI | TEL AVIV | 17.12",
+      "start": "2026-12-17T22:30:53+02:00",
+      "venue": "נמל תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://zygo.co.il/event/841165034040442565",
+      "source": "tickchak",
+      "price": "80.00"
+    },
+    {
+      "title": "VINI VICI | TEL AVIV | 17.12",
+      "start": "2026-12-18T05:30:38+02:00",
+      "venue": "מון צ׳ילד - Moon Child, תל אביב-יפו, ישראל",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://zygo.co.il/event/641165036136979945",
+      "source": "tickchak",
+      "price": "0.00"
+    },
+    {
       "title": "DJ Itay Galo | איתי גלו",
       "start": "2026-12-18T19:00:00Z",
       "venue": "הדוב הירוק – הפארק האקולוגי, הוד השרון",
@@ -335,6 +379,17 @@
       "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
       "source": "makore",
       "price": "110.00"
+    },
+    {
+      "title": "Villageחמישי שמח() ()",
+      "start": "2026-12-18T20:00:00Z",
+      "venue": "המשביר 30 חולון",
+      "city": "חולון",
+      "lat": 32.0158,
+      "lon": 34.7874,
+      "url": "https://www.makore.co.il/event/873048e1fc37e6d485ef954ee871bd956476628571c1b52149b92a28846d8370",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
