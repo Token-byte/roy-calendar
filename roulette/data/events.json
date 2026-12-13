@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T07:30:14.132833+02:00",
+  "updatedAt": "2026-12-13T20:42:31.725451+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 29,
+      "count": 30,
       "error": null
     },
     {
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת חורף בולנברג 32",
-      "start": "2026-12-13T17:00:00Z",
-      "venue": "ולנברג 32, ולנברג ראול 32, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9d234dba432ffcc4db3a1dd22d606fdb0dad13951f0e7e7ef78dc733523de14a",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "HAMIGRASH_TLV #9",
       "start": "2026-12-14T15:10:00Z",
@@ -348,8 +337,19 @@
       "price": "0.00"
     },
     {
+      "title": "תל אביב חוזרת לניינטיז - מסיבת פתיחת החורף",
+      "start": "2026-12-17T22:00:00Z",
+      "venue": "בארבי, נמל יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/2706d53d337a127fb1fa76c552dbf534c34526a7b7ca8126f6bc7331ae67abe6",
+      "source": "makore",
+      "price": "89"
+    },
+    {
       "title": "VINI VICI | TEL AVIV | 17.12",
-      "start": "2026-12-17T22:30:53+02:00",
+      "start": "2026-12-17T22:30:03+02:00",
       "venue": "נמל תל אביב",
       "city": "תל אביב",
       "lat": 32.0853,
@@ -410,6 +410,17 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/4064dabea674520ee6fbc06d1b3cd602450a62c77ead6aaebdf7c32ec5e10c4e",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "אישה, חיים, חופש | ערב ריקוד לנשים, למען נשות איראן",
+      "start": "2026-12-23T18:00:00Z",
+      "venue": "",
+      "city": "בת ים",
+      "lat": 32.0132,
+      "lon": 34.748,
+      "url": "https://www.makore.co.il/event/c3bc8e24c473bba41f8172ec499f2b2bec98e1d635ab76c23bcf6402a0397b4b",
       "source": "makore",
       "price": null
     }
