@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T06:49:33.030222+02:00",
+  "updatedAt": "2026-12-14T22:15:57.719036+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 33,
+      "count": 39,
       "error": null
     },
     {
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "HAMIGRASH_TLV #9",
-      "start": "2026-12-14T17:10:42Z",
-      "venue": "Ha-Manor St 17, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/477fc8f46f7e00a82d3736736ba8901ac56b98cbc70f285c7234c125f1b74dd4",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "רוקדים ונהנים במרכז גונדה",
       "start": "2026-12-15T10:00:00Z",
@@ -403,6 +392,17 @@
       "price": null
     },
     {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2026-12-18T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4aaf22dddf7bcdfe5e3d8c874a3af1d719cd90df93f52dcc28de266bcb06999c",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
       "title": "Villageחמישי שמח() ()",
       "start": "2026-12-18T20:00:00Z",
       "venue": "המשביר 30 חולון",
@@ -456,6 +456,72 @@
       "url": "https://www.makore.co.il/event/c3bc8e24c473bba41f8172ec499f2b2bec98e1d635ab76c23bcf6402a0397b4b",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "TANDEM HAPPY NEW YEAR",
+      "start": "2026-12-24T15:00:12Z",
+      "venue": "Moshe Beker St 11, Rishon LeZion, 7535917, Israel",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/39e8ac5a347deecb76055c98aa2855ce6bf3abab1f184953f3c9f9396809be14",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "ZAZA -רמת גן! זוזי לחיות את החיים- מופע חסידות, שירה ומסיבה יהודית העתק",
+      "start": "2026-12-24T18:00:00Z",
+      "venue": "רמת גן",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/f4e7f5614b1c86512fa23ac03fda331a132f6d536dc0d5c66be22b90d17186b0",
+      "source": "makore",
+      "price": "179"
+    },
+    {
+      "title": "NEW YEAR PARTY 2027",
+      "start": "2026-12-24T18:00:00Z",
+      "venue": "אהוד קינמון 32, בת ים, ישראל",
+      "city": "בת ים",
+      "lat": 32.0132,
+      "lon": 34.748,
+      "url": "https://www.makore.co.il/event/89e3185065a8a956e452ca68e28acf707ca1e29b99a340ebd520b8698fa6b2c1",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "🔥🕺 BIG BALAGAN - Gazala & Roy Birthday 🕺🔥",
+      "start": "2026-12-24T18:30:47Z",
+      "venue": "HaHaroshet St 2, Ra'anana, Israel",
+      "city": "רעננה",
+      "lat": 32.1847,
+      "lon": 34.8706,
+      "url": "https://www.makore.co.il/event/82d1e71ef4a9221b5151027c4d5ec54f5aa2e0d2fd61932ccbbaaa2763d46ece",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Silo dance celebration - DJ ELI & YANO SADE (copy) (copy)",
+      "start": "2026-12-24T19:00:00Z",
+      "venue": "סילו תרבות הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/6e37ce567e925df865d8ca01d316bac6c9298c58a144778c1315860a7195d404",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-24T19:00:00Z",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/ef7072d2b6178bdd03fb92b4db11a64fda91a92d35a06390d07537fe26008557",
+      "source": "makore",
+      "price": "35"
     }
   ]
 }
