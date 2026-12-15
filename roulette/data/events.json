@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:10:43.640712+02:00",
+  "updatedAt": "2026-12-16T01:57:42.226709+02:00",
   "sources": [
     {
       "id": "makore",
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -39,39 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "שלישי זהב בלובי העירייה",
-      "start": "2026-12-15T14:00:00Z",
-      "venue": "בניין העירייה, אבן גבירול 69, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/39d1343a573bf5cdf90264adffc8b997ca9df318f923c3944be20c6a33b1b83a",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "שלישי חופשי לגיל השלישי - מועדון ריקודים",
-      "start": "2026-12-15T16:00:00Z",
-      "venue": "בית העם",
-      "city": "ראשון לציון",
-      "lat": 31.973,
-      "lon": 34.7925,
-      "url": "https://www.makore.co.il/event/808027487912c62dd4a71b3b4bff30bf3ff7303807aa51b1935edc070bcb0e99",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "PANDA LEHITIM | TUESDAY 15.12 | PANDA TLV",
-      "start": "2026-12-15T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d6e006eb7ab8c88381928b0f5199c673769317e7f5aa3dd04bfa20b22c43bdd6",
-      "source": "makore",
-      "price": "₪50"
-    },
     {
       "title": "רוקדים ונהנים במרכז גונדה",
       "start": "2026-12-16T10:00:00Z",
@@ -381,6 +348,17 @@
       "price": "89"
     },
     {
+      "title": "CAPPELLA FRIDAY MAINSTREAM / 18.12",
+      "start": "2026-12-18T19:00:00Z",
+      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/eaba6008396d9a643fb2a7f282e7a8dc0c592929d92ff5674d99b86239f989bf",
+      "source": "makore",
+      "price": "₪85"
+    },
+    {
       "title": "DJ Itay Galo | איתי גלו",
       "start": "2026-12-18T19:00:00Z",
       "venue": "הדוב הירוק – הפארק האקולוגי, הוד השרון",
@@ -390,6 +368,17 @@
       "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
       "source": "makore",
       "price": "110.00"
+    },
+    {
+      "title": "אוזן על פטיפון 💿מסיבת נוסטלגיה 80s 90s מתקליטים +רחבת גל חדש ודארק אייטיז",
+      "start": "2026-12-18T19:30:00Z",
+      "venue": "קינג ג'ורג' 48, תל אביב-יפו, ישראל OZEN",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/476f24c020c311d38ccdf32fd14cec688c629b7a0cb37e085c354dbb2676e3b8",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "Villageחמישי שמח() ()",
@@ -522,6 +511,17 @@
       "url": "https://www.makore.co.il/event/ef7072d2b6178bdd03fb92b4db11a64fda91a92d35a06390d07537fe26008557",
       "source": "makore",
       "price": "35"
+    },
+    {
+      "title": "FULL MOON PARTY 25.12",
+      "start": "2026-12-25T19:00:00Z",
+      "venue": "סילו הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/707e5a7e6d00d2935cc2fcd0405e7dec3f9744d8bf32ccf0b09eb2551bdff0e8",
+      "source": "makore",
+      "price": null
     }
   ]
 }
