@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:53:27.595501+02:00",
+  "updatedAt": "2026-12-16T16:59:24.407641+02:00",
   "sources": [
     {
       "id": "makore",
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "רוקדים ונהנים במרכז גונדה",
-      "start": "2026-12-16T10:00:00Z",
-      "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/02c7d68bfc02303368c149aed42e492da0d9a4c695562a6872844048beead1f5",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "מדיטציית סאונד בהשתתפות פרידום פייטרס (Freedom Fighters) - סבב מוקדם | CLOUD",
       "start": "2026-12-16T18:30:00+02:00",
@@ -217,12 +206,23 @@
     },
     {
       "title": "VINI VICI | TEL AVIV | 17.12",
-      "start": "2026-12-17T20:30:00Z",
-      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "start": "2026-12-17T20:00:03Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
       "city": "תל אביב-יפו",
       "lat": 32.0853,
       "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/1169774a95a71c5830e54ed8e1616ab1f9bd83e082bf6c077e62e59b7dc5967b",
+      "url": "https://www.makore.co.il/event/9aa9f798b28c602f46c116b5a72e3ae7a1a89cd9e3cac09424d0b46a5bb3085c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "17/12 THURSDAY MOON | MAINSTREAM |",
+      "start": "2026-12-17T20:00:10Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f2a4a54faea3758aec5c6f146b170c8de592d433d1519c558b4c10d2613a076f",
       "source": "makore",
       "price": null
     },
@@ -236,17 +236,6 @@
       "url": "https://www.makore.co.il/event/1fc0bbb186e9bb6e8457ea200c3a4f6e4cc9e293d60169fa6fd3324f788af1dc",
       "source": "makore",
       "price": "₪109"
-    },
-    {
-      "title": "17/12 THURSDAY MOON | MAINSTREAM |",
-      "start": "2026-12-17T20:30:10Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f2a4a54faea3758aec5c6f146b170c8de592d433d1519c558b4c10d2613a076f",
-      "source": "makore",
-      "price": null
     },
     {
       "title": "לרקוד ולחזור במנהרת הזמן עם ירון אשבל רדיוס 100FM",
@@ -328,13 +317,13 @@
     {
       "title": "VINI VICI | TEL AVIV | 17.12",
       "start": "2026-12-17T22:00:00+02:00",
-      "venue": "נמל תל אביב",
+      "venue": "מון צ׳ילד - Moon Child, תל אביב-יפו, ישראל",
       "city": "תל אביב",
       "lat": 32.0853,
       "lon": 34.7818,
-      "url": "https://zygo.co.il/event/841165034040442565",
+      "url": "https://zygo.co.il/event/641165036136979945",
       "source": "tickchak",
-      "price": "80.00"
+      "price": "0.00"
     },
     {
       "title": "Thursday TEMPLE | CAPPELLA 17.12",
@@ -379,6 +368,17 @@
       "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
       "source": "makore",
       "price": "110.00"
+    },
+    {
+      "title": "אוזן על פטיפון 💿מסיבת נוסטלגיה 80s 90s מתקליטים +רחבת גל חדש ודארק אייטיז",
+      "start": "2026-12-18T19:30:00Z",
+      "venue": "קינג ג'ורג' 48, תל אביב-יפו, ישראל OZEN",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/476f24c020c311d38ccdf32fd14cec688c629b7a0cb37e085c354dbb2676e3b8",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "Villageחמישי שמח() ()",
