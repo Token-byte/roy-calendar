@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:57:42.226709+02:00",
+  "updatedAt": "2026-12-16T08:53:27.595501+02:00",
   "sources": [
     {
       "id": "makore",
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -68,7 +68,7 @@
       "city": "פתח תקווה",
       "lat": 32.084,
       "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/b74d3949a6b7eb8e60b651d7ec25a5b12fe4cc101cb640ea82fda45e91aa38e9",
+      "url": "https://www.makore.co.il/event/8a3fed46f5cabb4bf152902acb57d194d8e3ba2ac8a0575417a04908c329b17d",
       "source": "makore",
       "price": "35"
     },
@@ -126,6 +126,17 @@
       "url": "https://www.makore.co.il/event/6ca510a824ccc8a54e1a3941d87c817f00f8a1b89b8e2c6eb79c97094f57a11e",
       "source": "makore",
       "price": "40"
+    },
+    {
+      "title": "קקאוסיטה • CACAOCITA •",
+      "start": "2026-12-17T18:00:00Z",
+      "venue": "שבט, פאול קור 16, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/2c351ae2a1c1e0795e18e519b12eb4416998489f4caaf4503e442221ef7a9b83",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "Thursday TEMPLE | CAPPELLA 17.12",
@@ -368,17 +379,6 @@
       "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
       "source": "makore",
       "price": "110.00"
-    },
-    {
-      "title": "אוזן על פטיפון 💿מסיבת נוסטלגיה 80s 90s מתקליטים +רחבת גל חדש ודארק אייטיז",
-      "start": "2026-12-18T19:30:00Z",
-      "venue": "קינג ג'ורג' 48, תל אביב-יפו, ישראל OZEN",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/476f24c020c311d38ccdf32fd14cec688c629b7a0cb37e085c354dbb2676e3b8",
-      "source": "makore",
-      "price": null
     },
     {
       "title": "Villageחמישי שמח() ()",
