@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T12:42:53.452119+02:00",
+  "updatedAt": "2026-12-17T20:50:00.955300+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 40,
+      "count": 41,
       "error": null
     },
     {
@@ -39,72 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Birthday party",
-      "start": "2026-12-17T17:00:20Z",
-      "venue": "Yits'har St 19, Ramat Hasharon, Israel",
-      "city": "רמת השרון",
-      "lat": 32.1461,
-      "lon": 34.8394,
-      "url": "https://www.makore.co.il/event/e8144c6df2e29b680209ddcb7102da82fa9e0f7a9ab1dc3603c865936610e7d1",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת דיסקו לגיל השלישי",
-      "start": "2026-12-17T17:30:00Z",
-      "venue": "קאנטרי קהילתי ג'- רוזין, פיינשטיין מאיר 18, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/6ca510a824ccc8a54e1a3941d87c817f00f8a1b89b8e2c6eb79c97094f57a11e",
-      "source": "makore",
-      "price": "40"
-    },
-    {
-      "title": "קקאוסיטה • CACAOCITA •",
-      "start": "2026-12-17T18:00:00Z",
-      "venue": "שבט, פאול קור 16, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/2c351ae2a1c1e0795e18e519b12eb4416998489f4caaf4503e442221ef7a9b83",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Thursday TEMPLE | CAPPELLA 17.12",
-      "start": "2026-12-17T18:30:00Z",
-      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/47c6d8c7b60dd6105b2e081b083c396075fc055d75b1fea4994c822165277ed6",
-      "source": "makore",
-      "price": "₪95"
-    },
-    {
-      "title": "PARTY MAMA מסיבת אמהות",
-      "start": "2026-12-17T19:00:00Z",
-      "venue": "החממה- המרכז לגיל הרך, נווה שרת, קהילת קליבלנד 15, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/b53cdec8dc63e18cb5612df5e29bf45636311db77dff4bcc1557fc03b2651d62",
-      "source": "makore",
-      "price": "50"
-    },
-    {
-      "title": "Silo dance celebration - DJ Magic vibes & Yaniv Tzadick",
-      "start": "2026-12-17T19:00:00Z",
-      "venue": "סילו תרבות הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/667fbadff89f22e06e894ca718d84d6c9ad053103b8a6afcd0dd3b692c8bec8e",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
       "start": "2026-12-17T20:00:00Z",
@@ -337,6 +271,50 @@
       "price": "החל מ־₪50"
     },
     {
+      "title": "⚡️ בחזרה לאזימוט ⚡️ ROCK, ALTERNATIVE & METAL 2 FLOOR EDITION 18/12/26 ⚡️",
+      "start": "2026-12-18T20:00:00Z",
+      "venue": "The wave club, יד חרוצים 14, ת\"א, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/47b748a95b7db9659f6baf40d0f6428d193907b7731e0bf47d702d7557776902",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2026-12-18T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4aaf22dddf7bcdfe5e3d8c874a3af1d719cd90df93f52dcc28de266bcb06999c",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "HIVE ROTCHILD",
+      "start": "2026-12-18T20:00:00Z",
+      "venue": "שדרות רוטשילד 33, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/60cae05718f559bdbbef187a448822f1df026f879f4b65e0bb044127cc4bab8f",
+      "source": "makore",
+      "price": "₪49"
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-18T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/8e1e79b93ebd79d7abae92be71d227403acf184a4ec1bc3e0764a9fb0363f4b3",
+      "source": "makore",
+      "price": "80"
+    },
+    {
       "title": "Villageחמישי שמח() ()",
       "start": "2026-12-18T20:00:00Z",
       "venue": "המשביר 30 חולון",
@@ -500,6 +478,39 @@
       "url": "https://www.makore.co.il/event/e5a3a7260a423dc4a8357bf2b3ebc1a61b7e5a4bcd91709347727b3e36a78648",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "אירועה חגיגי לכבוד שנה אזרחית חדשה",
+      "start": "2026-12-27T17:00:00Z",
+      "venue": "דימול פלטינום",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/b92542aeccce99eac9b3be4bee380825bad9595a3ce42b97781532f7b918870f",
+      "source": "makore",
+      "price": "50-200"
+    },
+    {
+      "title": "Торжественная встреча Нового года",
+      "start": "2026-12-27T17:00:00Z",
+      "venue": "אולמי \"דימול\"",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/bfd9cb3a9dc889ac4dee6ad41bf1b6f3ee5b6fdf9df703bbdcbb5e51717b6856",
+      "source": "makore",
+      "price": "200 ₪"
+    },
+    {
+      "title": "סוגרים שנה אזרחית בת ים",
+      "start": "2026-12-27T17:00:00Z",
+      "venue": "",
+      "city": "בת ים",
+      "lat": 32.0132,
+      "lon": 34.748,
+      "url": "https://www.makore.co.il/event/1da8ccb2166c66c0e70f2ce8ddda2297fe0d86d98809b32d7d03684fe90053a6",
+      "source": "makore",
+      "price": "15"
     }
   ]
 }
