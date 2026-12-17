@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T00:02:16.730522+02:00",
+  "updatedAt": "2026-12-17T12:42:53.452119+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 41,
+      "count": 40,
       "error": null
     },
     {
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "רוקדים ונהנים במרכז גונדה",
-      "start": "2026-12-17T10:00:00Z",
-      "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3e71279a091ab82eca5715b31cdbcc4e4e895ba66c4aec1b0acd5944528c3d9f",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "Birthday party",
       "start": "2026-12-17T17:00:20Z",
@@ -115,17 +104,6 @@
       "url": "https://www.makore.co.il/event/667fbadff89f22e06e894ca718d84d6c9ad053103b8a6afcd0dd3b692c8bec8e",
       "source": "makore",
       "price": null
-    },
-    {
-      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
-      "start": "2026-12-17T19:00:00Z",
-      "venue": "הדר המושבות",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/6b6996ae710bf58371e91f7fc0b78c65259e38f19f8fd3553667be69bdefccb8",
-      "source": "makore",
-      "price": "35"
     },
     {
       "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
@@ -236,6 +214,17 @@
       "url": "https://www.makore.co.il/event/8fc1c2203b3e66dd3b82abc7752fcdad24ceea006fd8656e875aa742e927f0b2",
       "source": "makore",
       "price": "החל מ־₪70"
+    },
+    {
+      "title": "PANDA THURSDAY | 17.12 | PANDA TLV",
+      "start": "2026-12-17T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9c2cc6c0af1343318016afe81b57dab0af16dd7d834a1250cd64122e90707649",
+      "source": "makore",
+      "price": "₪70"
     },
     {
       "title": "חמישי חופשי // 17.12🍺",
@@ -475,7 +464,7 @@
       "city": "פתח תקווה",
       "lat": 32.084,
       "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/ef7072d2b6178bdd03fb92b4db11a64fda91a92d35a06390d07537fe26008557",
+      "url": "https://www.makore.co.il/event/5741c77070d36fd6e1e5caa123cf83c0a3509910547c5ec167d8df1419cc0d92",
       "source": "makore",
       "price": "35"
     },
