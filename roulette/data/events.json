@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-17T20:50:00.955300+02:00",
+  "updatedAt": "2026-12-18T12:13:31.035668+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 41,
+      "count": 39,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 2,
+      "count": 0,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -39,193 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
-      "start": "2026-12-17T20:00:00Z",
-      "venue": "יהודה הלוי, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/1edccb351834787f2e04e5156009dd89a70ec97d4b7b01b5d19ed9378ab72166",
-      "source": "makore",
-      "price": "מבוגר: ₪85"
-    },
-    {
-      "title": "סבב ברים שמח בתל אביב!!!🍻",
-      "start": "2026-12-17T20:00:00Z",
-      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d9fc42ec83df310248bdf2f44cd36cda69a68b01bc6eea8cbc54b1cfc589b659",
-      "source": "makore",
-      "price": "80"
-    },
-    {
-      "title": "Villageחמישי שמח() ()",
-      "start": "2026-12-17T20:00:00Z",
-      "venue": "המשביר 30 חולון",
-      "city": "חולון",
-      "lat": 32.0158,
-      "lon": 34.7874,
-      "url": "https://www.makore.co.il/event/85295c58ab661707f2b2040e3f5d814eb58e5bf5db9e384e2abce71377d82ce6",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "VINI VICI | TEL AVIV | 17.12",
-      "start": "2026-12-17T20:00:03Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9aa9f798b28c602f46c116b5a72e3ae7a1a89cd9e3cac09424d0b46a5bb3085c",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "17/12 THURSDAY MOON | MAINSTREAM |",
-      "start": "2026-12-17T20:00:10Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f2a4a54faea3758aec5c6f146b170c8de592d433d1519c558b4c10d2613a076f",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "THURSDAY MAINSTREAM | 17.12",
-      "start": "2026-12-17T20:30:00Z",
-      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/1fc0bbb186e9bb6e8457ea200c3a4f6e4cc9e293d60169fa6fd3324f788af1dc",
-      "source": "makore",
-      "price": "₪109"
-    },
-    {
-      "title": "לרקוד ולחזור במנהרת הזמן עם ירון אשבל רדיוס 100FM",
-      "start": "2026-12-17T20:30:30Z",
-      "venue": "Rokach Blvd 73, Tel Aviv-Yafo, 6902052, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/94259c955f841b3ded96b164fc76c673b8c37aa4b4906bf1f2ff62b79c8b3c83",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Vini Vici במון צ'יילד · ליל חמישי",
-      "start": "2026-12-17T21:00:00Z",
-      "venue": "📍 מון צ'יילד נמל תל אביב · תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/61a2debb3806419ea8aea9a1525f8b3c638a5ba801baf94aa46ab9b4a9b9cad4",
-      "source": "makore",
-      "price": "87.40"
-    },
-    {
-      "title": "THURSDAY JIMMYwHO X MAINsTREAM❤️",
-      "start": "2026-12-17T21:00:00Z",
-      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8035712255b3b1194115bc54de3809594921883767c390cb59606d3523acbf55",
-      "source": "makore",
-      "price": "₪70"
-    },
-    {
-      "title": "6+1=12 BY OUT OF MIND | 17.12.2026",
-      "start": "2026-12-17T21:00:00Z",
-      "venue": "תל אביב, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8fc1c2203b3e66dd3b82abc7752fcdad24ceea006fd8656e875aa742e927f0b2",
-      "source": "makore",
-      "price": "החל מ־₪70"
-    },
-    {
-      "title": "PANDA THURSDAY | 17.12 | PANDA TLV",
-      "start": "2026-12-17T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9c2cc6c0af1343318016afe81b57dab0af16dd7d834a1250cd64122e90707649",
-      "source": "makore",
-      "price": "₪70"
-    },
-    {
-      "title": "חמישי חופשי // 17.12🍺",
-      "start": "2026-12-17T21:00:48Z",
-      "venue": "Bareket St 9, Petah Tikva, Israel",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/ba42c69ed7b952a145e6abe5fa243bcd9343a5451841a6b1257c90cdb27ee7cc",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "DECISION FESTIVAL • GAGARIN TLV • 17.12",
-      "start": "2026-12-17T21:30:00Z",
-      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4d4d4539ac3457918a7c43e920e5edceb470f8a2654db6f51a1e0d0e7e65993a",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "plazita",
-      "start": "2026-12-17T21:30:00Z",
-      "venue": "המרץ 2, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e8eea2a9d9c22d20fe7b42e2467a53cd002dce24dd65811f459e910b145e66d9",
-      "source": "makore",
-      "price": "31"
-    },
-    {
-      "title": "VINI VICI | TEL AVIV | 17.12",
-      "start": "2026-12-17T22:00:00+02:00",
-      "venue": "מון צ׳ילד - Moon Child, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://zygo.co.il/event/641165036136979945",
-      "source": "tickchak",
-      "price": "0.00"
-    },
-    {
-      "title": "Thursday TEMPLE | CAPPELLA 17.12",
-      "start": "2026-12-17T22:00:00+02:00",
-      "venue": "Cappella  תל אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.go-out.co/event/1792404710522",
-      "source": "tickchak",
-      "price": "0.00"
-    },
-    {
-      "title": "תל אביב חוזרת לניינטיז - מסיבת פתיחת החורף",
-      "start": "2026-12-17T22:00:00Z",
-      "venue": "בארבי, נמל יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/2706d53d337a127fb1fa76c552dbf534c34526a7b7ca8126f6bc7331ae67abe6",
-      "source": "makore",
-      "price": "89"
-    },
     {
       "title": "CAPPELLA FRIDAY MAINSTREAM / 18.12",
       "start": "2026-12-18T19:00:00Z",
@@ -326,6 +139,105 @@
       "price": null
     },
     {
+      "title": "MAINSTREAM FRIDAY | 18/12",
+      "start": "2026-12-18T20:00:37Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/79f7fe3f8d863e3bb5ad223035c6555c68c8cd922136f2a2be0c81e83ef4d526",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "JIMMY WHO | FRIDAY MAINSTREAM | 18.12",
+      "start": "2026-12-18T20:30:00Z",
+      "venue": "שדרות רוטשילד 24, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4bdc85616aaea780c8f4d6852fd8225877971a02af204be95c7ab86c03947980",
+      "source": "makore",
+      "price": "₪70"
+    },
+    {
+      "title": "FRIDAY MAINSTREAM | 18.12",
+      "start": "2026-12-18T20:30:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9a387070d28e48855f9dffff69cdaec17be18ac8baa1e5a92cc85e782fbba48a",
+      "source": "makore",
+      "price": "₪109"
+    },
+    {
+      "title": "PETTRA • FRIDAY TEL AVIV",
+      "start": "2026-12-18T20:30:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f1aa976cff9022a4f9aa0bf888a5bd001855e19e5c559b34800e42014a7539e4",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "PETTRA | TEL AVIV | 18.12",
+      "start": "2026-12-18T20:30:28Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/09996b0e64163fca8e4aae60ca3c5a4279b3873cf3459a42b8a3ba42e8c46da0",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "FRIDAY GOAT // 18/12",
+      "start": "2026-12-18T20:30:30Z",
+      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/cd997f3c3aae160c098500439d37c80dc148569f2491af6dd2fc9f06616f6aaf",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "PANDA X INNER CYCLE | FRIDAY 18.12 | PANDA TLV",
+      "start": "2026-12-18T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/505f5be86d79070f48c3e20c08b69cf4d0412f37c1cd08a41341def9b54b0df1",
+      "source": "makore",
+      "price": "₪60"
+    },
+    {
+      "title": "PETTRA במון צ'יילד · שישי בנמל",
+      "start": "2026-12-18T21:00:00Z",
+      "venue": "📍 מון צ'יילד נמל תל אביב · תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/927aacc84611dde26642b9217f4142148c62dccc56f9ac47a0635e4bef6dfd3b",
+      "source": "makore",
+      "price": "87.40"
+    },
+    {
+      "title": "FRIDAY GOAT \\\\ 18.12",
+      "start": "2026-12-18T21:00:00Z",
+      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/95f5e58bf781de0ba45ec5f2b8753c2f61eb609570e7754b974db760ac7297a9",
+      "source": "makore",
+      "price": "₪80"
+    },
+    {
       "title": "מיינסטרים בקבוע • בר חופשי // 18.12🍺",
       "start": "2026-12-18T21:00:26Z",
       "venue": "Bareket St 9, Petah Tikva, Israel",
@@ -333,6 +245,50 @@
       "lat": 32.084,
       "lon": 34.8878,
       "url": "https://www.makore.co.il/event/88a6be959b4ecb93d731e850b3f9cd53a655cc130c25aef027b6dee2731e1d0c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "FOMO BERLIN",
+      "start": "2026-12-18T21:30:00Z",
+      "venue": "גגרין תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/86743584c7b7d4bb28e9c1449c61ff376e2227a153bfc7964ccd7b9c210ca0d8",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "RETRONARA -Correction",
+      "start": "2026-12-19T08:00:41Z",
+      "venue": "Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a74848e8709ef29f046f45342b893dd9b2ae4620a2ac0c945fca0f2dff56129c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים ונהנים במרכז גונדה",
+      "start": "2026-12-19T10:00:00Z",
+      "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/d5388f968d9cb723b3895920c8d6acaf50dda22cdd58ad513ddf1d5bc9c63310",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Oops we did it again.. 90’-2000’",
+      "start": "2026-12-19T16:00:00Z",
+      "venue": "מקווה ישראל 8 תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/8c77e9f1fa50657135dd0ee8f42f23ed540fd7ef5ed9c4c495b71decb83d200e",
       "source": "makore",
       "price": null
     },
