@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T12:13:31.035668+02:00",
+  "updatedAt": "2026-12-18T20:38:18.494264+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 39,
+      "count": 38,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -39,39 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "CAPPELLA FRIDAY MAINSTREAM / 18.12",
-      "start": "2026-12-18T19:00:00Z",
-      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/eaba6008396d9a643fb2a7f282e7a8dc0c592929d92ff5674d99b86239f989bf",
-      "source": "makore",
-      "price": "₪85"
-    },
-    {
-      "title": "DJ Itay Galo | איתי גלו",
-      "start": "2026-12-18T19:00:00Z",
-      "venue": "הדוב הירוק – הפארק האקולוגי, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/f06b4dc895d7947beaf7abb2536bd12d6973fafc829c7c98ed6dbf10fb55e44b",
-      "source": "makore",
-      "price": "110.00"
-    },
-    {
-      "title": "אוזן על פטיפון 💿מסיבת נוסטלגיה 80s 90s מתקליטים +רחבת גל חדש ודארק אייטיז",
-      "start": "2026-12-18T19:30:00Z",
-      "venue": "קינג ג'ורג' 48, תל אביב-יפו, ישראל OZEN",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/476f24c020c311d38ccdf32fd14cec688c629b7a0cb37e085c354dbb2676e3b8",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "Friday// Rabbit //18.12//",
       "start": "2026-12-18T20:00:00Z",
@@ -291,6 +258,28 @@
       "url": "https://www.makore.co.il/event/8c77e9f1fa50657135dd0ee8f42f23ed540fd7ef5ed9c4c495b71decb83d200e",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "זוג או פרד",
+      "start": "2026-12-19T19:00:19Z",
+      "venue": "Rothschild Blvd 60, Tel Aviv-Yafo, 6578507, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/cf03f89341097ad5410bfc22f68580b65082c9d44e4c33ff9629ac8eaae3695f",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-19T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/745df9bd552e6d810653cd648045ec7ecfc6f360c78c622f49edcc8d4a4b01e0",
+      "source": "makore",
+      "price": "80"
     },
     {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
