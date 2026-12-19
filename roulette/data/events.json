@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T20:38:18.494264+02:00",
+  "updatedAt": "2026-12-19T11:46:17.899040+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 38,
+      "count": 37,
       "error": null
     },
     {
@@ -40,215 +40,6 @@
   ],
   "events": [
     {
-      "title": "Friday// Rabbit //18.12//",
-      "start": "2026-12-18T20:00:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/1bf9fef3ee0814ed7e48cefc5a1f5bcecf70b067c2af8ac535b2f0a2b844c956",
-      "source": "makore",
-      "price": "החל מ־₪50"
-    },
-    {
-      "title": "⚡️ בחזרה לאזימוט ⚡️ ROCK, ALTERNATIVE & METAL 2 FLOOR EDITION 18/12/26 ⚡️",
-      "start": "2026-12-18T20:00:00Z",
-      "venue": "The wave club, יד חרוצים 14, ת\"א, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/47b748a95b7db9659f6baf40d0f6428d193907b7731e0bf47d702d7557776902",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
-      "start": "2026-12-18T20:00:00Z",
-      "venue": "יהודה הלוי, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4aaf22dddf7bcdfe5e3d8c874a3af1d719cd90df93f52dcc28de266bcb06999c",
-      "source": "makore",
-      "price": "מבוגר: ₪85"
-    },
-    {
-      "title": "HIVE ROTCHILD",
-      "start": "2026-12-18T20:00:00Z",
-      "venue": "שדרות רוטשילד 33, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/60cae05718f559bdbbef187a448822f1df026f879f4b65e0bb044127cc4bab8f",
-      "source": "makore",
-      "price": "₪49"
-    },
-    {
-      "title": "סבב ברים שמח בתל אביב!!!🍻",
-      "start": "2026-12-18T20:00:00Z",
-      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8e1e79b93ebd79d7abae92be71d227403acf184a4ec1bc3e0764a9fb0363f4b3",
-      "source": "makore",
-      "price": "80"
-    },
-    {
-      "title": "Villageחמישי שמח() ()",
-      "start": "2026-12-18T20:00:00Z",
-      "venue": "המשביר 30 חולון",
-      "city": "חולון",
-      "lat": 32.0158,
-      "lon": 34.7874,
-      "url": "https://www.makore.co.il/event/873048e1fc37e6d485ef954ee871bd956476628571c1b52149b92a28846d8370",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "MAINSTREAM FRIDAY | 18/12",
-      "start": "2026-12-18T20:00:37Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/79f7fe3f8d863e3bb5ad223035c6555c68c8cd922136f2a2be0c81e83ef4d526",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "JIMMY WHO | FRIDAY MAINSTREAM | 18.12",
-      "start": "2026-12-18T20:30:00Z",
-      "venue": "שדרות רוטשילד 24, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4bdc85616aaea780c8f4d6852fd8225877971a02af204be95c7ab86c03947980",
-      "source": "makore",
-      "price": "₪70"
-    },
-    {
-      "title": "FRIDAY MAINSTREAM | 18.12",
-      "start": "2026-12-18T20:30:00Z",
-      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/9a387070d28e48855f9dffff69cdaec17be18ac8baa1e5a92cc85e782fbba48a",
-      "source": "makore",
-      "price": "₪109"
-    },
-    {
-      "title": "PETTRA • FRIDAY TEL AVIV",
-      "start": "2026-12-18T20:30:00Z",
-      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f1aa976cff9022a4f9aa0bf888a5bd001855e19e5c559b34800e42014a7539e4",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "PETTRA | TEL AVIV | 18.12",
-      "start": "2026-12-18T20:30:28Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/09996b0e64163fca8e4aae60ca3c5a4279b3873cf3459a42b8a3ba42e8c46da0",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "FRIDAY GOAT // 18/12",
-      "start": "2026-12-18T20:30:30Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/cd997f3c3aae160c098500439d37c80dc148569f2491af6dd2fc9f06616f6aaf",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "PANDA X INNER CYCLE | FRIDAY 18.12 | PANDA TLV",
-      "start": "2026-12-18T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/505f5be86d79070f48c3e20c08b69cf4d0412f37c1cd08a41341def9b54b0df1",
-      "source": "makore",
-      "price": "₪60"
-    },
-    {
-      "title": "PETTRA במון צ'יילד · שישי בנמל",
-      "start": "2026-12-18T21:00:00Z",
-      "venue": "📍 מון צ'יילד נמל תל אביב · תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/927aacc84611dde26642b9217f4142148c62dccc56f9ac47a0635e4bef6dfd3b",
-      "source": "makore",
-      "price": "87.40"
-    },
-    {
-      "title": "FRIDAY GOAT \\\\ 18.12",
-      "start": "2026-12-18T21:00:00Z",
-      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/95f5e58bf781de0ba45ec5f2b8753c2f61eb609570e7754b974db760ac7297a9",
-      "source": "makore",
-      "price": "₪80"
-    },
-    {
-      "title": "מיינסטרים בקבוע • בר חופשי // 18.12🍺",
-      "start": "2026-12-18T21:00:26Z",
-      "venue": "Bareket St 9, Petah Tikva, Israel",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/88a6be959b4ecb93d731e850b3f9cd53a655cc130c25aef027b6dee2731e1d0c",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "FOMO BERLIN",
-      "start": "2026-12-18T21:30:00Z",
-      "venue": "גגרין תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/86743584c7b7d4bb28e9c1449c61ff376e2227a153bfc7964ccd7b9c210ca0d8",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "RETRONARA -Correction",
-      "start": "2026-12-19T08:00:41Z",
-      "venue": "Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/a74848e8709ef29f046f45342b893dd9b2ae4620a2ac0c945fca0f2dff56129c",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "רוקדים ונהנים במרכז גונדה",
-      "start": "2026-12-19T10:00:00Z",
-      "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d5388f968d9cb723b3895920c8d6acaf50dda22cdd58ad513ddf1d5bc9c63310",
-      "source": "makore",
-      "price": null
-    },
-    {
       "title": "Oops we did it again.. 90’-2000’",
       "start": "2026-12-19T16:00:00Z",
       "venue": "מקווה ישראל 8 תל אביב",
@@ -282,6 +73,50 @@
       "price": "80"
     },
     {
+      "title": "ODED LEVY BIRTHDAY ·SATURDAY RABBIT 19.12",
+      "start": "2026-12-19T20:00:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/7d30163cc1ecc5095c8cb00e4715e69860168e37c1b2ec13eefc74f8381af371",
+      "source": "makore",
+      "price": "₪99"
+    },
+    {
+      "title": "SATURDAY GOAT 19.12 // MAOR BUZAGLO",
+      "start": "2026-12-19T20:00:13Z",
+      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f93965cf5366acd2dece686e0e9bebb1ba92d56d6ba9f10d039d0daf8d219af1",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "SATURDAY GOAT //19.12 (MAOR BUZAGLO)",
+      "start": "2026-12-19T20:30:00Z",
+      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a420aaa56ec36a58e456e34bed675e8e5b1df6115bc46d29b3b684900106f353",
+      "source": "makore",
+      "price": "₪80"
+    },
+    {
+      "title": "SATURDAY JIMMYwHO x MAINSTREAM ❤️",
+      "start": "2026-12-19T21:00:00Z",
+      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/de7cfe8ae436c8de4b08e29fcdf05ab89faf309febfc5b0df71884c91953311d",
+      "source": "makore",
+      "price": "₪50"
+    },
+    {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
       "start": "2026-12-19T22:00:00Z",
       "venue": "סילו תרבות, הוד השרון",
@@ -289,6 +124,17 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/42e677721d4075ce6da71abe5d6f0d819853eb10797ef475cc4f5d7fde99c207",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים ונהנים במרכז גונדה",
+      "start": "2026-12-20T10:00:00Z",
+      "venue": "מרכז גונדה, יגור 5, תל אביב - יפו להצגת מיקום על גבי מפה >>",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/8ca520c59f6cc5d4abb6d43ef948c95f37030586e256c9a59a643fca6571ab9c",
       "source": "makore",
       "price": null
     },
@@ -302,6 +148,39 @@
       "url": "https://www.makore.co.il/event/4064dabea674520ee6fbc06d1b3cd602450a62c77ead6aaebdf7c32ec5e10c4e",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "ג'אם",
+      "start": "2026-12-21T19:30:00Z",
+      "venue": "הרכב 13, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/443f555f8f87babd17ff0c4edb9c0eff7b21b2d4a52560504be3657698259d41",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "שלישי זהב בלובי העירייה",
+      "start": "2026-12-22T14:00:00Z",
+      "venue": "בניין העירייה, אבן גבירול 69, תל אביב - יפו להצגת מיקום על גבי מפה >>",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f9b1e19da0cd1bc4f0b9ae0e43c9ec37203f07f93fd67d077cc7fa3ec03e5347",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "PANDA LEHITIM | TUESDAY 22.12 | PANDA TLV",
+      "start": "2026-12-22T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/275c3d785f077decdc7a55caae7268414c62a06cd292df5d3d096f422e8c3f8a",
+      "source": "makore",
+      "price": "₪50"
     },
     {
       "title": "אישה, חיים, חופש | ערב ריקוד לנשים, למען נשות איראן",
@@ -359,6 +238,17 @@
       "price": null
     },
     {
+      "title": "MITA GAMI @ CAPPELLA | Thursday TEMPLE | 24.12",
+      "start": "2026-12-24T18:30:00Z",
+      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/27ae4bcfb7bb08c6b607b3ec921bae267861f0068539a0f9949a4e14b3387f7c",
+      "source": "makore",
+      "price": "₪100"
+    },
+    {
       "title": "🔥🕺 BIG BALAGAN - Gazala & Roy Birthday 🕺🔥",
       "start": "2026-12-24T18:30:47Z",
       "venue": "HaHaroshet St 2, Ra'anana, Israel",
@@ -390,6 +280,94 @@
       "url": "https://www.makore.co.il/event/5741c77070d36fd6e1e5caa123cf83c0a3509910547c5ec167d8df1419cc0d92",
       "source": "makore",
       "price": "35"
+    },
+    {
+      "title": "BE.MC LIVE - משחק העונה 24.12",
+      "start": "2026-12-24T19:00:44Z",
+      "venue": "Kaf Gimel Yordei ha-Sira St 1, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/70f37f305c8026043f4c9ecefea1abc2262ac5837ef60d7183de2cc956a8962c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מסיבת מילניום כריסמס – חוזרים לשנות ה2000!",
+      "start": "2026-12-24T20:00:00Z",
+      "venue": "אוזן בר תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1d40620cd8dde835f99a8912851d1e19733d89895a804c45f1336fc86bd654a0",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2026-12-24T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1db89a8d6b92362c4282d9ded8bd7a536457b760632d7d017a12a95707b4b736",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "אייטיז כריסמס – איטלו דיסקו על תקליטים",
+      "start": "2026-12-24T20:00:00Z",
+      "venue": "אוזן בר תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/3abbf6062477502c8f500670ce31210cc0c70d5d79cc457f603d6ce3966fd6db",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2026-12-24T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/7c3af65e9185f4d5716d4697dc52dfa7a2ac919b2efa585ad5d7f193b84a66d0",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "MAOR BUZAGLO | TEL AVIV | 24.12",
+      "start": "2026-12-24T20:00:00Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/fce61c22ee9a4ba6814f1c9a8556e79e958e5d1e1d41b0520c6dab1c550fbfb8",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "24/12 THURSDAY MOON | MAINSTREAM |",
+      "start": "2026-12-24T20:00:31Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/0e7cdea3b5eb964deaa688d600545f6dce3c9edac64a829d4cfa440968f4507b",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "MAOR BUZAGLO | TEL AVIV | CHRISTMAS 24.12 🎄",
+      "start": "2026-12-24T20:30:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/3470aff774198163e2822b18787635fa521a9dfb6197f250c2852c1bfdbe52f3",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "FULL MOON PARTY 25.12",
@@ -456,6 +434,17 @@
       "url": "https://www.makore.co.il/event/1da8ccb2166c66c0e70f2ce8ddda2297fe0d86d98809b32d7d03684fe90053a6",
       "source": "makore",
       "price": "15"
+    },
+    {
+      "title": "אקסטטיק דאנס השרון - נשים",
+      "start": "2026-12-28T22:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/604709eecf4e2d13f6874524c4c009f57e4d276adee081793fd3f5077a71cc5e",
+      "source": "makore",
+      "price": null
     }
   ]
 }
