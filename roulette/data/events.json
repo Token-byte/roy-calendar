@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:46:17.899040+02:00",
+  "updatedAt": "2026-12-19T20:05:36.288580+02:00",
   "sources": [
     {
       "id": "makore",
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -39,28 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Oops we did it again.. 90’-2000’",
-      "start": "2026-12-19T16:00:00Z",
-      "venue": "מקווה ישראל 8 תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8c77e9f1fa50657135dd0ee8f42f23ed540fd7ef5ed9c4c495b71decb83d200e",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "זוג או פרד",
-      "start": "2026-12-19T19:00:19Z",
-      "venue": "Rothschild Blvd 60, Tel Aviv-Yafo, 6578507, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/cf03f89341097ad5410bfc22f68580b65082c9d44e4c33ff9629ac8eaae3695f",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "סבב ברים שמח בתל אביב!!!🍻",
       "start": "2026-12-19T20:00:00Z",
@@ -366,6 +344,28 @@
       "lat": 32.0853,
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/3470aff774198163e2822b18787635fa521a9dfb6197f250c2852c1bfdbe52f3",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "תותים וקצפת במסיבת מנהרת הזמן עם ירון אשבל 100FM",
+      "start": "2026-12-24T20:30:09Z",
+      "venue": "Rokach Blvd 73, Tel Aviv-Yafo, 6902052, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/6feed071ddb49d2de1fa0d18250368abb5efcdd76433e8b655a8ece66f2cde19",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "THURSDAY MAINSTREAM | 24.12",
+      "start": "2026-12-24T20:30:19Z",
+      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/d23a9a3a3f616ca8f018cb2308e71e11c05d154172a4498a1a4d5fd18342dc1f",
       "source": "makore",
       "price": null
     },
