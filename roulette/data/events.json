@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:50:48.145154+02:00",
+  "updatedAt": "2026-12-20T20:08:47.418493+02:00",
   "sources": [
     {
       "id": "makore",
@@ -10,7 +10,7 @@
     {
       "id": "tickchak",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -82,6 +82,17 @@
       "url": "https://www.makore.co.il/event/18ec31e1687c183553013fe3e4e24db6ae67ba28900ed829bab902491c67270f",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "מאירים את הלילות הארוכים בשנה - נתנאל גולדברג במופע",
+      "start": "2026-12-22T20:00:00+02:00",
+      "venue": "המרפסת של מוסללה | The Terrace of Muslala",
+      "city": "ירושלים",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://tickchak.co.il/117824",
+      "source": "tickchak",
+      "price": "45.00"
     },
     {
       "title": "PANDA LEHITIM | TUESDAY 22.12 | PANDA TLV",
