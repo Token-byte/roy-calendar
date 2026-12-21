@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T20:08:47.418493+02:00",
+  "updatedAt": "2026-12-21T13:24:35.201886+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 38,
+      "count": 40,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "אקסטטיק דאנס השרון",
-      "start": "2026-12-20T22:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/4064dabea674520ee6fbc06d1b3cd602450a62c77ead6aaebdf7c32ec5e10c4e",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "ג'אם",
       "start": "2026-12-21T19:30:00Z",
@@ -115,6 +104,17 @@
       "url": "https://www.makore.co.il/event/c3bc8e24c473bba41f8172ec499f2b2bec98e1d635ab76c23bcf6402a0397b4b",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "PEOPLE OF WEDNESDAY | 23.12 RABBIT",
+      "start": "2026-12-23T20:30:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/dee83c5869bc5dcfc07ce4acdcbba49586d697b07a948a969190088bd003a227",
+      "source": "makore",
+      "price": "₪50"
     },
     {
       "title": "דובים 17 - הטאג’ מאהל",
@@ -249,17 +249,6 @@
       "price": "מבוגר: ₪85"
     },
     {
-      "title": "אייטיז כריסמס – איטלו דיסקו על תקליטים",
-      "start": "2026-12-24T20:00:00Z",
-      "venue": "אוזן בר תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3abbf6062477502c8f500670ce31210cc0c70d5d79cc457f603d6ce3966fd6db",
-      "source": "makore",
-      "price": null
-    },
-    {
       "title": "סבב ברים שמח בתל אביב!!!🍻",
       "start": "2026-12-24T20:00:00Z",
       "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
@@ -315,6 +304,17 @@
       "price": null
     },
     {
+      "title": "THURSDAY MAINSTREAM | 24.12",
+      "start": "2026-12-24T20:30:00Z",
+      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4c95fb4ffd0c73f74584ed29ba26da14ac0de3fb8ede4c9b77dc729c7004acda",
+      "source": "makore",
+      "price": "₪109"
+    },
+    {
       "title": "תותים וקצפת במסיבת מנהרת הזמן עם ירון אשבל 100FM",
       "start": "2026-12-24T20:30:09Z",
       "venue": "Rokach Blvd 73, Tel Aviv-Yafo, 6902052, Israel",
@@ -322,17 +322,6 @@
       "lat": 32.0853,
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/6feed071ddb49d2de1fa0d18250368abb5efcdd76433e8b655a8ece66f2cde19",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "THURSDAY MAINSTREAM | 24.12",
-      "start": "2026-12-24T20:30:19Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d23a9a3a3f616ca8f018cb2308e71e11c05d154172a4498a1a4d5fd18342dc1f",
       "source": "makore",
       "price": null
     },
@@ -381,26 +370,15 @@
       "price": null
     },
     {
-      "title": "COLORFUL FESTIVAL | GAGARIN TLV | 24.12",
-      "start": "2026-12-24T21:00:51Z",
-      "venue": "Kibbutz Galuyot Rd 13, Tel Aviv-Yafo, Israel",
+      "title": "PANDA | Christmas Underground Holiday Party | 24.12",
+      "start": "2026-12-24T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
       "city": "תל אביב-יפו",
       "lat": 32.0853,
       "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/5368060eec055159ba01b0c0865d028757c5544984b911ce03efd426e9c223f2",
+      "url": "https://www.makore.co.il/event/fdcc058e15cf9f47b509908a619b386f4632a5c72621dec1c8fcc8ad5e942237",
       "source": "makore",
-      "price": null
-    },
-    {
-      "title": "DECISION FESTIVAL • GAGARIN TLV • 24.12",
-      "start": "2026-12-24T21:30:00Z",
-      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f5461720588957eeeed4ec4025408abd0df29553527377ef7e1d9143dc99659f",
-      "source": "makore",
-      "price": "₪129"
+      "price": "₪70"
     },
     {
       "title": "ITAYGA - ALL NIGHT LONG",
@@ -520,6 +498,50 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/604709eecf4e2d13f6874524c4c009f57e4d276adee081793fd3f5077a71cc5e",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מסיבת NONSTOP 90'S",
+      "start": "2026-12-30T18:30:00Z",
+      "venue": "רחבת הסינמטק כניסה מגינת הבעל שם טוב",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/f1e959da2fb60008c244197a50dc023f729929361d5b712c98ed88a5e5ed12d1",
+      "source": "makore",
+      "price": "50"
+    },
+    {
+      "title": "מסיבת סוף שנה אזרחית במועדון הגולה!",
+      "start": "2026-12-30T19:00:00Z",
+      "venue": "גולה",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/2970f60cbcf7b6281f9bd821cd4ced435acb168036fd6cb1e739af0b94b7a80d",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "✨ HAPPY NEW YEAR 2027 ✨ BECO 972 × DELÍRIO",
+      "start": "2026-12-31T07:30:27Z",
+      "venue": "Ha-Menofim St 8, Herzliya, Israel",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/b75c405268ebd9812d85adf967cd252176791eaeef507068a60a82359fd09827",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "SILVESTER 2027 JHA EVENTS 🎆",
+      "start": "2026-12-31T08:00:43Z",
+      "venue": "Rishon LeZion, Israel",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/fa7cb8d8a4362fb53226882d2026bfaf03e22c5ca5846b1d16f97657dd50a582",
       "source": "makore",
       "price": null
     }
