@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T13:24:35.201886+02:00",
+  "updatedAt": "2026-12-21T23:56:41.678191+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 40,
+      "count": 61,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "ג'אם",
-      "start": "2026-12-21T19:30:00Z",
-      "venue": "הרכב 13, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/443f555f8f87babd17ff0c4edb9c0eff7b21b2d4a52560504be3657698259d41",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "שלישי זהב בלובי העירייה",
       "start": "2026-12-22T14:00:00Z",
@@ -381,6 +370,17 @@
       "price": "₪70"
     },
     {
+      "title": "COLORFUL FESTIVAL | GAGARIN TLV | 24.12",
+      "start": "2026-12-24T21:00:51Z",
+      "venue": "Kibbutz Galuyot Rd 13, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/5368060eec055159ba01b0c0865d028757c5544984b911ce03efd426e9c223f2",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "ITAYGA - ALL NIGHT LONG",
       "start": "2026-12-24T23:00:00+02:00",
       "venue": "תל אביב יפו",
@@ -542,6 +542,237 @@
       "lat": 31.973,
       "lon": 34.7925,
       "url": "https://www.makore.co.il/event/fa7cb8d8a4362fb53226882d2026bfaf03e22c5ca5846b1d16f97657dd50a582",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "החופש לשמוח- סדנת – מסיבת שחרור עם מוסיקה מכל הזמנים",
+      "start": "2026-12-31T17:30:00Z",
+      "venue": "מונטיפיורי 3",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/50316e43d301ee9edc7207d2d79f8b360e39061fdbc4daf83544c13e3e82dbef",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Sylvester Party 🪩🔥",
+      "start": "2026-12-31T17:30:22Z",
+      "venue": "לשים וויז מועדון רכיבה רעננה, Pa'amei Aviv, Ra'anana, 4335503, Israel",
+      "city": "רעננה",
+      "lat": 32.1847,
+      "lon": 34.8706,
+      "url": "https://www.makore.co.il/event/27fd558678a93fac639fec4e19f7533c6fcc66349836329d41a237d9c6dd2848",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "*Silo Silvester ✨*",
+      "start": "2026-12-31T18:00:00Z",
+      "venue": "סילו תרבות",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/815bb32b957a4c83f839162a5d07718a210968c1de2f34c7a76e436d59c3fa64",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "New Year's Eve 2027 || 360 || 31.12.26",
+      "start": "2026-12-31T18:00:00Z",
+      "venue": "רופטופ 360, קריניצי 1, קומה 16, רמת גן",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/fdeb01c2228d1938fc54be98616e645f1688f23dc05f3a109e648ec051f9023c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "סִילְבֶסְטֶר בֶּחָצֵר | 31.12 🎆🍾",
+      "start": "2026-12-31T18:00:35Z",
+      "venue": "Hod Hasharon, Israel",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/17c41154aacfb288f8c7f24a8c1babd3d04cccfe22db6dc4b3a9210fffc7f2ad",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "New Year's Eve Party | 35+",
+      "start": "2026-12-31T18:30:00Z",
+      "venue": "בר הרופטופ",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/108347ccd4e26bf9c608123e6c37d9a9a561e53f04ecf467661d5b871ab91a2e",
+      "source": "makore",
+      "price": "35-70"
+    },
+    {
+      "title": "הלילה הגדול של השנה מבית FASHIONBAR",
+      "start": "2026-12-31T18:30:00Z",
+      "venue": "LAGO by Fashionbar, ראשון לציון",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/55b2be75ecccf80544a156290801cad27d1825ca4f43369cd00d908cb2d8e974",
+      "source": "makore",
+      "price": "366"
+    },
+    {
+      "title": "מסיבת סוף שנה - נוער כפר סבא",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "מרכז הנוער, רחוב דוד אלעזר 3",
+      "city": "כפר סבא",
+      "lat": 32.175,
+      "lon": 34.9069,
+      "url": "https://www.makore.co.il/event/2621a3a98e17256960eeeeaee33cd90fe506b93c63be1adaa74b22ba2f915fe1",
+      "source": "makore",
+      "price": "0"
+    },
+    {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/83e9ab6de244ae4bdf316608c047d64056ac9d3cc82763f53ebdf4b0925f5655",
+      "source": "makore",
+      "price": "35"
+    },
+    {
+      "title": "אירוע השנה החדשה היוקרתי של FASHIONBAR ב-LAGO 2027",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "LAGO by Fashionbar, ראשון לציון",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/76f5b9d0c1384acfb32ed3845f675d4a5155383fcfed6d4b9da104f81fee6171",
+      "source": "makore",
+      "price": "896-1296"
+    },
+    {
+      "title": "סילבסטר אלכהול חופשי🥂",
+      "start": "2026-12-31T19:00:22Z",
+      "venue": "Petah Tikva, Israel",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/bcecc66bf3cd6dcec8f1b148e7dd6b43cacb647f50fb425719ceb10c9b605e15",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "🥂✨סילבסטר בוילה",
+      "start": "2026-12-31T19:00:22Z",
+      "venue": "Ramat Hasharon, Israel",
+      "city": "רמת השרון",
+      "lat": 32.1461,
+      "lon": 34.8394,
+      "url": "https://www.makore.co.il/event/1d32b2c8e3cf35081f6897701a8b07ecdc7ed4b3e3139a2df145069007a5457a",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "מסיבאז סילבסטר",
+      "start": "2026-12-31T19:00:24Z",
+      "venue": "Yosef Lishanski Blvd 6, Rishon LeZion, Israel",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/a28445d8cd27cd1b90c3c9567c0b540ac81475976ad8650d7cb66b85bd1e720a",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "נשף השנה החדשה 2027 — מהדורת היהלום",
+      "start": "2026-12-31T19:30:00Z",
+      "venue": "DMALL PLATINUM, 3-й этаж, комплекс Биржи (Diamond Center). Рядом подземная парковка, רמת גן",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/011d4306268a90b3203c3b4c39c24c6fedd41b727f507b39c95eb34be54247dd",
+      "source": "makore",
+      "price": "1206-2506"
+    },
+    {
+      "title": "סילבסטר במרינה הרצליה",
+      "start": "2026-12-31T20:00:00Z",
+      "venue": "OMMA, השונית 2, הרצליה",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/b5c5b7677a357b8038a89158b0e36f068a2a6144d3f8567255c6f9339fa142db",
+      "source": "makore",
+      "price": "177.50"
+    },
+    {
+      "title": "מסיבת השנה החדשה 2027 - במרכז צעירים",
+      "start": "2026-12-31T20:00:00Z",
+      "venue": "מרכז צעירים, רחוב גיבורי ישראל 4",
+      "city": "כפר סבא",
+      "lat": 32.175,
+      "lon": 34.9069,
+      "url": "https://www.makore.co.il/event/86f9c839711b4c41126a8403f316fc999131a3a227146f647c0807c3bd7085d0",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "SILVESTER FESTIVAL | ALL-STARS | 31.12",
+      "start": "2026-12-31T20:00:00Z",
+      "venue": "הרובע, משה בקר, ראשון לציון, ישראל",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/9e8a50b01244f0213ae985f85dbbd836efbff67b29cd99758dce921288164fe1",
+      "source": "makore",
+      "price": "₪165.74"
+    },
+    {
+      "title": "סילבסטר בויליג׳",
+      "start": "2026-12-31T20:00:00Z",
+      "venue": "המשביר 30 חולון",
+      "city": "חולון",
+      "lat": 32.0158,
+      "lon": 34.7874,
+      "url": "https://www.makore.co.il/event/e7f0b596a1b03bc3dd23495d2db0aab797600af6ea3b96be1fd29e45ddd79298",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "SILVESTER FESTIVAL",
+      "start": "2026-12-31T20:00:22Z",
+      "venue": "Bareket St 9, Petah Tikva, Israel",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/7194dc5a1edb63348f8f53e17dfc968a7964b92757759379615d323850f229b7",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "SILVESTER FESTIVAL • NEW YEARS EVE • 31.12",
+      "start": "2026-12-31T20:30:00Z",
+      "venue": "הרובע, משה בקר, ראשון לציון, ישראל",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/e1411de261a77296012b76cc740a66b5db48824b287e0058b3c26c8982e0247d",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "חמישי חופשי NYE27 | בר פתוח ❤️",
+      "start": "2026-12-31T21:00:00Z",
+      "venue": "ברקת 9, פתח תקווה, ישראל",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/113a5115f26e1512f4b3c675c7729de4dab175133cceb72ba302031902a86cd3",
       "source": "makore",
       "price": null
     }
