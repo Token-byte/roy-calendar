@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-21T23:56:41.678191+02:00",
+  "updatedAt": "2026-12-22T12:56:18.144308+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 61,
+      "count": 65,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -370,6 +370,17 @@
       "price": "₪70"
     },
     {
+      "title": "Free Alcohol 24.12 Scarlett",
+      "start": "2026-12-24T21:00:21Z",
+      "venue": "Moshe Beker St 11, Rishon LeZion, 7535917, Israel",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/3d004437cec20afa49a43f9abb3e21c731c21d799b0799b624843a04deb1f705",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "COLORFUL FESTIVAL | GAGARIN TLV | 24.12",
       "start": "2026-12-24T21:00:51Z",
       "venue": "Kibbutz Galuyot Rd 13, Tel Aviv-Yafo, Israel",
@@ -414,6 +425,17 @@
       "price": null
     },
     {
+      "title": "קהילת אלון סוגרת את שנת 2026",
+      "start": "2026-12-26T17:00:00Z",
+      "venue": "בית ספר אלון, הרצליה",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/ee388a53da742c14cf866173447150d168195780f410053b4931a053e2bfefb6",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "Magic Tribe בסילו 🤍",
       "start": "2026-12-26T17:30:00Z",
       "venue": "סילו הוד השרון",
@@ -425,6 +447,17 @@
       "price": null
     },
     {
+      "title": "Avantgarde Marathon - Koi Fish Album Release Party",
+      "start": "2026-12-26T20:00:00+02:00",
+      "venue": "לבונטין 7 - תל אביב יפו",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/jkr4f",
+      "source": "tickchak",
+      "price": "42.00"
+    },
+    {
       "title": "Sneaky ft. Iris Domany – Live Cinema Spectacle",
       "start": "2026-12-26T20:30:00+02:00",
       "venue": "AMAMA, תל אביב-יפו",
@@ -434,17 +467,6 @@
       "url": "https://www.goshow.co.il/event/22424/58229/sneaky-ft-iris-domany-live-cinema-spectacle",
       "source": "tickchak",
       "price": "70.00"
-    },
-    {
-      "title": "Avantgarde Marathon - Koi Fish Album Release Party",
-      "start": "2026-12-26T22:00:00+02:00",
-      "venue": "לבונטין 7 - תל אביב יפו",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/jkr4f",
-      "source": "tickchak",
-      "price": "42.00"
     },
     {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
@@ -491,6 +513,17 @@
       "price": "15"
     },
     {
+      "title": "בצ'אטה מתחילימ.ות",
+      "start": "2026-12-27T18:00:00Z",
+      "venue": "רחבי העיר",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/7531ddf12bbe05d622bbaa928564841df491adaf9e9c1ee0a7c3ec8826231661",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "אקסטטיק דאנס השרון - נשים",
       "start": "2026-12-28T22:00:00Z",
       "venue": "סילו תרבות, הוד השרון",
@@ -520,17 +553,6 @@
       "lat": 32.084,
       "lon": 34.8878,
       "url": "https://www.makore.co.il/event/2970f60cbcf7b6281f9bd821cd4ced435acb168036fd6cb1e739af0b94b7a80d",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "✨ HAPPY NEW YEAR 2027 ✨ BECO 972 × DELÍRIO",
-      "start": "2026-12-31T07:30:27Z",
-      "venue": "Ha-Menofim St 8, Herzliya, Israel",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/b75c405268ebd9812d85adf967cd252176791eaeef507068a60a82359fd09827",
       "source": "makore",
       "price": null
     },
@@ -610,6 +632,17 @@
       "url": "https://www.makore.co.il/event/108347ccd4e26bf9c608123e6c37d9a9a561e53f04ecf467661d5b871ab91a2e",
       "source": "makore",
       "price": "35-70"
+    },
+    {
+      "title": "מסיבת סילבסטר",
+      "start": "2026-12-31T18:30:00Z",
+      "venue": "RoofTop 360",
+      "city": "רמת גן",
+      "lat": 32.0684,
+      "lon": 34.8248,
+      "url": "https://www.makore.co.il/event/e8ef654c1a1b5f6cf12bb44ad08c6d2311c8e9635600ff41b1d32335beb3d192",
+      "source": "makore",
+      "price": "70 ₪"
     },
     {
       "title": "הלילה הגדול של השנה מבית FASHIONBAR",
@@ -697,7 +730,18 @@
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/011d4306268a90b3203c3b4c39c24c6fedd41b727f507b39c95eb34be54247dd",
       "source": "makore",
-      "price": "1206-2506"
+      "price": "1256-2506"
+    },
+    {
+      "title": "✨ HAPPY NEW YEAR 2027 ✨ BECO 972 × DELÍRIO",
+      "start": "2026-12-31T19:30:27Z",
+      "venue": "Ha-Menofim St 8, Herzliya, Israel",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/b75c405268ebd9812d85adf967cd252176791eaeef507068a60a82359fd09827",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "סילבסטר במרינה הרצליה",
