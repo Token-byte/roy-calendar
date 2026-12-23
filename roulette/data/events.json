@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-22T22:12:44.704336+02:00",
+  "updatedAt": "2026-12-23T13:04:51.604799+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 65,
+      "count": 67,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "error": null
     },
     {
@@ -40,17 +40,6 @@
   ],
   "events": [
     {
-      "title": "מאירים את הלילות הארוכים בשנה - נתנאל גולדברג במופע",
-      "start": "2026-12-22T20:00:00+02:00",
-      "venue": "המרפסת של מוסללה | The Terrace of Muslala",
-      "city": "ירושלים",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://tickchak.co.il/117824",
-      "source": "tickchak",
-      "price": "45.00"
-    },
-    {
       "title": "אישה, חיים, חופש | ערב ריקוד לנשים, למען נשות איראן",
       "start": "2026-12-23T18:00:00Z",
       "venue": "",
@@ -71,6 +60,17 @@
       "url": "https://www.makore.co.il/event/dee83c5869bc5dcfc07ce4acdcbba49586d697b07a948a969190088bd003a227",
       "source": "makore",
       "price": "₪50"
+    },
+    {
+      "title": "Club de Combat X Panda",
+      "start": "2026-12-23T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a8c4464c9c74c99047a552bb917ece6c7622c6816c5e094a3ec4b57776ce3a4d",
+      "source": "makore",
+      "price": "₪70"
     },
     {
       "title": "דובים 17 - הטאג’ מאהל",
@@ -271,6 +271,17 @@
       "price": "₪109"
     },
     {
+      "title": "THURSDAY// Rabbit //24.12// //",
+      "start": "2026-12-24T20:30:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e49c4cfa9b2e2421d95dccab69b3431c910c8f0113267f38738353f53bcee737",
+      "source": "makore",
+      "price": "₪70"
+    },
+    {
       "title": "תותים וקצפת במסיבת מנהרת הזמן עם ירון אשבל 100FM",
       "start": "2026-12-24T20:30:09Z",
       "venue": "Rokach Blvd 73, Tel Aviv-Yafo, 6902052, Israel",
@@ -355,28 +366,6 @@
       "lat": 32.0853,
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/5368060eec055159ba01b0c0865d028757c5544984b911ce03efd426e9c223f2",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "DECISION FESTIVAL • GAGARIN TLV • 24.12",
-      "start": "2026-12-24T21:30:00Z",
-      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f5461720588957eeeed4ec4025408abd0df29553527377ef7e1d9143dc99659f",
-      "source": "makore",
-      "price": "₪129"
-    },
-    {
-      "title": "DECISION FESTIVAL | GAGARIN TLV | 24.12 OMIKI & PETRRA",
-      "start": "2026-12-24T21:30:07Z",
-      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/a0a76c163db22f73e5df4b3fbdf3c7f769c1f965113e6b6f32a8147904e61b18",
       "source": "makore",
       "price": null
     },
@@ -817,6 +806,28 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/33abb5cb3b4048ff2f38eff730b6c340d9c9c7fd8bb24bf20fed061cfc04424a",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "שישי חופשי השנה החדשה | בר פתוח ❤️",
+      "start": "2027-01-01T21:00:00Z",
+      "venue": "ברקת 9, פתח תקווה, ישראל",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/459cada04f2bcf8b99ab2349bb6680e7847bad1ad06ffe50c2b918b98026b6e6",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "סילבסטר מיינסטרים בקבוע • בר חופשי 1.1🎆",
+      "start": "2027-01-01T21:00:54Z",
+      "venue": "Bareket St 9, Petah Tikva, Israel",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/a9fccf5ae7ecf57b0b78b27a1d8a4c5c54685393cc0676389337073ccffe11c4",
       "source": "makore",
       "price": null
     }
