@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T13:04:51.604799+02:00",
+  "updatedAt": "2026-12-23T21:46:51.500529+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 67,
+      "count": 66,
       "error": null
     },
     {
@@ -16,7 +16,7 @@
     {
       "id": "go-out",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "error": null
     },
     {
@@ -39,28 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "אישה, חיים, חופש | ערב ריקוד לנשים, למען נשות איראן",
-      "start": "2026-12-23T18:00:00Z",
-      "venue": "",
-      "city": "בת ים",
-      "lat": 32.0132,
-      "lon": 34.748,
-      "url": "https://www.makore.co.il/event/c3bc8e24c473bba41f8172ec499f2b2bec98e1d635ab76c23bcf6402a0397b4b",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "PEOPLE OF WEDNESDAY | 23.12 RABBIT",
-      "start": "2026-12-23T20:30:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/dee83c5869bc5dcfc07ce4acdcbba49586d697b07a948a969190088bd003a227",
-      "source": "makore",
-      "price": "₪50"
-    },
     {
       "title": "Club de Combat X Panda",
       "start": "2026-12-23T21:00:00Z",
@@ -147,6 +125,17 @@
       "lon": 34.8706,
       "url": "https://www.makore.co.il/event/82d1e71ef4a9221b5151027c4d5ec54f5aa2e0d2fd61932ccbbaaa2763d46ece",
       "source": "makore",
+      "price": null
+    },
+    {
+      "title": "INVITATION: Night of New Musicians & Free Beer, Thurs Dec 24",
+      "start": "2026-12-24T19:00:00.000+02:00",
+      "venue": "Shlomo Ibn Gabirol St 71, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://go-out.co/event/telavivmusic",
+      "source": "go-out",
       "price": null
     },
     {
@@ -368,6 +357,17 @@
       "url": "https://www.makore.co.il/event/5368060eec055159ba01b0c0865d028757c5544984b911ce03efd426e9c223f2",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "DECISION FESTIVAL • GAGARIN TLV • 24.12",
+      "start": "2026-12-24T21:30:00Z",
+      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f5461720588957eeeed4ec4025408abd0df29553527377ef7e1d9143dc99659f",
+      "source": "makore",
+      "price": "₪129"
     },
     {
       "title": "ITAYGA - ALL NIGHT LONG",
