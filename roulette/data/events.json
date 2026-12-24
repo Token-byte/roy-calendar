@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-23T21:46:51.500529+02:00",
+  "updatedAt": "2026-12-24T13:05:22.605551+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 66,
+      "count": 67,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 4,
+      "count": 6,
       "error": null
     },
     {
@@ -39,17 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Club de Combat X Panda",
-      "start": "2026-12-23T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/a8c4464c9c74c99047a552bb917ece6c7622c6816c5e094a3ec4b57776ce3a4d",
-      "source": "makore",
-      "price": "₪70"
-    },
     {
       "title": "דובים 17 - הטאג’ מאהל",
       "start": "2026-12-24T13:00:00.000+02:00",
@@ -114,7 +103,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/27ae4bcfb7bb08c6b607b3ec921bae267861f0068539a0f9949a4e14b3387f7c",
       "source": "makore",
-      "price": "₪100"
+      "price": "₪200"
     },
     {
       "title": "🔥🕺 BIG BALAGAN - Gazala & Roy Birthday 🕺🔥",
@@ -246,7 +235,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/3470aff774198163e2822b18787635fa521a9dfb6197f250c2852c1bfdbe52f3",
       "source": "makore",
-      "price": null
+      "price": "₪109"
     },
     {
       "title": "THURSDAY MAINSTREAM | 24.12",
@@ -293,6 +282,17 @@
       "price": null
     },
     {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2026-12-24T21:00:00+02:00",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://makefet.smarticket.co.il/%D7%A8%D7%95%D7%A7%D7%93%D7%99%D7%9D_%D7%9C%D7%A0%D7%A6%D7%97_%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%A8%D7%99%D7%A7%D7%95%D7%93%D7%99%D7%9D_%D7%A2%D7%9D_%D7%99%D7%A8%D7%95%D7%9F_%D7%9E%D7%99%D7%93%D7%9F_%D7%91%D7%94%D7%93%D7%A8_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%95%D7%AA/?id=6116",
+      "source": "tickchak",
+      "price": "35.00"
+    },
+    {
       "title": "מאור בוזגלו במון צ'יילד · תל אביב",
       "start": "2026-12-24T21:00:00Z",
       "venue": "📍 מון צ'יילד נמל תל אביב · תל אביב",
@@ -312,7 +312,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/37144b955840cdd717c358aff23548f03380733962bd07b1b3636153b694f1a1",
       "source": "makore",
-      "price": "₪90"
+      "price": "₪120"
     },
     {
       "title": "THURSDAY JIMMYwHO X CHRISTMAS ❤️",
@@ -323,7 +323,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/9fbbed565d43bb4f1720575b7a83c4c31aee066dc06da328bd5138e4e13e1c0f",
       "source": "makore",
-      "price": null
+      "price": "₪70"
     },
     {
       "title": "PANDA | Christmas Underground Holiday Party | 24.12",
@@ -368,6 +368,17 @@
       "url": "https://www.makore.co.il/event/f5461720588957eeeed4ec4025408abd0df29553527377ef7e1d9143dc99659f",
       "source": "makore",
       "price": "₪129"
+    },
+    {
+      "title": "DECISION FESTIVAL | GAGARIN TLV | 24.12 OMIKI & PETRRA",
+      "start": "2026-12-24T21:30:07Z",
+      "venue": "Gagarin Club TLV, דרך קיבוץ גלויות, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a0a76c163db22f73e5df4b3fbdf3c7f769c1f965113e6b6f32a8147904e61b18",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "ITAYGA - ALL NIGHT LONG",
@@ -456,6 +467,17 @@
       "url": "https://www.makore.co.il/event/e5a3a7260a423dc4a8357bf2b3ebc1a61b7e5a4bcd91709347727b3e36a78648",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "SATURDAY GOAT //26.12",
+      "start": "2026-12-26T22:30:00+02:00",
+      "venue": "שדרות רוטשילד - תל אביב",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/y0t4f",
+      "source": "tickchak",
+      "price": "80.00"
     },
     {
       "title": "אירועה חגיגי לכבוד שנה אזרחית חדשה",
@@ -587,7 +609,7 @@
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/fdeb01c2228d1938fc54be98616e645f1688f23dc05f3a109e648ec051f9023c",
       "source": "makore",
-      "price": null
+      "price": "₪300"
     },
     {
       "title": "סִילְבֶסְטֶר בֶּחָצֵר | 31.12 🎆🍾",
@@ -785,7 +807,7 @@
       "lon": 34.7925,
       "url": "https://www.makore.co.il/event/e1411de261a77296012b76cc740a66b5db48824b287e0058b3c26c8982e0247d",
       "source": "makore",
-      "price": null
+      "price": "החל מ־₪179"
     },
     {
       "title": "חמישי חופשי NYE27 | בר פתוח ❤️",
@@ -796,7 +818,7 @@
       "lon": 34.8878,
       "url": "https://www.makore.co.il/event/113a5115f26e1512f4b3c675c7729de4dab175133cceb72ba302031902a86cd3",
       "source": "makore",
-      "price": null
+      "price": "₪149"
     },
     {
       "title": "SILO VESTER 2027",
@@ -828,6 +850,17 @@
       "lat": 32.084,
       "lon": 34.8878,
       "url": "https://www.makore.co.il/event/a9fccf5ae7ecf57b0b78b27a1d8a4c5c54685393cc0676389337073ccffe11c4",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
+      "start": "2027-01-02T22:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/06dde60ee0c02201a8d6ab1ee07ef657bf40858bbc3802304721006a778eda78",
       "source": "makore",
       "price": null
     }
