@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:33:44.347449+02:00",
+  "updatedAt": "2026-12-26T12:45:26.545665+02:00",
   "sources": [
     {
       "id": "makore",
@@ -39,50 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "AURA X PANDA | FRIDAY 25.12 | PANDA TLV",
-      "start": "2026-12-25T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/56b4438af09eed786399d1ae9889c8e6de0b38ee9b6b9feafc4e95fa3ddc64d8",
-      "source": "makore",
-      "price": "₪60"
-    },
-    {
-      "title": "Christmas party at Phi Garden",
-      "start": "2026-12-25T21:00:00Z",
-      "venue": "אחד העם 54, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8f162ae87ad8cde5610aaf0f301ba3c59afc9ec4e408255c69ef189d43a34a3e",
-      "source": "makore",
-      "price": "₪80"
-    },
-    {
-      "title": "FRIDAY GOAT \\\\ 25.12",
-      "start": "2026-12-25T21:00:00Z",
-      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e22aa447a0e631ddbfbc9f45061b81c7c9497cd586fe02a87af78a5aa6d68e37",
-      "source": "makore",
-      "price": "₪80"
-    },
-    {
-      "title": "FRIDAY CHRISTMAS • PORT",
-      "start": "2026-12-25T21:00:02Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/0da114d6e5a9705642643cd0c3fce670a2956500b4c57ddeb78cf3b666906a96",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "Urban Music 26/12 The Place Tlv",
       "start": "2026-12-26T14:00:42Z",
@@ -392,6 +348,28 @@
       "price": null
     },
     {
+      "title": "עד חצות בטמפלר",
+      "start": "2026-12-30T18:00:00Z",
+      "venue": "שרונה, מנדלר אלברט אברהם אל 8, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/8f6aa4f7d083688e60b6ef13de12d40e6236cfc4fc5d714a534cd4ef31b9aa55",
+      "source": "makore",
+      "price": "0"
+    },
+    {
+      "title": "מסיבה. מסיבה? מסיבה!",
+      "start": "2026-12-30T18:30:00Z",
+      "venue": "DELI VINO, תל אביב יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/84abd71d4c861a12361034c532570e10be313f78562440a4af8cae5c4a6cf47a",
+      "source": "makore",
+      "price": "99"
+    },
+    {
       "title": "מסיבת NONSTOP 90'S",
       "start": "2026-12-30T18:30:00Z",
       "venue": "רחבת הסינמטק כניסה מגינת הבעל שם טוב",
@@ -412,6 +390,17 @@
       "url": "https://www.makore.co.il/event/2970f60cbcf7b6281f9bd821cd4ced435acb168036fd6cb1e739af0b94b7a80d",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "PARADISCO: MASQUERADE",
+      "start": "2026-12-30T19:30:00Z",
+      "venue": "המרץ 2, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/4e771b0fb50d4e58d74231b232144d1c06aab0112bd49290b2311cc31b8542eb",
+      "source": "makore",
+      "price": "79"
     },
     {
       "title": "SILVESTER 2027 JHA EVENTS 🎆",
@@ -466,7 +455,7 @@
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/fdeb01c2228d1938fc54be98616e645f1688f23dc05f3a109e648ec051f9023c",
       "source": "makore",
-      "price": "₪300"
+      "price": "₪160"
     },
     {
       "title": "סִילְבֶסְטֶר בֶּחָצֵר | 31.12 🎆🍾",
@@ -478,6 +467,17 @@
       "url": "https://www.makore.co.il/event/17c41154aacfb288f8c7f24a8c1babd3d04cccfe22db6dc4b3a9210fffc7f2ad",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "Silvester Mainstream 2026 - Haoman 17 | Itay Galo - Hosting!",
+      "start": "2026-12-31T18:30:00Z",
+      "venue": "Haoman 17 Tel Aviv - האומן 17 תל אביב, אברבנאל, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/8853764bdcf0ddaeaefe7051a85ac01781bd4564612618904a2ae7db937e1b33",
+      "source": "makore",
+      "price": "החל מ־₪159"
     },
     {
       "title": "New Year's Eve Party | 35+",
@@ -500,17 +500,6 @@
       "url": "https://www.makore.co.il/event/e8ef654c1a1b5f6cf12bb44ad08c6d2311c8e9635600ff41b1d32335beb3d192",
       "source": "makore",
       "price": "70 ₪"
-    },
-    {
-      "title": "הלילה הגדול של השנה מבית FASHIONBAR",
-      "start": "2026-12-31T18:30:00Z",
-      "venue": "LAGO by Fashionbar, ראשון לציון",
-      "city": "ראשון לציון",
-      "lat": 31.973,
-      "lon": 34.7925,
-      "url": "https://www.makore.co.il/event/55b2be75ecccf80544a156290801cad27d1825ca4f43369cd00d908cb2d8e974",
-      "source": "makore",
-      "price": "366"
     },
     {
       "title": "מסיבת סוף שנה - נוער כפר סבא",
@@ -632,6 +621,17 @@
       "url": "https://www.makore.co.il/event/9e8a50b01244f0213ae985f85dbbd836efbff67b29cd99758dce921288164fe1",
       "source": "makore",
       "price": "₪165.74"
+    },
+    {
+      "title": "מסיבת סילבסטר גימלים",
+      "start": "2026-12-31T20:00:00Z",
+      "venue": "דרים סטייג עזריאלי חולון",
+      "city": "חולון",
+      "lat": 32.0158,
+      "lon": 34.7874,
+      "url": "https://www.makore.co.il/event/002a999fc8c0ee8ff2f51ea6c5f1ae5c6956158d6577ca5dfee1545b9346eaca",
+      "source": "makore",
+      "price": "₪80"
     },
     {
       "title": "סילבסטר בויליג׳",
