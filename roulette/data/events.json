@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T12:45:26.545665+02:00",
+  "updatedAt": "2026-12-26T20:38:04.177269+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 60,
+      "count": 58,
       "error": null
     },
     {
@@ -39,39 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "Urban Music 26/12 The Place Tlv",
-      "start": "2026-12-26T14:00:42Z",
-      "venue": "Kibbutz Galuyot Rd 52, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/2596d971181a87109ddc7be2250002ca1d7af7380b42800f2095bc1c7c82a55d",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "קהילת אלון סוגרת את שנת 2026",
-      "start": "2026-12-26T17:00:00Z",
-      "venue": "בית ספר אלון, הרצליה",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://www.makore.co.il/event/ee388a53da742c14cf866173447150d168195780f410053b4931a053e2bfefb6",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "Magic Tribe בסילו 🤍",
-      "start": "2026-12-26T17:30:00Z",
-      "venue": "סילו הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/4ce14de9d8015af3ddc8baedc4de10818d69925ef943dd3bc3e33d8bc0081896",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "Avantgarde Marathon - Koi Fish Album Release Party",
       "start": "2026-12-26T20:00:00+02:00",
@@ -478,6 +445,17 @@
       "url": "https://www.makore.co.il/event/8853764bdcf0ddaeaefe7051a85ac01781bd4564612618904a2ae7db937e1b33",
       "source": "makore",
       "price": "החל מ־₪159"
+    },
+    {
+      "title": "CAPPELLA NEW YEAR’S EVE 2027",
+      "start": "2026-12-31T18:30:00Z",
+      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/c099f2a8e6591b020562dc4d06061c0607131c1a33e70500c2c1b1163d2280aa",
+      "source": "makore",
+      "price": "₪200"
     },
     {
       "title": "New Year's Eve Party | 35+",
