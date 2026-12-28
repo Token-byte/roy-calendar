@@ -1,4 +1,4 @@
-const CACHE = 'roy-cal-v2.6.0';
+const CACHE = 'roy-cal-v2.6.1';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'year.js', 'parse-he.js', 'cats-auto.js', 'holidays.js', 'categories.json', 'places.js', 'wrap-extra.js', 'yearbook.js', 'sync-keep.js', 'google-auth.js', 'reminders.js', 'story-card.js', 'wrap.js', 'voice.js', 'config.js', 'manifest.webmanifest',
   'fonts/anton-400.woff2', 'fonts/varela-round-hebrew-400.woff2', 'fonts/varela-round-latin-400.woff2',
   'fonts/rubik-400.woff2', 'fonts/rubik-500.woff2', 'fonts/rubik-700.woff2',

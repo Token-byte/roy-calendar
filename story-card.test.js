@@ -7,7 +7,7 @@ const sw = fs.readFileSync(__dirname + '/sw.js', 'utf8');
 const css = fs.readFileSync(__dirname + '/styles.css', 'utf8');
 const html = fs.readFileSync(__dirname + '/index.html', 'utf8');
 
-assert.ok(sw.includes("const CACHE = 'roy-cal-v2.6.0'"));
+assert.ok(sw.includes("const CACHE = 'roy-cal-v2.6.1'"));
 assert.ok(!sw.includes('roy-cal-v2.5.0'));
 assert.ok(sw.includes('fonts/rubik-400.woff2'));
 assert.ok(sw.includes('fonts/rubik-500.woff2'));
@@ -80,6 +80,7 @@ assert.strictEqual(page1.notes[1].value, '18');
 assert.ok(page1.notes[1].detail.includes('1 טיפוס'));
 assert.ok(page1.notes[1].detail.includes('5 ריצה'));
 assert.strictEqual(page1.notes[3].value, 'חמישי');
+assert.strictEqual(page1.places.title, 'איפה היית');
 assert.ok(page1.places.farLine.includes('מיאמי'));
 assert.ok(page1.places.farLine.includes('10,594') || page1.places.farLine.replace(/\D/g, '').includes('10594'));
 assert.strictEqual(page1.places.flags.length, 12);
@@ -103,7 +104,7 @@ story.pages.forEach(page => {
   [page.eye, page.title, page.subtitle, page.heroLabel].concat((page.notes || []).flatMap(n => [n.value, n.label, n.detail])).forEach(text => {
     if (text) assert.ok(!/[-־–—]/.test(String(text)), text);
   });
-  if (page.places) [page.places.head, page.places.cities, page.places.farLine].forEach(text => {
+  if (page.places) [page.places.title, page.places.head, page.places.cities, page.places.farLine].forEach(text => {
     if (text) assert.ok(!/[-־–—]/.test(text), text);
   });
 });
