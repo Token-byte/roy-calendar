@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T14:42:40.710542+02:00",
+  "updatedAt": "2026-12-29T01:39:32.664561+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 55,
+      "count": 57,
       "error": null
     },
     {
@@ -39,39 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "אירוע סוף שנה אזרחית בשוק הסיטונאי",
-      "start": "2026-12-28T14:30:00Z",
-      "venue": "השוק הסיטונאי פארק גינדי, גרציאני יצחק (זיקו) 2, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3987108bcf5032dfd85b484c5c8555c0db9b959c91ac8797e3592db5b9bbd195",
-      "source": "makore",
-      "price": "0"
-    },
-    {
-      "title": "ריקוד השבט",
-      "start": "2026-12-28T18:00:00Z",
-      "venue": "שבט, פאול קור 16, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/81f00ec5c9886e6b59dc119c7b43e93c8e9fb4aea68026fc6010fea4b96ff692",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "אקסטטיק דאנס השרון - נשים",
-      "start": "2026-12-28T22:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/604709eecf4e2d13f6874524c4c009f57e4d276adee081793fd3f5077a71cc5e",
-      "source": "makore",
-      "price": null
-    },
     {
       "title": "שלישי זהב בלובי העירייה",
       "start": "2026-12-29T14:00:00Z",
@@ -401,6 +368,28 @@
       "url": "https://www.makore.co.il/event/9dae62e7a759362eebc66455d5aaa691ed82fa452df39853647629e22c2de3e3",
       "source": "makore",
       "price": "החל מ־₪169"
+    },
+    {
+      "title": "נשף סילבסטר עם DJ סקאזי + 2 רחבות",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "הלוחמים 2, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a2a6e21793417a917c1e33adfe5dbbe35385ad544d3664fd4d463b27534ef822",
+      "source": "makore",
+      "price": "₪229"
+    },
+    {
+      "title": "31/12 NEW YEAR PARTY-- SUPREME ROOM---",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "רוטשילד 22, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/d3821d12f13b7946113eeaff11c0a9c72b1cc185ae75751ab32c35d1cd24e868",
+      "source": "makore",
+      "price": "₪150"
     },
     {
       "title": "מסיבת סוף שנה - נוער כפר סבא",
@@ -819,6 +808,39 @@
       "url": "https://www.makore.co.il/event/6a338fb4557656d7126db30b798821d006991cf2c1d551c1a8082251179e1bd5",
       "source": "makore",
       "price": "98"
+    },
+    {
+      "title": "Silo dance celebration - DJ Nir Altschuler & Yaniv Tzadick",
+      "start": "2027-01-07T19:00:00Z",
+      "venue": "סילו תרבות הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/06781ab106f01a6d70abf20d4916a5fb8d78aceb5205bc79316ff266fc200551",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
+      "start": "2027-01-07T19:00:00Z",
+      "venue": "הדר המושבות",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/07633ae39c7b42761bcc0fa7d39ddefbdbae8b9456319fe833e8bdbd367637b5",
+      "source": "makore",
+      "price": "0-35"
+    },
+    {
+      "title": "Koren Amzaleg Birthday 18TH",
+      "start": "2027-01-07T19:30:05Z",
+      "venue": "Rishon LeZion, Israel",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/2aaf2c7f1bfc9054a375a151f944f28f3cd9b5f6374783ea1ebc46aceca6edb3",
+      "source": "makore",
+      "price": null
     }
   ]
 }
