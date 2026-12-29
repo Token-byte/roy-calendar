@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:39:32.664561+02:00",
+  "updatedAt": "2026-12-29T13:52:44.135689+02:00",
   "sources": [
     {
       "id": "makore",
@@ -10,7 +10,7 @@
     {
       "id": "tickchak",
       "ok": true,
-      "count": 16,
+      "count": 17,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -115,6 +115,28 @@
       "url": "https://hamesila-bet.smarticket.co.il/Party_-_%D7%94%D7%9E%D7%97%D7%95%D7%95%D7%94_%D7%9C%D7%9C%D7%94%D7%99%D7%98%D7%99%D7%9D_%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%99%D7%9D_%D7%9E%D7%9B%D7%9C_%D7%94%D7%96%D7%9E%D7%A0%D7%99%D7%9D/?id=68",
       "source": "tickchak",
       "price": "90.00"
+    },
+    {
+      "title": "PANDA LEHITIM | TUESDAY 29.12 | PANDA TLV",
+      "start": "2026-12-29T21:00:00Z",
+      "venue": "נחלת בנימין 52, תל אביב",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/cf0941cd240a1b98152ec0297459d154bd361cde956b7261d257b3dbf1c5e603",
+      "source": "makore",
+      "price": "₪50"
+    },
+    {
+      "title": "Tuesday// Rabbit //29.12//",
+      "start": "2026-12-29T21:00:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f767dddf7dbe2ee61e4f928eea8cfc4539a0970f255d7223714bd2e0a3d771d4",
+      "source": "makore",
+      "price": "₪50"
     },
     {
       "title": "מסיבת ריקודים \"אסקימו לימון\"",
@@ -279,7 +301,7 @@
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/fdeb01c2228d1938fc54be98616e645f1688f23dc05f3a109e648ec051f9023c",
       "source": "makore",
-      "price": "₪160"
+      "price": "₪179"
     },
     {
       "title": "סִילְבֶסְטֶר בֶּחָצֵר | 31.12 🎆🍾",
@@ -367,29 +389,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/9dae62e7a759362eebc66455d5aaa691ed82fa452df39853647629e22c2de3e3",
       "source": "makore",
-      "price": "החל מ־₪169"
-    },
-    {
-      "title": "נשף סילבסטר עם DJ סקאזי + 2 רחבות",
-      "start": "2026-12-31T19:00:00Z",
-      "venue": "הלוחמים 2, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/a2a6e21793417a917c1e33adfe5dbbe35385ad544d3664fd4d463b27534ef822",
-      "source": "makore",
-      "price": "₪229"
-    },
-    {
-      "title": "31/12 NEW YEAR PARTY-- SUPREME ROOM---",
-      "start": "2026-12-31T19:00:00Z",
-      "venue": "רוטשילד 22, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d3821d12f13b7946113eeaff11c0a9c72b1cc185ae75751ab32c35d1cd24e868",
-      "source": "makore",
-      "price": "₪150"
+      "price": "החל מ־₪189"
     },
     {
       "title": "מסיבת סוף שנה - נוער כפר סבא",
@@ -654,6 +654,17 @@
       "url": "https://zygo.co.il/event/901126287890976223/ZF10m94c4",
       "source": "tickchak",
       "price": "150.00"
+    },
+    {
+      "title": "New Year's Eve Celebration | 31.12",
+      "start": "2026-12-31T22:00:00+02:00",
+      "venue": "מרפסת בר-אירועים, חורש האלונים, רמת ישי, ישראל",
+      "city": "רמת ישי",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.eventer.co.il/events/mirpeset_nye",
+      "source": "tickchak",
+      "price": "89.00"
     },
     {
       "title": "PANDA × FLY LYF | NEW YEAR’S EVE | 31.12",
