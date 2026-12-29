@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T13:52:44.135689+02:00",
+  "updatedAt": "2026-12-29T23:03:28.884164+02:00",
   "sources": [
     {
       "id": "makore",
@@ -40,61 +40,6 @@
   ],
   "events": [
     {
-      "title": "שלישי זהב בלובי העירייה",
-      "start": "2026-12-29T14:00:00Z",
-      "venue": "בניין העירייה, אבן גבירול 69, תל אביב - יפו להצגת מיקום על גבי מפה >>",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4738e46dc60876cee1b193e2585bc1225149e96331abc4d30a616e69c023ccd9",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "ערב קריוקי - דיגיתל נגיש 18+",
-      "start": "2026-12-29T16:00:00Z",
-      "venue": "הוספת ערך משלך ידנית, החשמונאים 90, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/1b652df799ca306c1c556223381e0c0d9c852fdd7a90470027edd8715f955353",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "שלישי חופשי לגיל השלישי - מועדון ריקודים",
-      "start": "2026-12-29T16:00:00Z",
-      "venue": "בית העם",
-      "city": "ראשון לציון",
-      "lat": 31.973,
-      "lon": 34.7925,
-      "url": "https://www.makore.co.il/event/e05ee8bc4a637d15959b57cc3a5a0ec4f5065db589bb69642c7a334f4074b36b",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "מסיבת סוף שנה 60+",
-      "start": "2026-12-29T16:45:00Z",
-      "venue": "מרכז קהילתי קמחי, עולי הגרדום 50, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/c5d4d6e0a7199df15f77fa1d6f19572ca5b836c048888faaf308672305d8c4cd",
-      "source": "makore",
-      "price": "10"
-    },
-    {
-      "title": "נשף סוף שנה - מסיבת דיסקו לגיל השלישי",
-      "start": "2026-12-29T17:30:00Z",
-      "venue": "מרכז קהילתי צוקי אביב, שניצר שמואל 6, תל אביב - יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d284e141edeb1e24f98018721b87bc34d284ceaf2cc750dcc22c52e863954492",
-      "source": "makore",
-      "price": "30"
-    },
-    {
       "title": "חוזרים לשנות ה-80",
       "start": "2026-12-29T20:30:00+02:00",
       "venue": "שבלול ג'אז",
@@ -115,28 +60,6 @@
       "url": "https://hamesila-bet.smarticket.co.il/Party_-_%D7%94%D7%9E%D7%97%D7%95%D7%95%D7%94_%D7%9C%D7%9C%D7%94%D7%99%D7%98%D7%99%D7%9D_%D7%94%D7%92%D7%93%D7%95%D7%9C%D7%99%D7%9D_%D7%9E%D7%9B%D7%9C_%D7%94%D7%96%D7%9E%D7%A0%D7%99%D7%9D/?id=68",
       "source": "tickchak",
       "price": "90.00"
-    },
-    {
-      "title": "PANDA LEHITIM | TUESDAY 29.12 | PANDA TLV",
-      "start": "2026-12-29T21:00:00Z",
-      "venue": "נחלת בנימין 52, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/cf0941cd240a1b98152ec0297459d154bd361cde956b7261d257b3dbf1c5e603",
-      "source": "makore",
-      "price": "₪50"
-    },
-    {
-      "title": "Tuesday// Rabbit //29.12//",
-      "start": "2026-12-29T21:00:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f767dddf7dbe2ee61e4f928eea8cfc4539a0970f255d7223714bd2e0a3d771d4",
-      "source": "makore",
-      "price": "₪50"
     },
     {
       "title": "מסיבת ריקודים \"אסקימו לימון\"",
@@ -392,6 +315,28 @@
       "price": "החל מ־₪189"
     },
     {
+      "title": "נשף סילבסטר עם DJ סקאזי + 2 רחבות",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "הלוחמים 2, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a2a6e21793417a917c1e33adfe5dbbe35385ad544d3664fd4d463b27534ef822",
+      "source": "makore",
+      "price": "₪229"
+    },
+    {
+      "title": "31/12 NEW YEAR PARTY-- SUPREME ROOM---",
+      "start": "2026-12-31T19:00:00Z",
+      "venue": "רוטשילד 22, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/d3821d12f13b7946113eeaff11c0a9c72b1cc185ae75751ab32c35d1cd24e868",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "מסיבת סוף שנה - נוער כפר סבא",
       "start": "2026-12-31T19:00:00Z",
       "venue": "מרכז הנוער, רחוב דוד אלעזר 3",
@@ -425,6 +370,17 @@
       "price": "896-1296"
     },
     {
+      "title": "SILVESTER ROOFTOP CELEBRATION (30+)",
+      "start": "2026-12-31T19:00:22Z",
+      "venue": "מגדל התיכון, HaArba'a 19, Tel Aviv-Jaffa, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/0bcdfb9a46dd0c185b23a30b57f503e22d0fa97b96b7c22d5a2cab4dfefe83ab",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "סילבסטר אלכהול חופשי🥂",
       "start": "2026-12-31T19:00:22Z",
       "venue": "Petah Tikva, Israel",
@@ -456,6 +412,39 @@
       "url": "https://www.makore.co.il/event/a28445d8cd27cd1b90c3c9567c0b540ac81475976ad8650d7cb66b85bd1e720a",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "SILVESTER • FREE ALCOHOL",
+      "start": "2026-12-31T19:00:30Z",
+      "venue": "Yegi'a Kapayim St 2, Tel Aviv-Yafo, 6816854, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9c7720f358785d73363500745495a7129affaea0fb42bb6bcccb6a2bd1fab278",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Silvester Mainstream 2026 - Haoman 17",
+      "start": "2026-12-31T19:00:38Z",
+      "venue": "Abarbanel St 88, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/2748004568f0a66fa14a9c979feb627102cd97f6e45e0b5390ce61c5b95f5813",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "New Year’s Eve at House of Delray",
+      "start": "2026-12-31T19:30:00Z",
+      "venue": "Hotel in Tel Aviv - House of Delray, הלל הזקן, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/166331512f6ed81d2a09872b2182ef47df6c469abaee9611c0531ca7e6e66182",
+      "source": "makore",
+      "price": "₪1000"
     },
     {
       "title": "נשף השנה החדשה 2027 — מהדורת היהלום",
@@ -850,6 +839,17 @@
       "lat": 31.973,
       "lon": 34.7925,
       "url": "https://www.makore.co.il/event/2aaf2c7f1bfc9054a375a151f944f28f3cd9b5f6374783ea1ebc46aceca6edb3",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "PLAY_FRIDAY",
+      "start": "2027-01-08T20:00:00Z",
+      "venue": "הצורפים 3 בת ים",
+      "city": "בת ים",
+      "lat": 32.0132,
+      "lon": 34.748,
+      "url": "https://www.makore.co.il/event/c90f2579621ba11263a98fdfc7c796bd8f2a5beb2ba4accc8390a1b96cd56ed0",
       "source": "makore",
       "price": null
     }
