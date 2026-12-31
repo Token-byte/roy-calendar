@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T22:33:25.057203+02:00",
+  "updatedAt": "2026-12-31T13:47:42.026358+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 56,
+      "count": 61,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -92,7 +92,7 @@
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/fdeb01c2228d1938fc54be98616e645f1688f23dc05f3a109e648ec051f9023c",
       "source": "makore",
-      "price": "₪199"
+      "price": "₪219"
     },
     {
       "title": "סִילְבֶסְטֶר בֶּחָצֵר | 31.12 🎆🍾",
@@ -125,7 +125,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/c099f2a8e6591b020562dc4d06061c0607131c1a33e70500c2c1b1163d2280aa",
       "source": "makore",
-      "price": "₪200"
+      "price": null
     },
     {
       "title": "New Year's Eve Party | 35+",
@@ -169,7 +169,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/721b002ac1fdb96c19cb8c5686a7570ed51a0ae3b6e188e5c5efcf5abb121174",
       "source": "makore",
-      "price": "₪220"
+      "price": "₪249"
     },
     {
       "title": "Silvester Mainstream 2026 - Haoman 17 | Itay Galo - Hosting!",
@@ -180,7 +180,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/9dae62e7a759362eebc66455d5aaa691ed82fa452df39853647629e22c2de3e3",
       "source": "makore",
-      "price": "החל מ־₪199"
+      "price": "החל מ־₪209"
     },
     {
       "title": "נשף סילבסטר עם DJ סקאזי + 2 רחבות",
@@ -191,7 +191,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/a2a6e21793417a917c1e33adfe5dbbe35385ad544d3664fd4d463b27534ef822",
       "source": "makore",
-      "price": "₪229"
+      "price": "₪239"
     },
     {
       "title": "31/12 NEW YEAR PARTY-- SUPREME ROOM---",
@@ -356,7 +356,7 @@
       "lon": 34.8248,
       "url": "https://www.makore.co.il/event/011d4306268a90b3203c3b4c39c24c6fedd41b727f507b39c95eb34be54247dd",
       "source": "makore",
-      "price": "1256-1406"
+      "price": "1306"
     },
     {
       "title": "✨ HAPPY NEW YEAR 2027 ✨ BECO 972 × DELÍRIO",
@@ -389,7 +389,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/135fd4d0758dd68b9f66449c7249e55fc1033c8834550bf4cca53665e29c5f5d",
       "source": "makore",
-      "price": "₪385"
+      "price": "₪430"
     },
     {
       "title": "PANDA × FLY LYF | NEW YEAR’S EVE | 31.12",
@@ -491,6 +491,17 @@
       "price": null
     },
     {
+      "title": "ליין במשק 🌾 ספיישל סילבסטר 2027 🎇",
+      "start": "2026-12-31T20:00:06Z",
+      "venue": "Hod Hasharon, Israel",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/3b0f2ed3a87c480cf4168e69373e66a93b37ddfe0bc06b4905ae276868317189",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "SILVESTER FESTIVAL",
       "start": "2026-12-31T20:00:22Z",
       "venue": "Bareket St 9, Petah Tikva, Israel",
@@ -502,6 +513,17 @@
       "price": null
     },
     {
+      "title": "מסיבת בית בהרצליה פיתוח 🏡",
+      "start": "2026-12-31T20:00:42Z",
+      "venue": "Herzliya, Israel",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/62b15d7e28f6b79f5763543c919323dce981e5b3b07cb711e675dd206fb809a5",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "SILVESTER 2027 JHA EVENTS 🎆",
       "start": "2026-12-31T20:00:43Z",
       "venue": "Rishon LeZion, Israel",
@@ -509,6 +531,17 @@
       "lat": 31.973,
       "lon": 34.7925,
       "url": "https://www.makore.co.il/event/fa7cb8d8a4362fb53226882d2026bfaf03e22c5ca5846b1d16f97657dd50a582",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "RISHPON FARM EVE 2026 | PRIVATE EDITION 👨🏻‍🌾",
+      "start": "2026-12-31T20:00:53Z",
+      "venue": "Herzliya, Israel",
+      "city": "הרצליה",
+      "lat": 32.1624,
+      "lon": 34.8443,
+      "url": "https://www.makore.co.il/event/0e9dbf1622bafdaff95d4bbc7618a02869a0e447d16daa31e8c8c2bda2604e35",
       "source": "makore",
       "price": null
     },
@@ -535,6 +568,17 @@
       "price": "35.00"
     },
     {
+      "title": "Silvester Mainstream 2026 - Haoman 17 | Itay Galo - Hosting!",
+      "start": "2026-12-31T21:00:00+02:00",
+      "venue": "האומן 17, תל אביב-יפו, ישראל",
+      "city": "תל אביב",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://zygo.co.il/event/911125149140215227/ZF10m94c4",
+      "source": "tickchak",
+      "price": "129.00"
+    },
+    {
       "title": "חמישי חופשי NYE27 | בר פתוח ❤️",
       "start": "2026-12-31T21:00:00Z",
       "venue": "ברקת 9, פתח תקווה, ישראל",
@@ -555,17 +599,6 @@
       "url": "https://www.makore.co.il/event/c259128e16c9aa2f34448975eea2315f15466ebfc14bc0f8546c4354cf075ccd",
       "source": "makore",
       "price": "₪165.74"
-    },
-    {
-      "title": "Silvester Mainstream 2026 - Haoman 17",
-      "start": "2026-12-31T21:00:26+02:00",
-      "venue": "האומן 17, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://zygo.co.il/event/911125149140215227/ZF10m94c4",
-      "source": "tickchak",
-      "price": "100.00"
     },
     {
       "title": "SILVESTER FESTIVAL • NEW YEARS EVE • 31.12",
@@ -799,6 +832,17 @@
       "price": null
     },
     {
+      "title": "FLASHBACK NOSTALGIC NIGHT",
+      "start": "2027-01-07T19:30:26Z",
+      "venue": "Derech HaMaccabim 16, Rishon LeZion, 7535957, Israel",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/aa4199a3ac92a05c26d8e32cf01e6de8ebea79fea64518455bbca3c2d2308e0b",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "PLAY_FRIDAY",
       "start": "2027-01-08T20:00:00Z",
       "venue": "הצורפים 3 בת ים",
@@ -817,6 +861,17 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/fb7151c75c7a4b1c912bfb665a67fb8a2fd8e70fec72f29f5e2542f37b422a21",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
+      "start": "2027-01-09T22:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/60d32d30c08c90fb6735cdc4febc9ec98550d23b8d8901fa24ec8773979c706c",
       "source": "makore",
       "price": null
     }
