@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-31T22:47:17.649248+02:00",
+  "updatedAt": "2027-01-01T14:00:37.987798+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 32,
+      "count": 33,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 15,
+      "count": 4,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "HTTPError: HTTP Error 405: Not Allowed"
+      "error": "RuntimeError: no JSON-LD events"
     },
     {
       "id": "tixwise",
@@ -39,138 +39,6 @@
     }
   ],
   "events": [
-    {
-      "title": "מסיבת הסיום של קלאוד ספייס | CLOUD",
-      "start": "2026-12-31T20:00:00+02:00",
-      "venue": "שוקן 27, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/hzm4f",
-      "source": "tickchak",
-      "price": "220.00"
-    },
-    {
-      "title": "רוקדים לנצח מסיבת ריקודים עם ירון מידן בהדר המושבות",
-      "start": "2026-12-31T21:00:00+02:00",
-      "venue": "הדר המושבות",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://makefet.smarticket.co.il/%D7%A8%D7%95%D7%A7%D7%93%D7%99%D7%9D_%D7%9C%D7%A0%D7%A6%D7%97_%D7%9E%D7%A1%D7%99%D7%91%D7%AA_%D7%A8%D7%99%D7%A7%D7%95%D7%93%D7%99%D7%9D_%D7%A2%D7%9D_%D7%99%D7%A8%D7%95%D7%9F_%D7%9E%D7%99%D7%93%D7%9F_%D7%91%D7%94%D7%93%D7%A8_%D7%94%D7%9E%D7%95%D7%A9%D7%91%D7%95%D7%AA/?id=6117",
-      "source": "tickchak",
-      "price": "35.00"
-    },
-    {
-      "title": "Silvester Mainstream 2026 - Haoman 17 | Itay Galo - Hosting!",
-      "start": "2026-12-31T21:00:00+02:00",
-      "venue": "האומן 17, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://zygo.co.il/event/911125149140215227/ZF10m94c4",
-      "source": "tickchak",
-      "price": "129.00"
-    },
-    {
-      "title": "✨ HAPPY NEW YEAR 2027 ✨ BECO 972 × DELÍRIO",
-      "start": "2026-12-31T21:30:27+02:00",
-      "venue": "Ha-Menofim St 8, Herzliya, Israel",
-      "city": "הרצליה",
-      "lat": 32.1624,
-      "lon": 34.8443,
-      "url": "https://zygo.co.il/event/931236202199162991/ZF10m94c4",
-      "source": "tickchak",
-      "price": "60.00"
-    },
-    {
-      "title": "NEW YEAR'S EVE 2027 // 31.12.2026 // מלך הקסטות",
-      "start": "2026-12-31T22:00:00+02:00",
-      "venue": "תל אביב יפו",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://zygo.co.il/event/901126287890976223/ZF10m94c4",
-      "source": "tickchak",
-      "price": "150.00"
-    },
-    {
-      "title": "New Year's Eve Celebration | 31.12",
-      "start": "2026-12-31T22:00:00+02:00",
-      "venue": "מרפסת בר-אירועים, חורש האלונים, רמת ישי, ישראל",
-      "city": "רמת ישי",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/events/mirpeset_nye",
-      "source": "tickchak",
-      "price": "89.00"
-    },
-    {
-      "title": "PANDA × FLY LYF | NEW YEAR’S EVE | 31.12",
-      "start": "2026-12-31T22:00:00+02:00",
-      "venue": "דרמה בר - תל אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/events/d374f",
-      "source": "tickchak",
-      "price": "80.00"
-    },
-    {
-      "title": "RISHPON FARM EVE 2026 | PRIVATE EDITION 🏇",
-      "start": "2026-12-31T22:00:53+02:00",
-      "venue": "Rishpon, Israel",
-      "city": "רשפון",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://zygo.co.il/event/151179255860929516",
-      "source": "tickchak",
-      "price": "99.00"
-    },
-    {
-      "title": "FLAME BACK מסיבת הסילבסטר הגדולה בגריי יהוד!",
-      "start": "2026-12-31T22:30:00+02:00",
-      "venue": "מועדון הגריי יהוד",
-      "city": "יהוד-מונוסון",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://grayclub.co.il/event/86/22206/",
-      "source": "tickchak",
-      "price": "139.00"
-    },
-    {
-      "title": "NYE 2027 • PORT TLV 🎆",
-      "start": "2026-12-31T22:30:00+02:00",
-      "venue": "מון צ׳ילד - Moon Child, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.go-out.co/event/1793822390670",
-      "source": "tickchak",
-      "price": "75.00"
-    },
-    {
-      "title": "Silvester 2027 | The Place TLV",
-      "start": "2026-12-31T22:30:00+02:00",
-      "venue": "The Place תל אביב קיבוץ גלויות 52",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/events/silvester27",
-      "source": "tickchak",
-      "price": "249.00"
-    },
-    {
-      "title": "SILVESTER 26/27 at Gagarin TLV",
-      "start": "2026-12-31T23:00:00+02:00",
-      "venue": "מועדון גגרין",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://zygo.co.il/event/131133304104192023/ZF10m94c4",
-      "source": "tickchak",
-      "price": "89.00"
-    },
     {
       "title": "SILO VESTER 2027",
       "start": "2027-01-01T17:00:00Z",
@@ -192,6 +60,17 @@
       "url": "https://www.makore.co.il/event/068e7c573ab9d526dfb59a423b10b96c1eab83fa5054c866d32a4c3370fa66e1",
       "source": "makore",
       "price": "90"
+    },
+    {
+      "title": "פסק זמן הפסטיבל! סילבסטר 2027",
+      "start": "2027-01-01T19:30:00Z",
+      "venue": "Reading Street 3, תל אביב-יפו, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/07d1c883077147551c0f0ba50f00525f2beb04964891b41061c2c3128baf73d8",
+      "source": "makore",
+      "price": "₪159"
     },
     {
       "title": "CAPPELLA FRIDAY MAINSTREAM / 1.1",
@@ -312,7 +191,7 @@
       "lon": 34.7818,
       "url": "https://www.makore.co.il/event/a6b87302a403318b337e65c5ecdd610f3ace192316a3d9ba3137582d8e46d113",
       "source": "makore",
-      "price": "החל מ־₪50"
+      "price": "₪50"
     },
     {
       "title": "JIMMY WHO | FRIDAY MAINSTREAM | 01.01",
@@ -392,15 +271,15 @@
       "price": null
     },
     {
-      "title": "NEW YEAR FRIDAY GOAT \\\\ 1.1",
-      "start": "2027-01-01T21:00:00Z",
-      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/3df2d475ff1652afe8d5395675bf9288250be9ba60e5170d649355748de48034",
-      "source": "makore",
-      "price": "₪99"
+      "title": "מסיבת רוקנרול חגיגית עם ההיביג׳יביז – The Heeby Gee Bees!",
+      "start": "2027-01-01T21:00:00+02:00",
+      "venue": "בלה צ'או - בר, ראשל\"צ",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://tickchak.co.il/118897",
+      "source": "tickchak",
+      "price": "105.00"
     },
     {
       "title": "שישי חופשי השנה החדשה | בר פתוח ❤️",
@@ -412,6 +291,17 @@
       "url": "https://www.makore.co.il/event/459cada04f2bcf8b99ab2349bb6680e7847bad1ad06ffe50c2b918b98026b6e6",
       "source": "makore",
       "price": null
+    },
+    {
+      "title": "HELLO 2027 SILVESTER • OPEN BAR • 1.1",
+      "start": "2027-01-01T21:00:00Z",
+      "venue": "ברקת 9, Petah Tikva, Israël",
+      "city": "פתח תקווה",
+      "lat": 32.084,
+      "lon": 34.8878,
+      "url": "https://www.makore.co.il/event/e86bed4d683193a4764e66e26bccce9927d34414037d442007726ebee18e9389",
+      "source": "makore",
+      "price": "₪110"
     },
     {
       "title": "סילבסטר מיינסטרים בקבוע • בר חופשי 1.1🎆",
