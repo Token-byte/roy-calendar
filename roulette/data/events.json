@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2027-01-01T14:00:37.987798+02:00",
+  "updatedAt": "2027-01-01T23:09:12.911568+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 33,
+      "count": 29,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "id": "eventbrite",
       "ok": false,
       "count": 0,
-      "error": "RuntimeError: no JSON-LD events"
+      "error": "HTTPError: HTTP Error 405: Not Allowed"
     },
     {
       "id": "tixwise",
@@ -40,237 +40,6 @@
   ],
   "events": [
     {
-      "title": "SILO VESTER 2027",
-      "start": "2027-01-01T17:00:00Z",
-      "venue": "סילו תרבות, הוד השרון",
-      "city": "הוד השרון",
-      "lat": 32.15,
-      "lon": 34.89,
-      "url": "https://www.makore.co.il/event/33abb5cb3b4048ff2f38eff730b6c340d9c9c7fd8bb24bf20fed061cfc04424a",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "CLUB LOVE",
-      "start": "2027-01-01T17:30:00Z",
-      "venue": "החניה",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/068e7c573ab9d526dfb59a423b10b96c1eab83fa5054c866d32a4c3370fa66e1",
-      "source": "makore",
-      "price": "90"
-    },
-    {
-      "title": "פסק זמן הפסטיבל! סילבסטר 2027",
-      "start": "2027-01-01T19:30:00Z",
-      "venue": "Reading Street 3, תל אביב-יפו, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/07d1c883077147551c0f0ba50f00525f2beb04964891b41061c2c3128baf73d8",
-      "source": "makore",
-      "price": "₪159"
-    },
-    {
-      "title": "CAPPELLA FRIDAY MAINSTREAM / 1.1",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/44926fb1c145061845818088f96a126e0c91601a84389bdda79411e16c8d0d47",
-      "source": "makore",
-      "price": "₪85"
-    },
-    {
-      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "יהודה הלוי, תל אביב-יפו",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/5c55891737e318dd2d0d67aec55576209cb3a9bca4758d20fe9fcd6739508a51",
-      "source": "makore",
-      "price": "מבוגר: ₪85"
-    },
-    {
-      "title": "סבב ברים שמח בתל אביב!!!🍻",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/6f6d23a7b484d64de8ad6e9e0391119ab4314100295b7f42079aec57d820d52b",
-      "source": "makore",
-      "price": "80"
-    },
-    {
-      "title": "פסק זמן 📀 הפסטיבל! סילבסטר 2027",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "רדינג3, צפון הנמל, התערוכה, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/737a697ac6d8513466081d6dc2d5161aae08b7208bc509abb74733bda0585f33",
-      "source": "makore",
-      "price": "₪159"
-    },
-    {
-      "title": "HIVE ROTCHILD",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "שדרות רוטשילד 33, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/7bc7225d157dade498347faa735ee662a9748836a7d04b09ca92c9ae723368be",
-      "source": "makore",
-      "price": "₪49"
-    },
-    {
-      "title": "Sharon's Gang",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "מייקס פלייס, רציף הרברט סמואל 90, תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/7cea3ff190a8e0370e059d0ba31cc5fb1b614fc2f8d52ed9417dadb5aab53080",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "CLUB TLV PRESENTS ★ NEW YEAR PARTY 2027",
-      "start": "2027-01-01T20:00:00Z",
-      "venue": "אוזן בר תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/bcc18dfb9ea95e1fdbfd0e886e42c15f9788c9319a298d3505f5a7acf47407d5",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "JUAN VERDERA 1.1 SILVESTER TLV",
-      "start": "2027-01-01T20:00:31Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/4e3f9363c924f1b129fb037c7623e24824c31acb65379088ef47402786b9037a",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "סילבסטר שישי 1/1 🥂",
-      "start": "2027-01-01T20:00:43Z",
-      "venue": "Yegi'a Kapayim St 10, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/282fd891f055dfaf68affd994e29811c9f26482aca01d722b805218c5dd97caf",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "SHICORIM SILVESTER",
-      "start": "2027-01-01T20:00:52Z",
-      "venue": "Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e95d5033022460f3ba7fb48474a1790c4c8d073abaae0b8ccda0c4da4763b665",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "NEW YEAR'S DAY | RABBIT 1-ON-1 // Friday",
-      "start": "2027-01-01T20:30:00Z",
-      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/a6b87302a403318b337e65c5ecdd610f3ace192316a3d9ba3137582d8e46d113",
-      "source": "makore",
-      "price": "₪50"
-    },
-    {
-      "title": "JIMMY WHO | FRIDAY MAINSTREAM | 01.01",
-      "start": "2027-01-01T20:30:00Z",
-      "venue": "שדרות רוטשילד 24, תל אביב-יפו, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/d7bfc1795bfd46ef2e6ebf92ec44c7c410146ae1d6e5052363f882d2f841f3a7",
-      "source": "makore",
-      "price": "₪70"
-    },
-    {
-      "title": "FRIDAY MAINSTREAM | 01.01",
-      "start": "2027-01-01T20:30:00Z",
-      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/e86c7611d4af292d1da6b5e617ec04c7162a309122cc676f2f0e65ac39aea208",
-      "source": "makore",
-      "price": "₪87"
-    },
-    {
-      "title": "הוואנה 1.1.2027",
-      "start": "2027-01-01T20:30:00Z",
-      "venue": "יגאל אלון 126 תל אביב",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f46e1e9f67a333b7a11bd7c065ae0409332632c67ccb9c7d61006a4cfa35e0d6",
-      "source": "makore",
-      "price": "₪80"
-    },
-    {
-      "title": "JUAN VERDERA 🇪🇸 SILVESTER OPEN AIR",
-      "start": "2027-01-01T20:30:00Z",
-      "venue": "Moonchild - מון צ'ילד, Tel Aviv-Yafo, ישראל",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/f96f3625aecaa189d6c6ef58bce3e89c580caffb34cf3ecbaf9c2c316b760063",
-      "source": "makore",
-      "price": "₪87"
-    },
-    {
-      "title": "FRIDAY GOAT // 1/1",
-      "start": "2027-01-01T20:30:16Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/8f232f9224e82cec4d4487d8a38d530f590eb74cb515a002dffe811813e029c1",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "FRIDAY GOAT SILVESTER // 01.01",
-      "start": "2027-01-01T20:30:41Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/980cbc6ec7fed0bfca879382f55b5a3c7c249d7d1e520658bdc42cadaca4d680",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "MAINSTREAM FRIDAY | 01/01",
-      "start": "2027-01-01T20:30:48Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/7cf362cb5d9e589cb4105dad318ba06815b7c7ee770e5fa6026e12f6b824a2ca",
-      "source": "makore",
-      "price": null
-    },
-    {
       "title": "מסיבת רוקנרול חגיגית עם ההיביג׳יביז – The Heeby Gee Bees!",
       "start": "2027-01-01T21:00:00+02:00",
       "venue": "בלה צ'או - בר, ראשל\"צ",
@@ -280,39 +49,6 @@
       "url": "https://tickchak.co.il/118897",
       "source": "tickchak",
       "price": "105.00"
-    },
-    {
-      "title": "שישי חופשי השנה החדשה | בר פתוח ❤️",
-      "start": "2027-01-01T21:00:00Z",
-      "venue": "ברקת 9, פתח תקווה, ישראל",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/459cada04f2bcf8b99ab2349bb6680e7847bad1ad06ffe50c2b918b98026b6e6",
-      "source": "makore",
-      "price": null
-    },
-    {
-      "title": "HELLO 2027 SILVESTER • OPEN BAR • 1.1",
-      "start": "2027-01-01T21:00:00Z",
-      "venue": "ברקת 9, Petah Tikva, Israël",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/e86bed4d683193a4764e66e26bccce9927d34414037d442007726ebee18e9389",
-      "source": "makore",
-      "price": "₪110"
-    },
-    {
-      "title": "סילבסטר מיינסטרים בקבוע • בר חופשי 1.1🎆",
-      "start": "2027-01-01T21:00:54Z",
-      "venue": "Bareket St 9, Petah Tikva, Israel",
-      "city": "פתח תקווה",
-      "lat": 32.084,
-      "lon": 34.8878,
-      "url": "https://www.makore.co.il/event/a9fccf5ae7ecf57b0b78b27a1d8a4c5c54685393cc0676389337073ccffe11c4",
-      "source": "makore",
-      "price": null
     },
     {
       "title": "NEW YEAR FRIDAY GOAT \\\\ 1.1",
@@ -348,6 +84,61 @@
       "price": "88.00"
     },
     {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2027-01-02T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/eff1bcaa483d5bc9fc27f15753eacdf62dbb2b3429170bd6fcc16d9f1f30f5b9",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "SATURDAY GOAT 2.1 // NYE 2027",
+      "start": "2027-01-02T20:00:39Z",
+      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a5b621df5a2e30c9fd507280594e2d28fdd830350e39371f0075b0f3525f123c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "NEW YEAR JIMMYwHO x MAINSTREAM ❤️",
+      "start": "2027-01-02T20:30:00Z",
+      "venue": "JIMMYWHO? Bar & Lounge, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/0bd84cdf915a28e1c3efb80a56e6181d20eacd9d17646caa10ef345c4f888c3e",
+      "source": "makore",
+      "price": "₪50"
+    },
+    {
+      "title": "RABBIT SATURDAY | 2027 BEGINS HERE",
+      "start": "2027-01-02T20:30:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/627868d2fd46ef069abb269bc6b2894d82eb110d5cafb06cff80a1d3e4969226",
+      "source": "makore",
+      "price": "₪60"
+    },
+    {
+      "title": "SATURDAY SILVESTER GOAT \\\\ 2.1",
+      "start": "2027-01-02T20:30:00Z",
+      "venue": "GOAT TLV, שדרות רוטשילד, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/9f7d38cab716b04946881343f8955cc872146833c9b9e6e320099052ba815681",
+      "source": "makore",
+      "price": "₪80"
+    },
+    {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
       "start": "2027-01-02T22:00:00Z",
       "venue": "סילו תרבות, הוד השרון",
@@ -359,6 +150,50 @@
       "price": null
     },
     {
+      "title": "מסיבת סילבסטר משפחות",
+      "start": "2027-01-03T14:30:00Z",
+      "venue": "בית הבאר, לבון פנחס 16, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1acbafe3d421e7bc83df6b191b655d8b7380fc05f6e1155d079757ffd6329c7f",
+      "source": "makore",
+      "price": "0"
+    },
+    {
+      "title": "שמחה גדולה הלילה",
+      "start": "2027-01-03T22:00:00Z",
+      "venue": "בארבי, נמל יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/bd197ba3bfef80076bb483b5adfeaa85e8ef065e44adda4cc3d21ccfacd2a745",
+      "source": "makore",
+      "price": "145"
+    },
+    {
+      "title": "אל תתחילו את 2027 בלי להיות חלק מהערב הזה!",
+      "start": "2027-01-04T17:30:00Z",
+      "venue": "poly bar tel aviv",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/395150fde462630a3911a05c7ab7ba019dd7e6f4fc0af5b172fa7884845d7eb0",
+      "source": "makore",
+      "price": "95"
+    },
+    {
+      "title": "נשף תחילת שנה- מסיבת דיסקו לגיל השלישי",
+      "start": "2027-01-05T17:30:00Z",
+      "venue": "מרכז קהילתי צוקי אביב, שניצר שמואל 6, תל אביב - יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/82793965a0648ade1e43545a25c874a5c44b76b9c64cfb5f8de549a9f520f727",
+      "source": "makore",
+      "price": "30"
+    },
+    {
       "title": "ZAZA -רמת גן! זוזי לחיות את החיים- מופע חסידות, שירה ומסיבה יהודית העתק",
       "start": "2027-01-06T18:00:00Z",
       "venue": "רמת גן",
@@ -368,6 +203,39 @@
       "url": "https://www.makore.co.il/event/6a338fb4557656d7126db30b798821d006991cf2c1d551c1a8082251179e1bd5",
       "source": "makore",
       "price": "98"
+    },
+    {
+      "title": "33 | Listening Night | 6.1",
+      "start": "2027-01-06T19:00:00Z",
+      "venue": "Haoman 17 Tel Aviv - האומן 17 תל אביב, אברבנאל, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/82aa2960e98f36e7ae6b1d8ba4b352ac8b30f325f18da11cc1fc044268209e57",
+      "source": "makore",
+      "price": "החל מ־₪33"
+    },
+    {
+      "title": "PEOPLE OF WEDNESDAY | 06.01 RABBIT",
+      "start": "2027-01-06T20:30:00Z",
+      "venue": "שדרות רוטשילד 14, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/03334d554cd1c411f2632bdb6b635e25a24d5261cc9647e9a3b764cbd992fddd",
+      "source": "makore",
+      "price": "₪50"
+    },
+    {
+      "title": "Thursday TEMPLE | CAPPELLA 7.1",
+      "start": "2027-01-07T18:30:00Z",
+      "venue": "הארבעה 28, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f7046ef922c74a65b7858bc42b3b652ea29408b5209264c61bca48b7b6f64a16",
+      "source": "makore",
+      "price": "₪95"
     },
     {
       "title": "Silo dance celebration - DJ Nir Altschuler & Yaniv Tzadick",
@@ -392,6 +260,17 @@
       "price": "0-35"
     },
     {
+      "title": "CTRL+F5",
+      "start": "2027-01-07T19:30:00Z",
+      "venue": "Lost & Found, Kibbutz Galuyot 47, Tel Aviv",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/d398d912eca7cd29ea6fe2a728c60dc4bf9de212f8140de8ff75659e1a633f87",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "Koren Amzaleg Birthday 18TH",
       "start": "2027-01-07T19:30:05Z",
       "venue": "Rishon LeZion, Israel",
@@ -410,6 +289,83 @@
       "lat": 31.973,
       "lon": 34.7925,
       "url": "https://www.makore.co.il/event/aa4199a3ac92a05c26d8e32cf01e6de8ebea79fea64518455bbca3c2d2308e0b",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "חיי לילה בתל אביב: סבב ברים מטורף עם תיירים מכל העולם",
+      "start": "2027-01-07T20:00:00Z",
+      "venue": "יהודה הלוי, תל אביב-יפו",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/07532fcbfb977a14a75f4edb7e3cc388687debc8b370d31b6aafd733a73e42de",
+      "source": "makore",
+      "price": "מבוגר: ₪85"
+    },
+    {
+      "title": "HIGH LIFE : 7.1 NEW YEAR'S EVE 2027",
+      "start": "2027-01-07T20:00:00Z",
+      "venue": "הלוחמים 2, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f3e0daaefa3fe94a763a1d0f2f239fe916cbbcc0f81cd6a9098184ea22613d7b",
+      "source": "makore",
+      "price": "₪150"
+    },
+    {
+      "title": "סבב ברים שמח בתל אביב!!!🍻",
+      "start": "2027-01-07T20:00:00Z",
+      "venue": "יהודה לוי 47 (צ'ופיטוס בר)",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/f50f11a46428d738f835d5130fb5a805615c27d1d211157822dde565fe09f026",
+      "source": "makore",
+      "price": "80"
+    },
+    {
+      "title": "MAINSTREAM FRIDAY | 7/1",
+      "start": "2027-01-07T20:00:04Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e03b21d7244bb4fdbe3cb362fa87c507c9d7ff992fc8da4489961284d9997898",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "שח-מט | אמריו & אלזם ה-יומולדת",
+      "start": "2027-01-07T20:30:00Z",
+      "venue": "דרך קיבוץ גלויות 52, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/912b12984630f8a554b024bfa58f60352e49f3113874ec8d9b19e2c9ee2ba59b",
+      "source": "makore",
+      "price": "₪119"
+    },
+    {
+      "title": "HIGH LIFE : 7.1 NEW YEAR'S EVE 2027",
+      "start": "2027-01-07T20:30:00Z",
+      "venue": "L1 -TLV, הלוחמים, תל אביב-יפו, ישראל",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/c4490ea07209c398b7c1cbd639306dcbbcb7120c5d77e9a5cb5ebbbb4212a645",
+      "source": "makore",
+      "price": "₪165"
+    },
+    {
+      "title": "7/1 THURSDAY MOON | MAINSTREAM |",
+      "start": "2027-01-07T20:30:14Z",
+      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/1d45cff103c65d982373b39bde3b6961b0fbc1dfa265af5ba212bbcb3d73c4d0",
       "source": "makore",
       "price": null
     },
