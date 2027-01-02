@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-01T23:09:12.911568+02:00",
+  "updatedAt": "2027-01-02T12:59:29.898379+02:00",
   "sources": [
     {
       "id": "makore",
       "ok": true,
-      "count": 29,
+      "count": 32,
       "error": null
     },
     {
       "id": "tickchak",
       "ok": true,
-      "count": 4,
+      "count": 1,
       "error": null
     },
     {
@@ -40,39 +40,6 @@
   ],
   "events": [
     {
-      "title": "מסיבת רוקנרול חגיגית עם ההיביג׳יביז – The Heeby Gee Bees!",
-      "start": "2027-01-01T21:00:00+02:00",
-      "venue": "בלה צ'או - בר, ראשל\"צ",
-      "city": "ראשון לציון",
-      "lat": 31.973,
-      "lon": 34.7925,
-      "url": "https://tickchak.co.il/118897",
-      "source": "tickchak",
-      "price": "105.00"
-    },
-    {
-      "title": "NEW YEAR FRIDAY GOAT \\\\ 1.1",
-      "start": "2027-01-01T22:30:00+02:00",
-      "venue": "שדרות רוטשילד - תל אביב",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/events/xr74f",
-      "source": "tickchak",
-      "price": "60.00"
-    },
-    {
-      "title": "PAG'S NEW YEARS 𓃗 1/1 𓃗 HAOMAN 17 TLV",
-      "start": "2027-01-01T23:59:00+02:00",
-      "venue": "האומן 17, תל אביב-יפו, ישראל",
-      "city": "תל אביב",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.eventer.co.il/pagjanuary",
-      "source": "tickchak",
-      "price": "120.00"
-    },
-    {
       "title": "חגיגות השנה החדשה - ריקודים, הופעות והפתעות- שבת בצהרים",
       "start": "2027-01-02T11:30:00+02:00",
       "venue": "מועדון הבארבי",
@@ -93,17 +60,6 @@
       "url": "https://www.makore.co.il/event/eff1bcaa483d5bc9fc27f15753eacdf62dbb2b3429170bd6fcc16d9f1f30f5b9",
       "source": "makore",
       "price": "80"
-    },
-    {
-      "title": "SATURDAY GOAT 2.1 // NYE 2027",
-      "start": "2027-01-02T20:00:39Z",
-      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/a5b621df5a2e30c9fd507280594e2d28fdd830350e39371f0075b0f3525f123c",
-      "source": "makore",
-      "price": null
     },
     {
       "title": "NEW YEAR JIMMYwHO x MAINSTREAM ❤️",
@@ -139,6 +95,28 @@
       "price": "₪80"
     },
     {
+      "title": "SILVESTER FESTIVAL • MAINSTREAM • 31.12",
+      "start": "2027-01-02T20:30:16Z",
+      "venue": "De Picciotto St 22, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/e7e8bbe58553d1b027d66e3c78ea41b6855bafb7bbefad47e772eb787e75849e",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "SATURDAY GOAT 2.1 // NYE 2027",
+      "start": "2027-01-02T20:30:39Z",
+      "venue": "Rothschild Blvd 24, Tel Aviv-Yafo, Israel",
+      "city": "תל אביב-יפו",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "url": "https://www.makore.co.il/event/a5b621df5a2e30c9fd507280594e2d28fdd830350e39371f0075b0f3525f123c",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "Movement by Yaniv Tzadick (אקסטטיק דאנס בחושך)",
       "start": "2027-01-02T22:00:00Z",
       "venue": "סילו תרבות, הוד השרון",
@@ -172,6 +150,17 @@
       "price": "145"
     },
     {
+      "title": "אקסטטיק דאנס השרון",
+      "start": "2027-01-03T22:00:00Z",
+      "venue": "סילו תרבות, הוד השרון",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/c2275e9d0f2e4505658314059a620ba817f804bba0fde1e1e89439ef960a4eda",
+      "source": "makore",
+      "price": null
+    },
+    {
       "title": "אל תתחילו את 2027 בלי להיות חלק מהערב הזה!",
       "start": "2027-01-04T17:30:00Z",
       "venue": "poly bar tel aviv",
@@ -181,6 +170,17 @@
       "url": "https://www.makore.co.il/event/395150fde462630a3911a05c7ab7ba019dd7e6f4fc0af5b172fa7884845d7eb0",
       "source": "makore",
       "price": "95"
+    },
+    {
+      "title": "שלישי חופשי לגיל השלישי - מועדון ריקודים",
+      "start": "2027-01-05T16:00:00Z",
+      "venue": "בית העם",
+      "city": "ראשון לציון",
+      "lat": 31.973,
+      "lon": 34.7925,
+      "url": "https://www.makore.co.il/event/338494a3a6c07ec2f16a5a64a5bfae736df40b834142afed540a56857ef9c646",
+      "source": "makore",
+      "price": null
     },
     {
       "title": "נשף תחילת שנה- מסיבת דיסקו לגיל השלישי",
@@ -257,7 +257,7 @@
       "lon": 34.8878,
       "url": "https://www.makore.co.il/event/07633ae39c7b42761bcc0fa7d39ddefbdbae8b9456319fe833e8bdbd367637b5",
       "source": "makore",
-      "price": "0-35"
+      "price": "35"
     },
     {
       "title": "CTRL+F5",
@@ -359,17 +359,6 @@
       "price": "₪165"
     },
     {
-      "title": "7/1 THURSDAY MOON | MAINSTREAM |",
-      "start": "2027-01-07T20:30:14Z",
-      "venue": "Tel Aviv Port, Tel Aviv-Yafo, Israel",
-      "city": "תל אביב-יפו",
-      "lat": 32.0853,
-      "lon": 34.7818,
-      "url": "https://www.makore.co.il/event/1d45cff103c65d982373b39bde3b6961b0fbc1dfa265af5ba212bbcb3d73c4d0",
-      "source": "makore",
-      "price": null
-    },
-    {
       "title": "PLAY_FRIDAY",
       "start": "2027-01-08T20:00:00Z",
       "venue": "הצורפים 3 בת ים",
@@ -399,6 +388,17 @@
       "lat": 32.15,
       "lon": 34.89,
       "url": "https://www.makore.co.il/event/60d32d30c08c90fb6735cdc4febc9ec98550d23b8d8901fa24ec8773979c706c",
+      "source": "makore",
+      "price": null
+    },
+    {
+      "title": "Fdjjd",
+      "start": "2027-01-12T03:30:13Z",
+      "venue": "Hod Hasharon, Israel",
+      "city": "הוד השרון",
+      "lat": 32.15,
+      "lon": 34.89,
+      "url": "https://www.makore.co.il/event/4926c54248b6e5ae2248ec7171e64dc261d23771ec09f071c889eea0ca8b5c75",
       "source": "makore",
       "price": null
     }
